@@ -1,0 +1,70 @@
+{
+ "title": "SB043 · Two watching men (randu nottangal)",
+ "subtitle": "s34b · late afternoon, 1998 · Malayalam · no emotion tag · 21:9 · Jeena Johnachan",
+ "out": "scenes/showreel/storyboards/sb043-storyboard.png",
+ "panels": [
+  {
+   "shot": "s34b-sh01",
+   "image": "locations/alappad-hill/plates/alappadhill-c4-plate.jpg",
+   "title": "The two watchers (wide, silent)",
+   "time": "10 s",
+   "beats": [
+    "0–3 s hold: men watch the couple",
+    "3–7 s push-in between them",
+    "7–8.5 s Balan studies Jaison",
+    "to 10 s still"
+   ],
+   "refs": "@alappadhillc4plate · @jaison20 · @balanbrown · @clarahill · @antonyhill"
+  },
+  {
+   "shot": "s34b-sh02",
+   "image": "locations/alappad-hill/plates/alappadhill-c3-plate.jpg",
+   "title": "Balan: look over there, Jaison",
+   "time": "10 s",
+   "beats": [
+    "0–2.4 s looks at the crest",
+    "2.4–3 s turns to Jaison",
+    "3–8 s line, low and needling",
+    "8–10 s small smile"
+   ],
+   "refs": "@balanbrown · @alappadhillc3plate"
+  },
+  {
+   "shot": "s34b-sh03",
+   "image": "locations/alappad-hill/plates/alappadhill-c3-plate.jpg",
+   "title": "Jaison: so this is how it turned out",
+   "time": "8 s",
+   "beats": [
+    "0–2.4 s eyes on the crest",
+    "2.6–4.6 s line, quiet hurt",
+    "4.6–8 s jaw tight"
+   ],
+   "refs": "@jaison20 · @alappadhillc3plate"
+  },
+  {
+   "shot": "s34b-sh04",
+   "image": "locations/alappad-hill/plates/alappadhill-c3-plate.jpg",
+   "title": "Balan: hmm",
+   "time": "6 s",
+   "beats": [
+    "0–2.2 s studies Jaison",
+    "2.2–3 s closed-mouth hum, nod",
+    "3–6 s eyes flick to the crest"
+   ],
+   "refs": "@balanbrown · @alappadhillc3plate"
+  },
+  {
+   "shot": "blocking",
+   "image": "scenes/showreel/storyboards/sb043-blocking.png",
+   "title": "3D blocking (grey-box)",
+   "time": "—",
+   "beats": [
+    "Crest and couple to the west (top)",
+    "Jaison left, Balan right at the foot",
+    "Singles shot from up the slope"
+   ],
+   "refs": "planning only"
+  }
+ ],
+ "footer": "Storyboard only. Never attach this sheet to a generation."
+}

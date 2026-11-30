@@ -1,0 +1,133 @@
+{
+ "title": "SB043 · Two watching men · blocking",
+ "subtitle": "Grey-box, metres. The crest and the sun to the west (top); the watchers at the foot of the slope.",
+ "out": "scenes/showreel/storyboards/sb043-blocking.png",
+ "eye": [
+  12,
+  -14,
+  10
+ ],
+ "target": [
+  0,
+  8,
+  1
+ ],
+ "size": [
+  1600,
+  1000
+ ],
+ "objects": [
+  {
+   "type": "box",
+   "center": [
+    0,
+    10,
+    -0.1
+   ],
+   "size": [
+    20,
+    30,
+    0.2
+   ],
+   "color": "#8a9a5a",
+   "label": "slope"
+  },
+  {
+   "type": "box",
+   "center": [
+    0,
+    22,
+    1.5
+   ],
+   "size": [
+    14,
+    6,
+    3
+   ],
+   "color": "#7d8c50",
+   "label": "crest"
+  },
+  {
+   "type": "cylinder",
+   "center": [
+    4,
+    22,
+    3
+   ],
+   "radius": 0.2,
+   "height": 4,
+   "color": "#6b4a30",
+   "label": "crest cashew"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -0.4,
+    22,
+    3
+   ],
+   "color": "#d9a030",
+   "label": "Clara + Antony"
+  },
+  {
+   "type": "cylinder",
+   "center": [
+    -2.2,
+    0.8,
+    0
+   ],
+   "radius": 0.2,
+   "height": 4,
+   "color": "#6b4a30",
+   "label": "near cashew"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -0.3,
+    0,
+    0
+   ],
+   "color": "#6f86a8",
+   "label": "Jaison"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    0.3,
+    0,
+    0
+   ],
+   "color": "#8a5a3a",
+   "label": "Balan"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    0,
+    -2,
+    1.5
+   ],
+   "look": [
+    0,
+    22,
+    3
+   ],
+   "label": "c4 wide (sh01)"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    0,
+    1.5,
+    1.6
+   ],
+   "look": [
+    0,
+    0,
+    1.6
+   ],
+   "label": "c5 singles (sh02-04)"
+  }
+ ]
+}
