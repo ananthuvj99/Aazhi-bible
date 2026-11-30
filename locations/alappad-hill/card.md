@@ -31,4 +31,5 @@ Wide shots on the hilltop. For singles and the two-shot use the camera plates be
 ## Plates
 - `@alappadhillc1plate` — c1-twoshot: on the crest toward the sea, an open grass patch in the centre for two people, the cashew tree at the right edge.
 - `@alappadhillc2plate` — c2-sea: toward the sea, 85mm, soft palms, sand and sea band; for a single with the sea behind (Clara).
+- `@alappadhillc4plate` — c4-foot-up: from the foot of the slope up at the crest, the cashew tree at the right, the sun just behind the crest; SB043 wide (Jeena, 2026-11-30).
 - `@alappadhillc3plate` — c3-inland: toward inland, 85mm, front-lit palm groves and inland hills, the path down at the right (mirrored to match the clean view); for a single facing the sea (Antony).

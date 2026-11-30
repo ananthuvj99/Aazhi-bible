@@ -142,6 +142,7 @@ Status: `approved` · `waiting for approval` · `retired`
 | `@alappadhillc1plate` | Hill c1-twoshot: on the crest toward the sea, an open grass patch in the centre, the cashew tree at the right edge, palms, sand, sea band; sun upper left | Two-shots on the hilltop (SB042 embrace) | `locations/alappad-hill/plates/alappadhill-c1-plate.jpg` | Jeena Johnachan | 2026-11-25 | approved — upload to platform |
 | `@alappadhillc2plate` | Hill c2-sea: toward the sea at 85mm, soft palm tops, sand and sea band, glitter at the left, cashew leaves at the right edge | A single with the sea behind (Clara, SB042) | `locations/alappad-hill/plates/alappadhill-c2-plate.jpg` | Jeena Johnachan | 2026-11-25 | approved — upload to platform |
 | `@alappadhillc3plate` | Hill c3-inland: toward inland at 85mm, front-lit palm groves, a few tiled roofs, low hills, the path down at the right (mirrored) | A single facing the sea (Antony, SB042) | `locations/alappad-hill/plates/alappadhill-c3-plate.jpg` | Jeena Johnachan | 2026-11-25 | approved — upload to platform |
+| `@alappadhillc4plate` | Hill c4-foot-up: from the foot of the slope looking up at the crest, the cashew tree on the crest at the right, the sun just behind the crest at the left, red path up the left, a near cashew trunk soft at the left edge | Wide from below the crest (SB043 watchers) | `locations/alappad-hill/plates/alappadhill-c4-plate.jpg` | Jeena Johnachan | 2026-11-30 | approved — upload to platform |
 
 ## Props
 
