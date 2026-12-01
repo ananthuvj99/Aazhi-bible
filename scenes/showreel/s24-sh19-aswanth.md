@@ -212,3 +212,8 @@ Exactly three hard cuts, at 3.5, 6 and 8 s, hand-held. Five men, each once: Selv
 ```
 
 ## Generation results
+- v3 A [failed] 2026-12-01 (Aswanth): lipsync_no_face (dim room, quick cuts). Split into A1/A2, then merged back on his request (dialogue in the same clip for continuity).
+- v4 A merged 30 s [partial] (content 12): he liked the body behaviour and pattern, but the uru texture was different (no @uru/@urubowplate attached), a small paper-like parcel, and the lines didn't sync (Selvan in profile in the long two-shot).
+- v4.1 A (with @uru, @urubowplate, @cabinnight) [failed] (content 13): turned-post rail, two-shots instead of singles, lantern lit, a small parcel, exit the wrong way.
+- v5 A: regenerate with content (12) as the reference video: a slight-V two-shot, faces ≤30°, big pothichoru, refs attached (L189).
+- v3 B wheelhouse [failed]: Aashaan sat facing the camera with his back to the bow; fixed geography and eyelines (he faces the bow, the door on his RIGHT, he turns right). The newer B also came out bad; waiting for the crew scene to finish first.
