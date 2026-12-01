@@ -1,7 +1,114 @@
 # s24-sh19 (Aswanth) · morning: the crew's small goodbyes to Selvan before the island · 10 s · v1
-Status: **v2 ready (Aswanth, 2026-12-01): continuation from s24-sh18, goodbyes inside the crew room** · no dialogue · Aswanth chose events 3 to 6 to fill the way to Katchatheevu; this is event 3: Babu gives Selvan a banana-leaf food parcel, Sasi a towel, Raghavan a slow nod; Balan stays apart, arms folded.
+Status: **v3 ready (Aswanth, 2026-12-01): rail exit, crew-room goodbye with lines, then wheelhouse thanks (A 28 s + B 19 s)** · no dialogue · Aswanth chose events 3 to 6 to fill the way to Katchatheevu; this is event 3: Babu gives Selvan a banana-leaf food parcel, Sasi a towel, Raghavan a slow nod; Balan stays apart, arms folded.
 People (L125): Selvan (`@selvan-c2`), Babu, Sasi, Raghavan, Balan. Place (L164, L175): main deck at the plain flat-topped left rail.
 Attach: `@selvan-c2`, `@babu`, `@sasi`, `@raghavan`, `@balan-at-20s`, `@uru`, `@urubowplate` (background only). Remove every other attachment (L88). **10 s.** 2.39:1, no dialogue.
+
+## v3 (Aswanth 2026-12-01: start on his last frame of the previous clip (Selvan alone at the rail in profile, sunrise); he goes out to the left; in the crew room the food parcel in detailed close-up, a hug and goodbye lines; then the wheelhouse thanks to Aashaan. No towel. Two generations.)
+Lines (Aswanth's Manglish → Malayalam): BABU "അപ്പൊ ശരി, എപ്പോഴെങ്കിലും കാണാം." (OK then, we'll meet sometime.) · SELVAN "നിങ്ങൾ എന്റെ ജീവൻ രക്ഷിച്ചതിന് നന്ദിയുണ്ട്. എന്റെ മനസ്സിൽ എപ്പോഴും നിങ്ങൾ ഉണ്ടാവും." (Thank you for saving my life. You'll always be in my heart.) · SELVAN "എന്നാൽ ഞാൻ ആശാനെ കൂടെ ഒന്ന് കാണട്ടെ." (Then let me go and see Aashaan too.) · SELVAN "ആശാനേ, എല്ലാത്തിനും നന്ദിയുണ്ട്." (Aashaan, thank you for everything.) · AASHAAN "അതൊന്നും വേണ്ട സെൽവാ. ഇയാളെ രക്ഷിക്കാൻ ആയിരിക്കാം ദൈവം, നമ്മൾ ആ വഴി ആ സമയത്ത് തന്നെ പോയത്." (No need for all that, Selvan. Maybe it was God, to save you, that we went that way at that very time.)
+Time budget (L172): A 20 words, about 12.6 s in 28 s; B 17 words, about 10.7 s in 19 s. Voices: Babu (his saved voice), Selvan Angus, Aashaan Rinoy.
+
+### v3 A: crew room (28 s)
+Start frame: Aswanth's last frame of the previous clip (Selvan alone in profile at the rail, sunrise; start-frame slot). Attach: `@selvan-c2`, `@babu`, `@sasi`, `@raghavan`, `@suresh`, `@antony-at-20s-c2`, `@balan-at-20s`. **28 s.** 2.39:1.
+```
+SCENE CONTEXT
+Early morning, 1998, at sea, the uru moving. Continuing from the start image: Selvan stands alone at the rail in profile, looking out at the sunrise. He turns and goes inside. In the small, dim crew room all the crew are gathered. Babu gives him a banana-leaf food parcel for the journey and hugs him; Selvan thanks them all and goes to see Aashaan. One generation, eight shots joined by hard cuts.
+
+ACTIVE REFERENCES
+@selvan-c2: Selvan, about 45, thick black moustache, hair greying at the temples, in the brown striped shirt exactly as on this sheet and in the start image, nothing added or changed; bandages on his right forearm and right calf. 100% matches the reference.
+@babu: about 40, the ONLY heavy-set man with a round face and a red-and-white checked towel tied round his head, as on his sheet. 100% matches the reference.
+@sasi: about 35, the ONLY man with long black curly hair and a full beard, as on his sheet. 100% matches the reference.
+@raghavan: about 60, the ONLY man with short grey hair, a grey moustache, a white vest and a red-and-white towel round his neck, as on his sheet. 100% matches the reference.
+@suresh: about 30, short curly hair, thick moustache, green checked mundu, as on his sheet. 100% matches the reference.
+@antony-at-20s-c2: Antony, about 20, in his dry clothes exactly as on this sheet. 100% matches the reference.
+@balan-at-20s: Balan, about 20, faded blue short-sleeve shirt over a white vest, oiled side-parted hair, thin moustache, acne marks, as on his sheet; natural, matte, unretouched skin, never glossy. 100% matches the reference.
+
+THE CREW ROOM
+A small, low wooden room inside the hull: bare dark planks, deck beams close overhead, a low doorway with steps down from the deck, one narrow window letting in a slanting shaft of warm early-morning sunlight with dust floating in it; the rest dim. Rolled mats, a few bundles, a rope on a nail. Raghavan sits on a bench, Babu and Sasi stand near the doorway, Suresh sits on the floor, Antony leans by the wall, Balan stands apart in the far corner.
+
+FORMAT MODE
+One generation, 28 seconds, real time. SHOT 1: 0-2.5 s. SHOT 2: 2.5-4.5 s. SHOT 3: 4.5-8 s. SHOT 4: 8-11 s. SHOT 5: 11-13.5 s. SHOT 6: 13.5-21 s. SHOT 7: 21-26 s. SHOT 8: 26-28 s. Exactly seven hard cuts. Hand-held, a real operator's small sway. Runs the full 28 seconds.
+
+CAMERA AND ACTION
+SHOT 1 (0-2.5 s) — Starts exactly as the start image: Selvan in profile at the rail, the sun low over the sea on the right. He takes a breath, turns away from the sea and walks out of the frame to the LEFT.
+SHOT 2 (2.5-4.5 s) — Inside the crew room, wide, from inside looking at the low doorway: Selvan ducks in down the steps into the shaft of light; the crew look up at him from their places.
+SHOT 3 (4.5-8 s) — Extreme close-up, detailed: Babu's thick hands hold out a small parcel of food wrapped in a green banana leaf, slightly wilted and darkened at the folds, tied round twice with white thread, a little oil showing through the leaf; Selvan's bandaged hands come in and take it; Babu's hands close round Selvan's and press them.
+SHOT 4 (8-11 s) — Dialogue shot. Medium close-up of Babu, a clean single, face toward the camera within 30 degrees, eyes on Selvan just beside the lens: he says his line. Head steady, mouth fully visible.
+SHOT 5 (11-13.5 s) — Medium two-shot: Babu pulls Selvan into a tight hug, two firm pats on his back; Selvan's arm holding the parcel comes round Babu; Sasi and Suresh look on behind.
+SHOT 6 (13.5-21 s) — Dialogue shot. Close-up of Selvan, a clean single, the parcel held at his chest, face toward the camera within 30 degrees, his eyes moving across the crew just beside the lens: he says his first line. Head steady while speaking, mouth fully visible.
+SHOT 7 (21-26 s) — Dialogue shot. Medium close-up of Selvan, a clean single: a short pause, then his second line. Head steady, mouth fully visible; in the dim background, out of focus, Balan in the far corner with his arms folded.
+SHOT 8 (26-28 s) — Wide, as SHOT 2: Selvan turns and climbs the steps out through the low doorway into the bright morning; Raghavan gives a slow nod after him.
+
+ACTING & MICRO-EXPRESSION
+Selvan: baseline: tired, guarded; at the parcel his eyes drop and stay on it, lips press together, one swallow; in the hug his eyes close for a beat; on his line the voice low, a wet shine in the eyes but no tears falling, a slow breath out after "ഉണ്ടാവും".
+Babu: a wide, warm smile, eyes creased; in the hug his jaw works once. Raghavan: face still, only the slow nod. Balan: chin a little raised, mouth tight, one slow blink, arms never unfolded.
+Restrained and real: nobody looks into the lens. Real skin with pores, five fingers.
+
+REAL-WORLD PHYSICS
+The uru rolls slowly: the sunlight shaft slides across the floor and faces; the men shift their weight; dust drifts in the light; the banana leaf crinkles and gives a little under the fingers; in the hug Babu's weight pushes Selvan back half a step and the shirts crease and pull. Nothing moves by itself; every movement has a cause.
+
+LIGHTING
+SHOT 1: low golden sunrise from the right, as in the start image. Inside: dim, one warm shaft of morning sunlight from the narrow window on Selvan and the faces it falls on, soft shadow elsewhere; no lamp; faces readable.
+
+AUDIO
+Natural sound, no music. The sea and breeze on deck; inside, the creak of the hull, the crinkle of the banana leaf, the pats on the back, the steps; the lines clear. No sound effect on the cuts.
+
+DIALOGUE
+SHOT 4: BABU (Malayalam, Kollam coast, warm, a little gruff): "അപ്പൊ ശരി, എപ്പോഴെങ്കിലും കാണാം."
+SHOT 6: SELVAN (Malayalam with a soft Tamil accent, low, steady): "നിങ്ങൾ എന്റെ ജീവൻ രക്ഷിച്ചതിന് നന്ദിയുണ്ട്. എന്റെ മനസ്സിൽ എപ്പോഴും നിങ്ങൾ ഉണ്ടാവും."
+SHOT 7: SELVAN (quiet): "എന്നാൽ ഞാൻ ആശാനെ കൂടെ ഒന്ന് കാണട്ടെ."
+
+STYLE
+Photoreal 1998 Kerala period feature film, hand-held. Shot on a Sony Venice 2 full-frame digital cinema camera: wide dynamic range, clean shadows, soft highlight roll-off, true natural skin tones and skin texture, gentle filmic contrast.
+
+POSITIVE LOCKS
+Exactly seven hard cuts, hand-held. SHOT 1 starts exactly as the start image and Selvan leaves to the LEFT. The banana-leaf parcel shown in a detailed extreme close-up. Clean single close-ups for the lines, faces within 30 degrees of the lens, mouths clear, heads steady while speaking. Each man once, exactly as on his sheet; Balan apart, arms folded, face natural and matte. No towel given. No readable writing anywhere. Runs the full 28 seconds.
+```
+
+### v3 B: wheelhouse (19 s)
+Attach: `@selvan-c2`, `@ashaan`, `@wheelhouse`, `@urubowplate` (background only). Remove every other attachment (L88). **19 s.** 2.39:1.
+```
+SCENE CONTEXT
+Morning, 1998, inside the uru's wheelhouse, straight after the crew room. Selvan, holding the banana-leaf food parcel, comes in to thank Aashaan, who sits at the wheel steering. Aashaan answers him. One generation, four shots joined by hard cuts.
+
+ACTIVE REFERENCES
+@selvan-c2: Selvan, about 45, thick black moustache, hair greying at the temples, in the brown striped shirt exactly as on this sheet, nothing added or changed; bandages on his right forearm and right calf; holding a small green banana-leaf parcel tied with white thread. 100% matches the reference.
+@ashaan: Aashaan, the old head of the crew: cream half-sleeve shirt open over a white vest, one pair of spectacles in the vest neckline, white towel on his LEFT shoulder, white mundu, as on his sheet; on his stool at the wheel, one hand resting on a spoke. 100% matches the reference.
+@wheelhouse: the wheelhouse exactly as on this sheet: the wooden steering wheel on its post, dark wooden walls, the three large glass windows in front looking out over the deck to the bow. 100% matches the reference.
+@urubowplate (background only): the bow seen through the windows in the morning light. 100% matches the reference.
+
+FORMAT MODE
+One generation, 19 seconds, real time. SHOT 1: 0-3.5 s. SHOT 2: 3.5-6.5 s. SHOT 3: 6.5-16.5 s. SHOT 4: 16.5-19 s. Exactly three hard cuts. Hand-held, a real operator's small sway. Runs the full 19 seconds.
+
+CAMERA AND ACTION
+SHOT 1 (0-3.5 s) — Medium wide inside the wheelhouse from beside the wheel: Aashaan on his stool steering, the bright sea and the bow through the three glass windows; Selvan steps in through the side door, the parcel in his hands; Aashaan turns his head to him.
+SHOT 2 (3.5-6.5 s) — Dialogue shot. Close-up of Selvan, a clean single, face toward the camera within 30 degrees, eyes on Aashaan just beside the lens: his line. Head steady, mouth fully visible.
+SHOT 3 (6.5-16.5 s) — Dialogue shot. Close-up of Aashaan, a clean single, his face turned from the wheel toward Selvan, within 30 degrees of the lens, the windows' light on his face: his line, unhurried, with a small pause after "സെൽവാ". Head steady while speaking, mouth fully visible.
+SHOT 4 (16.5-19 s) — Medium, as SHOT 1: Selvan nods slowly; Aashaan reaches over and pats Selvan's forearm once, then turns back to the wheel and looks ahead through the windows.
+
+ACTING & MICRO-EXPRESSION
+Selvan: shoulders a little forward, thumbs pressing the parcel; he swallows before speaking; after Aashaan's words his brows draw up slightly and his eyes shine; a slow nod.
+Aashaan: baseline: calm, eyes on the sea; he turns, eyelids a little lowered; a small dismissive shake of the head on "അതൊന്നും വേണ്ട"; on "ദൈവം" his eyes lift briefly upward and come back to Selvan; the corner of his mouth softens at the end.
+Restrained and real: nobody looks into the lens. Real skin with pores, five fingers.
+
+REAL-WORLD PHYSICS
+The uru moves on, the bow rising and falling slowly beyond the windows; Aashaan's hand makes small corrections on the wheel spoke; the parcel's banana leaf crinkles under Selvan's thumbs; the morning light shifts a little on the faces with the roll. Nothing moves by itself; every movement has a cause.
+
+LIGHTING
+Morning: bright soft daylight about 4500K coming through the three front windows, lighting the faces from the side and front; the wooden walls darker; faces clear and natural.
+
+AUDIO
+Natural sound, no music. The engine's low steady thrum, the creak of the wheel, the sea beyond the glass, the crinkle of the leaf; the lines clear. No sound effect on the cuts.
+
+DIALOGUE
+SHOT 2: SELVAN (Malayalam with a soft Tamil accent, low): "ആശാനേ, എല്ലാത്തിനും നന്ദിയുണ്ട്."
+SHOT 3: AASHAAN (Malayalam, Kollam coast, old, slow, warm): "അതൊന്നും വേണ്ട സെൽവാ. ഇയാളെ രക്ഷിക്കാൻ ആയിരിക്കാം ദൈവം, നമ്മൾ ആ വഴി ആ സമയത്ത് തന്നെ പോയത്."
+
+STYLE
+Photoreal 1998 Kerala period feature film, hand-held. Shot on a Sony Venice 2 full-frame digital cinema camera: wide dynamic range, clean shadows, soft highlight roll-off, true natural skin tones and skin texture, gentle filmic contrast.
+
+POSITIVE LOCKS
+Exactly three hard cuts, hand-held. Only Selvan and Aashaan, exactly as on @selvan-c2 and @ashaan, inside the wheelhouse exactly as on @wheelhouse, the wheel only inside. Clean single close-ups for the lines, faces within 30 degrees of the lens, mouths clear, heads steady while speaking. Morning light. No readable writing anywhere. Runs the full 19 seconds.
+```
 
 ## v2 (Aswanth 2026-12-01: continues from the end of s24-sh18 (his frame: Antony and Selvan at the rail at sunrise); Antony goes in, Selvan follows; the goodbyes happen inside the dim crew room with all the crew; 14 s)
 Start frame: Aswanth's frame from the end of s24-sh18 (start-frame slot). Attach: `@selvan-c2`, `@antony-at-20s-c2`, `@babu`, `@sasi`, `@raghavan`, `@suresh`, `@balan-at-20s`. **14 s.** 2.39:1, no dialogue.
