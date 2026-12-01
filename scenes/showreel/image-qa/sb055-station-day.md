@@ -18,3 +18,10 @@ GPT Image 2.6, 2688 px, from @policestationc3plateday, the SB055 storyboard fram
 ✅ Antony's face clean (day of the arrest), wedding shirt and mundu, the watch on his LEFT wrist (the near arm); the SI with glasses, moustache, starred epaulettes
 ✅ the barred window with daylight and palms behind Antony; Gandhiji's portrait; the lamp off; files in red tape; rotary phone and brass bell
 ✅ the other candidate dropped: sweaty bruised face and an extra bracelet
+
+## @s44ash02start v2 · Continuity score 92/100 · Approved ("Approve", Ranjith 2026-12-01)
+Replaces v1 (Ranjith: "@s44ash02start does not look like antony"; then on the GPT remakes: "start frame should not look like a drawing it should have realism", "both have different antony", "you can always take the antony from previous shots", "who is in repo"). Made with Nano Banana from the take A stills (look), @policestationc3plateday, the SB055 storyboard frame and the SI sheet; then one edit pass putting in Antony from the take A start frame @s44ash01start and his court close-up @s44fantstart.
+✅ real photograph at full size: skin pores, creased cotton, peeling plaster and damp on the wall, real palms through the window; no drawn or painted look (L182)
+✅ Antony is the repo face (same as @s44fantstart and the take A frame); face three-quarter to the camera, eyes RIGHT on Ramachandran; no bruise, flower or chain; the watch on his LEFT wrist
+✅ Ramachandran at the RIGHT in the black chair facing LEFT; Gandhiji's portrait, bell, rotary phone, files in red tape; the lamp off
+⚠️ the SI's name plate shows faint unreadable marks; keep it soft. Rejected: one edit looked into the lens, one turned side-on
