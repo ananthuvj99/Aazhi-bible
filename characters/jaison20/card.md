@@ -22,4 +22,4 @@ Made by Ranjith on 2026-11-24 (Nano Banana 2.1) from the `@jaison2026` face, age
 `@jaison2026` (the same man in 2026).
 
 ## Voice
-Not assigned yet; one platform voice for both his looks, added to `voices/VOICES.md`. In 1998 his speech is plainer; by 2026 it is padded, corporate, full of English fillers (character-voices.md).
+**Platform voice: Thomas** (Empathic Literature Narrator), chosen by Jeena Johnachan on 2026-12-01; one voice for both his looks — see `voices/VOICES.md`. In 1998 his speech is plainer; by 2026 it is padded, corporate, full of English fillers (character-voices.md).

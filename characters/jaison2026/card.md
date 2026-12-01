@@ -25,4 +25,4 @@ Source: the Higgsfield element `Jaison-at-40`, brought into the bible by Ranjith
 `@jaison20` (the 1998 look).
 
 ## Voice
-Not assigned yet; the same platform voice as `@jaison20`. Register: padded 2026 corporate Malayalam with English code-mixing (`actually`, `basically`, `see`); never silent.
+**Platform voice: Thomas** (Empathic Literature Narrator), chosen by Jeena Johnachan on 2026-12-01; one voice for both his looks — see `voices/VOICES.md`. Register: padded 2026 corporate Malayalam with English code-mixing (`actually`, `basically`, `see`); never silent.
