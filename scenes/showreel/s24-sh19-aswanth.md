@@ -1,5 +1,5 @@
 # s24-sh19 (Aswanth) · morning: the crew's small goodbyes to Selvan before the island · 10 s · v1
-Status: **v3 ready (Aswanth, 2026-12-01): rail exit, crew-room goodbye with lines, then wheelhouse thanks (A 28 s + B 19 s)** · dialogue (Babu, Selvan, Aashaan) · Aswanth chose events 3 to 6 to fill the way to Katchatheevu; this is event 3: Babu gives Selvan a banana-leaf food parcel, Sasi a towel, Raghavan a slow nod; Balan stays apart, arms folded.
+Status: **A v6 APPROVED (Aswanth, 2026-12-01): crew cabin, parcel, lines synced · B wheelhouse (with @foodparcel) next** · dialogue (Babu, Selvan, Aashaan) · Aswanth chose events 3 to 6 to fill the way to Katchatheevu; this is event 3: Babu gives Selvan a banana-leaf food parcel, Sasi a towel, Raghavan a slow nod; Balan stays apart, arms folded.
 People (L125): Selvan (`@selvan-c2`), Babu, Sasi, Raghavan, Balan. Place (L164, L175): main deck at the plain flat-topped left rail.
 Attach: `@selvan-c2`, `@babu`, `@sasi`, `@raghavan`, `@balan-at-20s`, `@uru`, `@urubowplate` (background only). Remove every other attachment (L88). **10 s.** 2.39:1, no dialogue.
 
@@ -211,9 +211,70 @@ POSITIVE LOCKS
 Exactly three hard cuts, at 3.5, 6 and 8 s, hand-held. Five men, each once: Selvan in dry clothes exactly as on @selvan-c2; Babu gives the banana-leaf parcel; Sasi the towel; Raghavan the slow nod; Balan apart with his arms folded, his face natural and matte. On the open deck at the plain flat-topped rail. No dialogue. No readable writing anywhere. Runs the full 10 seconds.
 ```
 
+
+### v6 A: crew cabin, starts inside (29 s), APPROVED
+Attach: `@cabinnight`, `@urubowplate`, `@selvan-c2`, `@babu`, `@sasi`, `@raghavan`, `@suresh`, `@antony-at-20s-c2`, `@balan-at-20s`. No start frame.
+```
+SCENE CONTEXT
+Morning, 1998, at sea, inside our uru's small crew cabin. Selvan, rescued two nights ago, will be put ashore at the island today. All the crew are gathered. Babu gives him a big banana-leaf food parcel for the journey, says goodbye and hugs him; Selvan thanks them all and leaves to see Aashaan. One generation, seven shots joined by hard cuts.
+
+ACTIVE REFERENCES
+@cabinnight (room only): the cabin exactly as on this reference: the same walls, planks, beams and fittings, now in morning daylight. 100% matches the reference.
+@urubowplate (background only): the deck seen through the open door exactly as on this plate. 100% matches the reference.
+@selvan-c2: Selvan, about 45, thick black moustache, hair greying at the temples, deep lines round the eyes, in the brown striped shirt exactly as on this sheet; bandages on his right forearm and right calf. 100% matches the reference.
+@babu: about 40, the ONLY heavy-set man with a round face and a red-and-white checked towel tied round his head, white shirt, as on his sheet. 100% matches the reference.
+@sasi: about 35, the ONLY man with long black curly hair and a full beard, as on his sheet. 100% matches the reference.
+@raghavan: about 60, the ONLY man with short grey hair, a grey moustache, a white vest and a red-and-white towel round his neck, as on his sheet. 100% matches the reference.
+@suresh: about 30, short curly hair, thick moustache, green checked mundu, as on his sheet. 100% matches the reference.
+@antony-at-20s-c2: Antony, about 20, in his dry clothes exactly as on this sheet. 100% matches the reference.
+@balan-at-20s: Balan, about 20, faded blue shirt over a white vest, oiled side-parted hair, thin moustache, acne marks; natural, matte, unretouched skin, never glossy. 100% matches the reference.
+
+THE ROOM AND THE PARCEL
+The cabin as on @cabinnight, its door open to the deck, bright morning daylight coming in through the door and the small windows and filling the room softly; every face clearly lit; the lantern unlit, no flame anywhere. Raghavan sits on a bench, Sasi and Suresh stand near the wall, Antony beside them, Balan apart in the far corner with his arms folded.
+The parcel: a traditional pothichoru, a whole day's rice meal wrapped in a large fresh green banana leaf: BIG and bulging, about 30 cm long, 20 cm wide and 10 cm thick, heavy, carried in both hands; bright green leaf folded in layers, edges a little browned, tied both ways with thin coir string. Green banana leaf only, never paper, never a small packet.
+
+FORMAT MODE
+One generation, 29 seconds, real time. SHOT 1: 0-4 s. SHOT 2: 4-8 s. SHOT 3: 8-10.5 s. SHOT 4: 10.5-14 s. SHOT 5: 14-16.5 s. SHOT 6: 16.5-27 s. SHOT 7: 27-29 s. Exactly six hard cuts. Hand-held, a small sway. Runs the full 29 seconds.
+
+CAMERA AND ACTION
+SHOT 1 (0-4 s) — Wide, inside the cabin, from the far end toward the open door: Selvan stands in the middle of the room, the crew round him; Babu comes up to him carrying the big parcel in both hands.
+SHOT 2 (4-8 s) — Dialogue shot. Medium two-shot: Selvan and Babu stand in a slight V, both turned a little toward the camera, both faces three-quarter-front within 30 degrees of the lens. Babu holds out the parcel at chest height and says his first line; Selvan looks at it. Babu's head steady while he speaks, mouth fully visible.
+SHOT 3 (8-10.5 s) — Extreme close-up, detailed: the big bulging green banana-leaf parcel passes from Babu's thick hands into Selvan's bandaged hands; Selvan's arms dip with its weight; Babu's hands close over Selvan's and press them.
+SHOT 4 (10.5-14 s) — Dialogue shot. The camera stands where Selvan stands; Selvan is NOT in the frame. Only Babu's face, front-on, 85 mm close-up, brightly lit, eyes on Selvan just beside the lens: his second line. Head steady, mouth fully visible.
+SHOT 5 (14-16.5 s) — Medium two-shot: Babu pulls Selvan into a tight hug, two firm pats on his back; Selvan holds the parcel aside with one arm, the other round Babu; the crew look on.
+SHOT 6 (16.5-27 s) — Dialogue shot. The camera stands where Babu stands; Babu is NOT in the frame. Only Selvan's face, front-on, 85 mm close-up, brightly lit, the top of the parcel at the bottom of the frame, eyes moving across the crew just beside the lens: his first line; a pause of a breath; his second line; a small nod. Head steady while speaking, mouth fully visible the whole time.
+SHOT 7 (27-29 s) — Wide, as SHOT 1: Selvan turns and walks out through the open door onto the deck, the parcel in his arms; Raghavan gives a slow nod after him.
+
+ACTING & MICRO-EXPRESSION
+Selvan: baseline tired, guarded; at the parcel his eyes drop and stay on it, lips press together, one swallow; in the hug his eyes close for a beat; on his first line the voice low, a wet shine in the eyes, no tears falling, a slow breath out after "ഉണ്ടാവും"; before the second his eyes drop to the parcel and come back up.
+Babu: a wide, warm smile, eyes creased, a small catch of breath before the goodbye. Raghavan: face still, only the nod. Balan: mouth tight, one slow blink, arms never unfolded.
+Nobody looks into the lens. Real skin with pores, five fingers.
+
+REAL-WORLD PHYSICS
+The uru rolls slowly: the daylight shifts on the floor and faces; the men shift their weight; the heavy, soft parcel's leaves crinkle under the fingers; in the hug Babu's weight pushes Selvan back half a step, shirts creasing. Nothing moves by itself; every movement has a cause.
+
+LIGHTING
+Soft bright morning daylight from the door and windows; faces clear and evenly lit in every dialogue shot; no silhouettes; no lamp or flame lit.
+
+AUDIO
+Natural sound, no music. The creak of the hull, the sea outside, the crinkle of the leaves, the pats; the lines clear. No sound effect on the cuts.
+
+DIALOGUE
+SHOT 2: BABU (Malayalam, Kollam coast, warm, a little gruff), holding out the parcel: "ഇത് കുറച്ച് ഭക്ഷണമാണ്."
+SHOT 4: BABU (warm): "അപ്പൊ ശരി, എപ്പോഴെങ്കിലും കാണാം."
+SHOT 6, first: SELVAN (Malayalam, soft Tamil accent, low, steady): "നിങ്ങൾ എന്റെ ജീവൻ രക്ഷിച്ചതിന് നന്ദിയുണ്ട്. എന്റെ മനസ്സിൽ എപ്പോഴും നിങ്ങൾ ഉണ്ടാവും."
+SHOT 6, after a pause: SELVAN (quiet): "എന്നാൽ ഞാൻ ആശാനെ കൂടെ ഒന്ന് കാണട്ടെ."
+
+STYLE
+Photoreal 1998 Kerala period feature film, hand-held. Sony Venice 2 full-frame: wide dynamic range, soft highlight roll-off, true natural skin tones and texture, gentle filmic contrast.
+
+POSITIVE LOCKS
+Six hard cuts. The whole scene inside the cabin exactly as on @cabinnight, in daylight, the lantern unlit. The big bulging green banana-leaf parcel in both hands. Every speaking face front-on or three-quarter-front within 30 degrees of the lens, brightly lit, mouth visible, head steady; in the close-ups only the speaker is in the frame. Each man once, as on his sheet. No readable writing anywhere. Runs the full 29 seconds.
+```
 ## Generation results
 - v3 A [failed] 2026-12-01 (Aswanth): lipsync_no_face (dim room, quick cuts). Split into A1/A2, then merged back on his request (dialogue in the same clip for continuity).
 - v4 A merged 30 s [partial] (content 12): he liked the body behaviour and pattern, but the uru texture was different (no @uru/@urubowplate attached), a small paper-like parcel, and the lines didn't sync (Selvan in profile in the long two-shot).
 - v4.1 A (with @uru, @urubowplate, @cabinnight) [failed] (content 13): turned-post rail, two-shots instead of singles, lantern lit, a small parcel, exit the wrong way.
 - v5 A: regenerate with content (12) as the reference video: a slight-V two-shot, faces ≤30°, big pothichoru, refs attached (L189).
 - v3 B wheelhouse [failed]: Aashaan sat facing the camera with his back to the bow; fixed geography and eyelines (he faces the bow, the door on his RIGHT, he turns right). The newer B also came out bad; waiting for the crew scene to finish first.
+- v6 A [approved] 2026-12-01 (Aswanth): starts inside the cabin; Babu's "ഇത് കുറച്ച് ഭക്ഷണമാണ്" on giving the parcel; good take, lines synced. The parcel came out square, pale leaf, dark string: saved as `props/food-parcel/` (`@foodparcel`) for B and later shots.
