@@ -1,5 +1,5 @@
 # s24-sh19 (Aswanth) · morning: the crew's small goodbyes to Selvan before the island · 10 s · v1
-Status: **v3 ready (Aswanth, 2026-12-01): rail exit, crew-room goodbye with lines, then wheelhouse thanks (A 28 s + B 19 s)** · no dialogue · Aswanth chose events 3 to 6 to fill the way to Katchatheevu; this is event 3: Babu gives Selvan a banana-leaf food parcel, Sasi a towel, Raghavan a slow nod; Balan stays apart, arms folded.
+Status: **v3 ready (Aswanth, 2026-12-01): rail exit, crew-room goodbye with lines, then wheelhouse thanks (A 28 s + B 19 s)** · dialogue (Babu, Selvan, Aashaan) · Aswanth chose events 3 to 6 to fill the way to Katchatheevu; this is event 3: Babu gives Selvan a banana-leaf food parcel, Sasi a towel, Raghavan a slow nod; Balan stays apart, arms folded.
 People (L125): Selvan (`@selvan-c2`), Babu, Sasi, Raghavan, Balan. Place (L164, L175): main deck at the plain flat-topped left rail.
 Attach: `@selvan-c2`, `@babu`, `@sasi`, `@raghavan`, `@balan-at-20s`, `@uru`, `@urubowplate` (background only). Remove every other attachment (L88). **10 s.** 2.39:1, no dialogue.
 
