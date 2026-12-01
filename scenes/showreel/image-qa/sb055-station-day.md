@@ -1,0 +1,20 @@
+# IMAGE QA — SB055 station, day of the arrest (Ranjith, 2026-12-01)
+
+## @policestationc3plateday · Continuity score 92/100 · Approved ("Approve all three", Ranjith 2026-12-01)
+Nano Banana edit of @policestationc3platedusk: the same room and camera, daylight instead of dusk.
+✅ same desk, chairs, Gandhiji's garlanded portrait, barred window LEFT, almirah and cupboard RIGHT, rotary phone, brass bell, files in red tape
+✅ window now daylight with palms; the desk lamp switched off; no people, no readable text
+⚠️ light is a little softer than the front-office plate @policestationc2plate; keep about 5600K in prompts
+
+## @s44ash01start · Continuity score 90/100 · Approved ("Approve all three", Ranjith 2026-12-01)
+GPT Image 2.6, 2688 px, from @policestationc2plate, @antonywedding and Antony's face sheet.
+✅ the front office of @policestationc2plate: desks with frosted partitions LEFT, the bench RIGHT, Gandhiji's portrait and the SI's doorway (empty, half dark) at the back
+✅ Antony alone on the bench, leaning forward, in his wedding shirt and gold-bordered mundu, NO flower, NO bruise, barefoot; the father's watch with the brown strap on his LEFT wrist
+⚠️ the writing constable at the far left wears chevrons and a beret; not a registered constable: keep him soft and silent (L187), he never speaks
+
+## @s44ash02start · Continuity score 91/100 · Approved ("Approve all three", Ranjith 2026-12-01)
+GPT Image 2.6, 2688 px, from @policestationc3plateday, the SB055 storyboard frame, @antonywedding, the SI sheet. New camera c5-side.
+✅ side two-shot as in the storyboard: Antony at the LEFT facing RIGHT, the SI behind the desk at the RIGHT facing LEFT (matches c3, where he looks LEFT at his visitors)
+✅ Antony's face clean (day of the arrest), wedding shirt and mundu, the watch on his LEFT wrist (the near arm); the SI with glasses, moustache, starred epaulettes
+✅ the barred window with daylight and palms behind Antony; Gandhiji's portrait; the lamp off; files in red tape; rotary phone and brass bell
+✅ the other candidate dropped: sweaty bruised face and an extra bracelet
