@@ -25,3 +25,8 @@ Replaces v1 (Ranjith: "@s44ash02start does not look like antony"; then on the GP
 ✅ Antony is the repo face (same as @s44fantstart and the take A frame); face three-quarter to the camera, eyes RIGHT on Ramachandran; no bruise, flower or chain; the watch on his LEFT wrist
 ✅ Ramachandran at the RIGHT in the black chair facing LEFT; Gandhiji's portrait, bell, rotary phone, files in red tape; the lamp off
 ⚠️ the SI's name plate shows faint unreadable marks; keep it soft. Rejected: one edit looked into the lens, one turned side-on
+
+## @s44bsh01start · Continuity score 95/100 · Approved (Ranjith sent it as take B's last frame, 2026-12-01)
+The real last frame of the kept s44a-sh02 take, saved without upscaling (L182).
+✅ real footage: the same room, light, positions and faces as @s44ash02start; Antony LEFT facing RIGHT, Ramachandran RIGHT facing LEFT; the watch on Antony's LEFT wrist; the lamp off
+⚠️ only 1255 px wide; attach @s44ash02start as the full-detail continuity reference with it
