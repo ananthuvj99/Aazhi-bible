@@ -1,0 +1,93 @@
+{
+ "title": "SB044 · The marriage is arranged (vivaaham theerumaanikkunnu)",
+ "subtitle": "s35 · about 4:30 p.m., 1998 · Malayalam · no emotion tag · 21:9 · Jeena Johnachan",
+ "out": "scenes/showreel/storyboards/sb044-storyboard.png",
+ "panels": [
+  {
+   "shot": "s35-sh01",
+   "image": "locations/house-exterior/plates/houseexterior-c3-plate.jpg",
+   "title": "The families together (wide, silent)",
+   "time": "10 s",
+   "beats": [
+    "0–3 s hold",
+    "3–7 s push-in",
+    "Clara glances at Antony",
+    "7–10 s still"
+   ],
+   "refs": "@houseexteriorc3plate · @rosamma · @antonyveranda · @clarafather · @claramother · @claraveranda"
+  },
+  {
+   "shot": "s35-sh02",
+   "image": "characters/rosamma/sheet.png",
+   "title": "Rosamma: a date after the next voyage",
+   "time": "12 s",
+   "beats": [
+    "0–2.4 s turns to Clara's father",
+    "3–9 s line, warm and sure",
+    "9–12 s nod"
+   ],
+   "refs": "@rosamma · @housefullview"
+  },
+  {
+   "shot": "s35-sh03",
+   "image": "characters/claramother/sheet.jpg",
+   "title": "Clara's mother: that works",
+   "time": "10 s",
+   "beats": [
+    "0–2.4 s nods",
+    "2.8–7.4 s line, glad",
+    "7.4–10 s smile, glance at Clara"
+   ],
+   "refs": "@claramother"
+  },
+  {
+   "shot": "s35-sh04",
+   "image": "characters/clarafather/sheet.jpg",
+   "title": "Clara's father: I'll speak to the church",
+   "time": "8 s",
+   "beats": [
+    "0–2.2 s sits up",
+    "2.6–6.2 s line, calm",
+    "6.2–8 s nod"
+   ],
+   "refs": "@clarafather"
+  },
+  {
+   "shot": "s35-sh05",
+   "image": "characters/claraveranda/sheet.jpg",
+   "title": "Clara: whatever you decide",
+   "time": "8 s",
+   "beats": [
+    "0–2.4 s eyes up to her father",
+    "2.8–4.8 s line, shy",
+    "glance at Antony"
+   ],
+   "refs": "@claraveranda"
+  },
+  {
+   "shot": "s35-sh06",
+   "image": "characters/antonyveranda/sheet.jpg",
+   "title": "Antony: that's what I'd say too",
+   "time": "8 s",
+   "beats": [
+    "0–2.2 s Clara, then her father",
+    "2.8–4.8 s line, eager",
+    "glance at Clara"
+   ],
+   "refs": "@antonyveranda · @housefullview"
+  },
+  {
+   "shot": "blocking",
+   "image": "scenes/showreel/storyboards/sb044-blocking.png",
+   "title": "3D blocking (grey-box)",
+   "time": "—",
+   "beats": [
+    "Bench against the wall, chairs facing it",
+    "Clara behind her mother",
+    "Wide from the yard"
+   ],
+   "refs": "planning only"
+  }
+ ],
+ "footer": "Storyboard only. Never attach this sheet to a generation."
+}
