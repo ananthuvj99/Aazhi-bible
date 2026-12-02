@@ -282,9 +282,9 @@ mark{background:rgba(243,201,105,.35);color:inherit;border-radius:3px}
 
 <script>
 const REPO = "ananthuvj99/Aazhi-bible";
-const PEOPLE = ["Ananthu","Ranjith","Aswanth"];
-const COLOR = {Ananthu:"#5ad8ff",Ranjith:"#f3c969",Aswanth:"#b18cff"};
-const ALIAS = {ananthu:"Ananthu",anandu:"Ananthu",ananthuvj99:"Ananthu",ranjith:"Ranjith",renjith:"Ranjith",ranjit:"Ranjith",aswanth:"Aswanth",ashwanth:"Aswanth",ashwin:"Aswanth"};
+const PEOPLE = ["Ananthu","Ranjith","Aswanth","Jeena","Agnes","Kumaran"];
+const COLOR = {Ananthu:"#5ad8ff",Ranjith:"#f3c969",Aswanth:"#b18cff",Jeena:"#ff8fb8",Agnes:"#6ee7a8",Kumaran:"#ff9d5c"};
+const ALIAS = {ananthu:"Ananthu",anandu:"Ananthu",ananthuvj99:"Ananthu",ranjith:"Ranjith",renjith:"Ranjith",ranjit:"Ranjith",aswanth:"Aswanth",ashwanth:"Aswanth",ashwin:"Aswanth",jeena:"Jeena","jeena johnachan":"Jeena",agnes:"Agnes",kumaran:"Kumaran"};
 const TABS = [["live","Live"],["team","Team"],["showreel","Showreel"],["gens","Generations"],["learn","Learnings"],["rules","Rules"],["assets","Assets"]];
 let D = null, lastSync = 0, online = true;
 const $ = s => document.querySelector(s);
@@ -292,7 +292,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const md = s => window.marked ? marked.parse(s || "") : `<pre>${esc(s)}</pre>`;
 const now = () => Date.now() / 1000;
 function ago(t){const s=now()-t;if(s<60)return"just now";if(s<3600)return Math.floor(s/60)+" min ago";if(s<86400)return Math.floor(s/3600)+" h ago";return Math.floor(s/86400)+" d ago"}
-function state(t){const s=now()-t;return s<900?["active","Active now","var(--ok)"]:s<7200?["recent","Recently active","var(--warn)"]:["idle","Last push "+ago(t),"var(--idle)"]}
+function state(t){const s=now()-t;return s<900?["active","Active now","var(--ok)"]:s<7200?["recent","Recently active","var(--warn)"]:["idle",t?"Last push "+ago(t):"No pushes yet","var(--idle)"]}
 function credit(msg, author){
   const m = msg.match(/^\s*([A-Za-z]+)(?:\s*\([^)]*\))?\s*:/); if (m && ALIAS[m[1].toLowerCase()]) return ALIAS[m[1].toLowerCase()];
   const f = author.match(/for (\w+)/); if (f && ALIAS[f[1].toLowerCase()]) return ALIAS[f[1].toLowerCase()];
@@ -302,7 +302,7 @@ function kindOf(msg){const s=msg.replace(/^\s*[A-Za-z]+(?:\s*\([^)]*\))?\s*:\s*/
   for(const k of ["asset","lesson","win","shot","continuity","rule","plan","story","undo"]) if(s.startsWith(k)) return k;
   if(/\bL\d+\b/.test(msg))return"lesson"; if(/\bW\d+\b/.test(msg))return"win"; return"other"}
 const real = () => D.commits.filter(c => !c.merge);
-const PHOTO = {Ananthu:"avatars/ananthu.jpg",Ranjith:"avatars/ranjith.jpg",Aswanth:"avatars/aswanth.jpg"};
+const PHOTO = {Ananthu:"avatars/ananthu.jpg",Ranjith:"avatars/ranjith.jpg",Aswanth:"avatars/aswanth.jpg",Jeena:"avatars/jeena.jpg",Agnes:"avatars/agnes.jpg",Kumaran:"avatars/kumaran.jpg"};
 const IMG = Object.fromEntries(PEOPLE.map(p=>{const i=new Image();i.src=PHOTO[p];return[p,i]}));
 const face = (p,cls="av") => PHOTO[p]?`<img class="${cls}" src="${PHOTO[p]}" alt="${esc(p)}" style="border-color:${COLOR[p]||"#8ea3c2"}">`:`<span class="${cls}" style="background:${COLOR[p]||"#8ea3c2"}">${esc((p||"?")[0])}</span>`;
 let TF={preset:"7 days",from:"",to:"",who:null};
@@ -347,7 +347,7 @@ const Orbit=(function(){
   cv.addEventListener("pointerleave",()=>{hover=null;tip.classList.remove("on")});
   cv.addEventListener("click",()=>{if(hover){TF.who=hover;tab("team");renderTeam()}});
   function layout(){const core={x:W*.62,y:H*.52},R=Math.min(W,H)*.2;
-    PEOPLE.forEach((p,i)=>{const a=(-.5+i/(PEOPLE.length-1))*1.15;nodes[p]={x:W*.16,y:H*.5+Math.sin(a)*H*.36,core,R}});return{core,R}}
+    const n=PEOPLE.length,top=H*.1,span=H*.8;PEOPLE.forEach((p,i)=>{nodes[p]={x:W*.16,y:top+span*i/(n-1),core,R}});return{core,R}}
   function curve(a,b,t){const c1x=a.x+(b.x-a.x)*.55,c1y=a.y,c2x=a.x+(b.x-a.x)*.45,c2y=b.y;const u=1-t;
     return{x:u*u*u*a.x+3*u*u*t*c1x+3*u*t*t*c2x+t*t*t*b.x,y:u*u*u*a.y+3*u*u*t*c1y+3*u*t*t*c2y+t*t*t*b.y}}
   function emit(p,n=1,back=false){for(let i=0;i<n;i++)parts.push({p,t:-i*.06,v:.004+Math.random()*.004,back})}
@@ -389,7 +389,7 @@ const Orbit=(function(){
       else{cx.fillStyle="#021018";cx.font=`700 ${12*dpr}px Orbitron`;cx.textAlign="center";cx.fillText(p[0],n.x-38*dpr,n.y+4*dpr)}
       cx.textAlign="left";cx.fillStyle="#e6efff";cx.font=`600 ${12.5*dpr}px Inter`;cx.fillText(p,n.x-18*dpr,n.y-3*dpr);
       cx.fillStyle=n.st==="active"?"#3ee6a0":n.st==="recent"?"#ffc15a":"#8ea3c2";cx.font=`${10.5*dpr}px Inter`;
-      const last=D?Math.max(0,...real().filter(c=>c.who===p).map(c=>c.t)):0;cx.fillText(n.st==="active"?"● active now":"pushed "+ago(last),n.x-18*dpr,n.y+13*dpr)}
+      const last=D?Math.max(0,...real().filter(c=>c.who===p).map(c=>c.t)):0;cx.fillText(n.st==="active"?"● active now":last?"pushed "+ago(last):"no pushes yet",n.x-18*dpr,n.y+13*dpr)}
     requestAnimationFrame(tick)}
   function roundRect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
   requestAnimationFrame(tick);

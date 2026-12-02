@@ -10,11 +10,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "ananthuvj99/Aazhi-bible"
 RAW = f"https://raw.githubusercontent.com/{REPO}/main/"
-PEOPLE = ["Ananthu", "Ranjith", "Aswanth"]
+PEOPLE = ["Ananthu", "Ranjith", "Aswanth", "Jeena", "Agnes", "Kumaran"]
 ALIASES = {
     "ananthu": "Ananthu", "anandu": "Ananthu", "ananthuvj99": "Ananthu",
     "ranjith": "Ranjith", "renjith": "Ranjith", "ranjit": "Ranjith",
     "aswanth": "Aswanth", "ashwanth": "Aswanth", "ashwin": "Aswanth",
+    "jeena": "Jeena", "jeena johnachan": "Jeena",
+    "agnes": "Agnes", "kumaran": "Kumaran",
 }
 KINDS = ["asset", "lesson", "win", "shot", "continuity", "rule", "plan", "story", "undo"]
 
