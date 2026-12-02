@@ -251,7 +251,7 @@ When @antonyhome says "ഓ, ഈ അമ്മ! എന്നാ ഞാൻ പോ�
 Brief (Ananthu): Amma keeps doing her household work; Antony stands near her, says "ഓ, ഈ അമ്മ! എന്നാ ഞാൻ പോയി കുളിച്ചിട്ട് വരാം.", then walks slowly out through the kitchen door; Amma carries on. Same @1calast angle, locked; he leaves through the open white side door at the right edge of that frame onto the sand. Replaces v3.1 (not generated). 15 s, 21:9, [playful], Antony = Mahendran J.
 Attach: @1calast (start image), @antonyhome (full, 0–11.5 s), @rosamma (from behind).
 Reviewed: continuity director (door reading confirmed from the image; turn away from the lens; filter-safe words; no tilt; one Antony) and prompt QA 84 → about 96 (door on his left-shoulder side, 15 s, natural walk, under 7.6k characters).
-Open: the @1calast INDEX row and kitchen card call this opening a shutter; record it as a side door to the sand once Ananthu approves. Next shot (2-bath) picks him up coming from the sand side.
+Resolved (Ananthu, 2026-12-02): the opening is a side door to the sand; INDEX row, kitchen card and cameras.md updated. Next shot (2-bath) picks him up coming from the sand side.
 
 ```
 SCENE CONTEXT

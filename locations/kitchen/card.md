@@ -22,3 +22,4 @@ Full width across the rear (north) of the house. Sheet view: camera at south ent
 
 ## Notes
 - The two Sacred Heart pictures belong to the kitchen only (L2).
+- **Side door to the sand (Ananthu, 2026-12-02):** in the close over-Rosamma's-shoulder angle (`@1calast`, 1C-a / 1D-exit), the white opening beside Antony at the right of the soot stain is a full-height side door with two white wooden leaves, opening onto sunlit sand and the sea. It is a door, not the barred window and not a shutter; Antony leaves the kitchen through it in 1D-exit v4.

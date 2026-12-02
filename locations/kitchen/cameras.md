@@ -15,3 +15,4 @@ Camera positions belong to this location and never change number; a new spot tak
 | Camera position, looking toward… | What is seen | IDs to add (mode) |
 |---|---|---|
 | Kitchen, toward the passage doors | passage, front door light at the far end | @kitchenclean (full), @hallclean (background-only) |
+| Close over Rosamma's right shoulder at the stove, toward Antony (`@1calast`) | soot stain in the centre, steel-plate shelf at the far left, Antony at the right; beside him the open white side door (two leaves) with sunlit sand and sea beyond | @1calast (start image only; never with @kitchenclean, L176) |
