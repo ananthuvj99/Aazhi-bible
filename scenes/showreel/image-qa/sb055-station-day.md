@@ -30,3 +30,10 @@ Replaces v1 (Ranjith: "@s44ash02start does not look like antony"; then on the GP
 The real last frame of the kept s44a-sh02 take, saved without upscaling (L182).
 ✅ real footage: the same room, light, positions and faces as @s44ash02start; Antony LEFT facing RIGHT, Ramachandran RIGHT facing LEFT; the watch on Antony's LEFT wrist; the lamp off
 ⚠️ only 1255 px wide; attach @s44ash02start as the full-detail continuity reference with it
+
+## @s44dsh01start · Continuity score 93/100 · Approved ("Approve", Ranjith 2026-12-02)
+Made with Nano Banana from the kept SB055 take B frame @s44ash02start (look, room, faces), Antony's court close-up @s44fantstart, the @constables sheet, the SI sheet and the SB058 storyboard frame; one edit pass put back Ramachandran's stars, strip, lanyard and fuller hair (the first pass lost them; an edit that also attached the old frame copied it whole and was rejected).
+✅ real photograph at full size; Antony checked side by side with @s44ash02start: same face and hair (L182)
+✅ Antony LEFT facing RIGHT, no bruise, watch on the LEFT wrist; Ramachandran standing at the RIGHT facing LEFT; both constables behind Antony by the window
+✅ the same room, light and c5-side angle as @s44ash02start; the lamp off
+⚠️ the shoulder title on Ramachandran's epaulette has tiny unreadable marks; prompts keep all words unreadable
