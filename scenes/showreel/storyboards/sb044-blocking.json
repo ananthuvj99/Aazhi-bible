@@ -1,0 +1,173 @@
+{
+ "title": "SB044 · The marriage is arranged · blocking",
+ "subtitle": "Grey-box, metres. The house wall at the top (north), the yard below; sun from the west (left).",
+ "out": "scenes/showreel/storyboards/sb044-blocking.png",
+ "eye": [
+  -6,
+  -10,
+  7
+ ],
+ "target": [
+  0.5,
+  0,
+  0.8
+ ],
+ "size": [
+  1600,
+  1000
+ ],
+ "objects": [
+  {
+   "type": "box",
+   "center": [
+    0,
+    1.0,
+    1.5
+   ],
+   "size": [
+    8,
+    0.3,
+    3
+   ],
+   "color": "#b8d4e8",
+   "label": "house wall"
+  },
+  {
+   "type": "box",
+   "center": [
+    -1.2,
+    0.9,
+    1.0
+   ],
+   "size": [
+    1.0,
+    0.2,
+    2.0
+   ],
+   "color": "#2a4fa0",
+   "label": "blue door"
+  },
+  {
+   "type": "box",
+   "center": [
+    0.5,
+    -0.8,
+    0.0
+   ],
+   "size": [
+    8,
+    3.2,
+    0.2
+   ],
+   "color": "#a8452a",
+   "label": "veranda floor"
+  },
+  {
+   "type": "box",
+   "center": [
+    0.6,
+    0.6,
+    0.25
+   ],
+   "size": [
+    1.8,
+    0.4,
+    0.5
+   ],
+   "color": "#5a3a22",
+   "label": "bench"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    0.0,
+    0.5,
+    0
+   ],
+   "color": "#c9c3a8",
+   "label": "Rosamma"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    1.1,
+    0.5,
+    0
+   ],
+   "color": "#8a2a3a",
+   "label": "Antony"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    0.2,
+    -1.0,
+    0
+   ],
+   "color": "#f0f0f0",
+   "label": "Clara's father"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    1.2,
+    -1.0,
+    0
+   ],
+   "color": "#5a8a3a",
+   "label": "Clara's mother"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    1.6,
+    -1.7,
+    0
+   ],
+   "color": "#f0a880",
+   "label": "Clara"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    0.5,
+    -8,
+    1.5
+   ],
+   "look": [
+    0.5,
+    0,
+    1.2
+   ],
+   "label": "c3 wide (sh01)"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    0.5,
+    -1.3,
+    1.5
+   ],
+   "look": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "label": "c4 in (sh02, sh06)"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    0.8,
+    0.1,
+    1.5
+   ],
+   "look": [
+    0.8,
+    -1.5,
+    1.2
+   ],
+   "label": "c5 out (sh03-05)"
+  }
+ ]
+}
