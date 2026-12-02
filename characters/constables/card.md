@@ -16,3 +16,6 @@ Two 1998 Kerala Police constables side by side: Constable 1 about 40, stocky, he
 
 ## When to attach
 SB060 (escorting Antony in the dock), and any station or escort scene that needs constables. Mode full. Both men never speak unless a shot gives one a line (then add a voice).
+
+## Voice
+The older constable (about 40, stocky) speaks in SB058: platform voice **Samar** (Angry and intense character), set by Ranjith 2026-12-02. A rough, loud, hard male voice. The younger one stays silent.
