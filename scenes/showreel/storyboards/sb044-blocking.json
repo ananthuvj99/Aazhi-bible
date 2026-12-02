@@ -29,7 +29,7 @@
     0.3,
     3
    ],
-   "color": "#b8d4e8",
+   "color": "#e8dca0",
    "label": "house wall"
   },
   {
@@ -44,8 +44,8 @@
     0.2,
     2.0
    ],
-   "color": "#2a4fa0",
-   "label": "blue door"
+   "color": "#2e6b3a",
+   "label": "green door"
   },
   {
    "type": "box",
@@ -60,7 +60,7 @@
     0.2
    ],
    "color": "#a8452a",
-   "label": "veranda floor"
+   "label": "sit-out floor"
   },
   {
    "type": "box",
