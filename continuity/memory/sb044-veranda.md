@@ -8,7 +8,7 @@ Antony: 24, small maroon-and-white check half-sleeve shirt, white mundu with a t
 Clara: about 20, soft lavender cotton saree with a thin silver zari border, the pallu over her LEFT shoulder, long plait, small gold cross, wooden-bead bangles right wrist, gold bangles left.
 Clara's father: about 52, greying short hair and moustache, weathered skin, white half-sleeve shirt, white mundu, a small dark wooden cross on a black cord, steel watch on his left wrist.
 Clara's mother: about 46, low bun with a few grey strands, leaf-green cotton saree with a darker border, gold cross, thin gold bangles.
-Seats: Rosamma on the bench nearest the door, Antony beside her at the bench's far end; Clara's father on the chair facing Rosamma, Clara's mother on the chair facing Antony; a small low wooden table between the bench and the chairs with three white tea cups of milk tea; Clara standing just behind her mother's chair, one hand on its back.
+Seats: Rosamma at the end of the bench nearest the door and Antony at its far end, with space between them; facing them about 2 m away, on three plain wooden chairs on the sand just below the sit-out step, Clara's father facing Rosamma, Clara's mother in the middle and Clara on the chair nearest Antony; a small low wooden table with three tea cups between; comfortable space between everyone.
 ```
 
 Eyelines: Rosamma faces Clara's father (left of the lens in her single); Antony looks right to Clara, left to her father; Clara's mother and father look right of the lens to Rosamma; Clara looks right of the lens to her father. Backgrounds of all singles in words only; the wide uses @clarahousec1plate.
