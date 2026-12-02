@@ -3,7 +3,7 @@ id: "@claraveranda"
 type: character
 created_by: Jeena Johnachan
 created: 2026-12-02
-status: approved
+status: retired
 image: sheet.jpg
 used_in: [SB044]
 continuity_score: 90
@@ -21,3 +21,5 @@ SB044, the wedding is fixed on Antony's veranda (Jeena's costume choice, 2026-12
 
 ## Voice
 **Platform voice: Aadhira** — see `voices/VOICES.md`.
+
+Retired 2026-12-02 (Jeena): replaced by `@claralavender` before any take.

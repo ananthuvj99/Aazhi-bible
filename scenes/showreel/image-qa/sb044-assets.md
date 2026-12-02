@@ -1,3 +1,4 @@
+IMAGE QA — characters/claralavender/sheet.jpg (@claralavender) · 90/100 · Matches (replaces @claraveranda, retired)
 IMAGE QA — characters/claraveranda/sheet.jpg (@claraveranda) · 90/100 · Matches
 IMAGE QA — characters/antonyveranda/sheet.jpg (@antonyveranda) · 89/100 · Matches
 IMAGE QA — characters/clarafather/sheet.jpg (@clarafather) · 85/100 · New character

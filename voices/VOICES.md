@@ -10,7 +10,7 @@ To change a voice or add one: edit this table and the character's `card.md` (Voi
 | Rosamma | `@rosamma` | **Samitha** | Soft, Clear, Expressive | Ananthu (list, 2026-11-08) |
 | Aashaan | `@aashaan` | **Rinoy** | Professional narrator | Ananthu (list, 2026-11-08) |
 | Selvan | `@selvan` | **Angus** | Calm, measured | Ananthu (list, 2026-11-08) |
-| Clara | `@clara20` `@clarabride` `@claracourt` `@clarahill` `@claraveranda` | **Aadhira** | Young Malayalam Companion | Ananthu (list, 2026-11-08) |
+| Clara | `@clara20` `@clarabride` `@claracourt` `@clarahill` `@claralavender` | **Aadhira** | Young Malayalam Companion | Ananthu (list, 2026-11-08) |
 | Babu | `@babu` | **Dera** | Expressive, Smooth, Elegant | Ananthu (list, 2026-11-08) |
 | Raghavan | `@raghavan` | **Nguyen Tue** | Zen master | Ananthu (list, 2026-11-08) |
 | Sasi | `@sasi` | **Samar** | Angry and intense character | Ananthu (list, 2026-11-08) |
