@@ -5,7 +5,7 @@ Place: the front veranda of Antony's small tiled house on the Alappad coast, 199
 Light: about 4:30 p.m., the low sun from the west coming in under the veranda roof as warm side light, about 4000K, soft bounce from the red floor.
 Rosamma: early 50s, kind face, grey-streaked hair in a low bun, cream cotton saree with a small blue floral print, mid-blue blouse, gold cross; no sandals at home.
 Antony: 24, small maroon-and-white check half-sleeve shirt, white mundu with a thin gold border, thin silver chain, light stubble; no sandals.
-Clara: about 20, soft peach cotton saree with a gold zari border, the pallu over her LEFT shoulder, long plait, small gold cross, wooden-bead bangles right wrist, gold bangles left.
+Clara: about 20, soft lavender cotton saree with a thin silver zari border, the pallu over her LEFT shoulder, long plait, small gold cross, wooden-bead bangles right wrist, gold bangles left.
 Clara's father: about 52, greying short hair and moustache, weathered skin, white half-sleeve shirt, white mundu, a small dark wooden cross on a black cord, steel watch on his left wrist.
 Clara's mother: about 46, low bun with a few grey strands, leaf-green cotton saree with a darker border, gold cross, thin gold bangles.
 Seats: Rosamma on the bench nearest the door, Antony beside her at the bench's far end; Clara's father on the chair facing Rosamma, Clara's mother on the chair facing Antony; Clara standing just behind her mother's chair, one hand on its back.
