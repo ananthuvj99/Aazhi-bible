@@ -56,3 +56,8 @@ Made with Nano Banana from @policestationc6platenight, @claracourt, @constables,
 Made with Nano Banana from @s44esh01start, @claracourt, @jaison20 and @policestationc6platenight; a tighter two-shot after the door is shut.
 ✅ real photograph at full size; Clara close to the @claracourt face; the door shut behind her
 ✅ Jaison's RIGHT hand on Clara's LEFT shoulder (the prompt says the same); watch on his LEFT wrist
+
+## @s44esh02start · Continuity score 92/100 · Approved ("Approve all three", Ranjith 2026-12-02; "yes we can have a small shot showing antony as a cutway")
+Made with Nano Banana from @policestationc2platenight, @antonycustody and @constables.
+✅ real photograph at full size; Antony's face matches the repo face; bruise on the LEFT cheek, watch on the LEFT wrist
+✅ the same room, desks, portrait and bench as @policestationc2platenight; the door half open at the RIGHT
