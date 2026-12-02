@@ -12,6 +12,7 @@ Source storyboard: https://aazhi-storyboard.vercel.app/#p=14&lang=ml
 | SB023 | Aashaan's confidence | SB023 | SB023-SINGLES, three single-line shots | draft, two references missing |
 | s33 | Adwaithan's tea shop: Antony's unpaid tea bill | SB041 | Approved: s33-sh01 v1.6 (Adwaithan pours, the old bill), s33-sh02 v1.7 (Antony: in charge now, no bill for tea), s33-sh03 v1.4 (Adwaithan: and this one?), s33-sh04 v1.10 (Antony: put it on the old bill, pull-back) | complete (Jeena Johnachan, 2026-11-25) |
 | s34 | The hilltop reunion: Clara's pretend sulk, the embrace | SB042 | Approved: s34-sh01 v1.2 (Clara: ten days became eleven), s34-sh02 v1.3 (Antony walks to her: today is the tenth), s34-sh03 v1.2 (Clara: don't talk to me, shrugs him off), s34-sh04 v1.2 (he turns her to him, the embrace) | complete (Jeena Johnachan, 2026-11-30) |
+| s34b | Two watching men: Jaison and Balan watch the couple from the foot of the hill | SB043 | Approved: s34b-sh01 v1 (the two watchers, wide), s34b-sh02 v1.1 (Balan's hand on Jaison's shoulder: look over there), s34b-sh03 v1.2 (Jaison: so this is how it turned out), s34b-sh04 v1.3 (Balan: closed-mouth hum) | complete (Jeena Johnachan, 2026-12-02) |
 
 (2026-11-04 note) Scene 1 runs ~38 s. To stay near 60 s, Scenes 2–4 get ~22 s together, or the showreel runs ~75 s — decision pending.
 
