@@ -51,3 +51,8 @@ Made with Nano Banana from @policestationc6platenight, @claracourt, @constables,
 ✅ real photograph at full size, no dot pattern, the blend edge invisible
 ✅ constable LEFT in the doorway, Clara middle facing LEFT, Jaison RIGHT by the post; door half open; one watch on Jaison's LEFT wrist
 ⚠️ the constable's shoulder title has tiny unreadable marks; the prompt keeps all words unreadable
+
+## @s44esh03start · Continuity score 90/100 · Approved ("Approve all three", Ranjith 2026-12-02)
+Made with Nano Banana from @s44esh01start, @claracourt, @jaison20 and @policestationc6platenight; a tighter two-shot after the door is shut.
+✅ real photograph at full size; Clara close to the @claracourt face; the door shut behind her
+✅ Jaison's RIGHT hand on Clara's LEFT shoulder (the prompt says the same); watch on his LEFT wrist
