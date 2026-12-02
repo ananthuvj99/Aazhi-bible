@@ -92,6 +92,14 @@ Platform IDs have no hyphens or underscores. Never print a name inside an image.
 - One item per commit, so any one of them can be undone alone. The message starts with the creator's name, then the type: `Ranjith: asset: Clara's mother (@claramother)`, `Ranjith: lesson: door side flips between angles (L67)`, `Ranjith: win: yard staging held (W8)`, `Ranjith: shot: s03-sh02 v3`, `Ranjith: rule: ...`, `Ranjith: undo: ...`.
 - No pull requests: everyone's work reaches `main` directly (see `rules/workflow.md`). Work on your own shots; editing someone else's approved shot needs their agreement first.
 
+### Cloud sessions (Claude started from GitHub or claude.ai/code)
+
+A cloud session can usually push only to its own `claude/…` branch, not to `main`. In a cloud session:
+1. Commit as usual (one item per commit, creator's name first), and push to the session's own branch after every piece of feedback. Never leave work only inside the session.
+2. Tell the creator the branch name, and that it is not on `main` yet.
+3. A desktop or terminal session (Ananthu's, or any creator's) merges `origin/claude/…` into `main`, keeping both sides on any conflict, then pushes `main`. Run `git branch -r | grep claude/` at session start to find branches waiting to be merged.
+4. Creators who push often should work from the desktop app or a terminal on a local clone, where pushing to `main` works.
+
 ### Own-branch mode (optional, per creator)
 
 For a creator who wants their own branch for their scenes while `main` stays the shared memory:
