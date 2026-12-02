@@ -45,3 +45,9 @@ Made with Nano Banana from @policestationc1plate and the SB059 storyboard frame;
 ## @policestationc2platenight · Continuity score 94/100 · Approved ("Approve both", Ranjith 2026-12-02)
 Made with Nano Banana from @policestationc2plate; same layout, notice board, almirahs and bench.
 ✅ real photograph at full size, empty, no readable text
+
+## @s44esh01start · Continuity score 93/100 · Approved ("Approve all three", Ranjith 2026-12-02)
+Made with Nano Banana from @policestationc6platenight, @claracourt, @constables, @jaison20 and the SB059 storyboard frame. Clara's face was rebuilt from a close-up of the @claracourt sheet (an edit of the Clara area at 2.4x, blended back at full size), so it matches the sheet: long oval face, strong nose, straight brows, no bindi (two earlier edits added a bindi and were rejected).
+✅ real photograph at full size, no dot pattern, the blend edge invisible
+✅ constable LEFT in the doorway, Clara middle facing LEFT, Jaison RIGHT by the post; door half open; one watch on Jaison's LEFT wrist
+⚠️ the constable's shoulder title has tiny unreadable marks; the prompt keeps all words unreadable
