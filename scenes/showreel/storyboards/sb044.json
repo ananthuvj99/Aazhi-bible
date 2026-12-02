@@ -5,7 +5,7 @@
  "panels": [
   {
    "shot": "s35-sh01",
-   "image": "scenes/showreel/approved/sb044-clarahouse/s35-sh01-start.jpg",
+   "image": "scenes/showreel/approved/sb044-clarahouse/s35-sh01-start2.jpg",
    "title": "The families together (wide, silent)",
    "time": "10 s",
    "beats": [
@@ -14,7 +14,7 @@
     "Clara glances at Antony",
     "7–10 s still"
    ],
-   "refs": "@s35sh01start (start) · @rosamma · @antonyveranda · @clarafather · @claramother · @claralavender"
+   "refs": "@s35sh01start2 (start) · @rosamma · @antonyveranda · @clarafather · @claramother · @claralavender"
   },
   {
    "shot": "s35-sh02",
@@ -82,9 +82,9 @@
    "title": "3D blocking (grey-box)",
    "time": "—",
    "beats": [
-    "Bench against the wall, chairs facing it",
-    "Clara behind her mother",
-    "Wide from the yard"
+    "Two rows facing in the courtyard",
+    "Hosts west, guests east",
+    "House behind, sit-out empty"
    ],
    "refs": "planning only"
   }
