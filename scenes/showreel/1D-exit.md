@@ -390,7 +390,7 @@ One locked camera, one unchanging close view exactly as in @1calast. Exactly two
 ## v6 — new wide start frame, door seen whole, silent exit (Ananthu), 2026-12-03
 
 - Why: v3–v5 all went out "through the window": @1calast crops the doorway above the floor, so the model reads it as a window (L201). Words cannot fix it.
-- Start image: new wide frame @1dexitstart (Nano Banana, 21:9, candidate A): Rosamma from behind at left, Antony head to feet centre-right, the side door whole at right with threshold, red-oxide floor running onto the sunlit veranda, round white pillar, sand and sea. Image QA 86/100 (small drift: the door sits in the stove wall as in @1calast, not the east wall of @kitchenclean). Pending Ananthu approval, then upscale, register and upload.
+- Start image: new wide frame @1dexitstart (Nano Banana, 21:9, candidate A): Rosamma from behind at left, Antony head to feet centre-right, the side door whole at right with threshold, red-oxide floor running onto the sunlit veranda, round white pillar, sand and sea. Image QA 86/100 (small drift: the door sits in the stove wall as in @1calast, not the east wall of @kitchenclean). Approved by Ananthu 2026-12-03, upscaled to 5090 px, registered (scenes/showreel/approved/1D-exit-start.jpg).
 - Edit: the line stays in the close (@1calast set-up); cut to this wide on his turn. This shot is silent.
 - Attach: @1dexitstart (start image), @antonyhome (full, 0–7.5 s), @rosamma (from behind only). @kitchenclean left out: its barred window would invite the same window read (L176, L201).
 - Settings: Duration 12 s set by hand, 21:9. No voice (silent).
