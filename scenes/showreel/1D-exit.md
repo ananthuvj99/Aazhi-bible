@@ -386,3 +386,64 @@ Never wider than @1calast. Never: Antony side-on during the line, a hand near hi
 POSITIVE LOCKS
 One locked camera, one unchanging close view exactly as in @1calast. Exactly two people, exactly one Antony: Antony speaks once, lips moving on every syllable, then walks upright through the open side door onto the sunlit sand and away; Rosamma, silent, works to the last frame. Every spoken word is Malayalam. Runs the full 15 seconds, the last 5.5 after he has gone.
 ```
+
+## v6 — new wide start frame, door seen whole, silent exit (Ananthu), 2026-12-03
+
+- Why: v3–v5 all went out "through the window": @1calast crops the doorway above the floor, so the model reads it as a window (L201). Words cannot fix it.
+- Start image: new wide frame @1dexitstart (Nano Banana, 21:9, candidate A): Rosamma from behind at left, Antony head to feet centre-right, the side door whole at right with threshold, red-oxide floor running onto the sunlit veranda, round white pillar, sand and sea. Image QA 86/100 (small drift: the door sits in the stove wall as in @1calast, not the east wall of @kitchenclean). Pending Ananthu approval, then upscale, register and upload.
+- Edit: the line stays in the close (@1calast set-up); cut to this wide on his turn. This shot is silent.
+- Attach: @1dexitstart (start image), @antonyhome (full, 0–7.5 s), @rosamma (from behind only). @kitchenclean left out: its barred window would invite the same window read (L176, L201).
+- Settings: Duration 12 s set by hand, 21:9. No voice (silent).
+- Prompt QA: 86/100, ready with small risks.
+
+```
+SCENE CONTEXT
+9:30 a.m., 1998, a fisherman's kitchen on the Alappad coast, Kerala, sunny morning. One still wide shot: Antony, smiling after teasing his mother, turns and walks out of the kitchen through the open side door onto the sunlit veranda and away. His mother stays and goes back to her work. No one speaks.
+
+ACTIVE REFERENCES
+@1dexitstart (start image, 0.0s): the first frame and the framing of the whole shot. 100% matches the reference.
+@antonyhome (full, 0.0s–7.5s): Antony, standing in the middle of the room: white cotton vest, thin silver chain, messy black hair, light stubble; a grey-green checked cotton mundu wrapped at the waist to the ankles, never trousers. 100% matches the reference.
+@rosamma (from behind only, 0.0s–12.0s): Rosamma, back to us in the left foreground: mid-blue blouse, cream saree with small blue flowers, thin gold chain, grey-streaked low bun. Her face is never seen. 100% matches the reference.
+
+THE FRAME STAYS EXACTLY AS IN @1dexitstart
+One wide, unchanging view for all 12 seconds: Rosamma's back and head in the left foreground, cut at her waist; the steel-vessel shelf at the far left; the black soot column and the mud stove in the middle; Antony standing on the red-oxide floor at the centre-right, seen head to feet; the open side door in the right third. The camera never moves: no pan, tilt, zoom, push or drift.
+
+THE SIDE DOOR (most important)
+Exactly as in @1dexitstart: a tall doorway in the pale blue wall with a thick white frame, standing on the floor, taller than Antony and about one and a half times his width. Two tall white panelled door leaves stand folded wide open at its sides and never move. The red-oxide kitchen floor runs straight out through it, over a low wooden threshold, onto the covered veranda: the same red-oxide floor in bright sun, one round white pillar, and beyond it sunlit sand and the blue sea. It is a walk-through door from the floor up; Antony's feet stay on the floor the whole way through it.
+
+FORMAT MODE
+One continuous shot, 12 seconds, no cut, real time.
+
+CAMERA AND ACTION
+Camera locked behind Rosamma's right shoulder at chest height, about 4 m from the doorway, 35mm, framing of @1dexitstart throughout.
+0.0–1.5s: hold; Antony stands easy, breathing, his weight shifting onto one foot, a small fond smile and a slight shake of his head, looking at his mother; Rosamma turns her head a little down to the left, back to her work, her right shoulder starting a slow working rhythm, hands below the bottom edge.
+1.5–2.5s: Antony turns to his left, toward the door, until we see him from the side and then from behind, the smile still on his face as he turns.
+2.5–6.0s: he walks to the doorway, four slow, easy steps across the floor, upright, the same height all the way; he steps over the low threshold and out onto the sunlit veranda floor, between the open white leaves.
+6.0–7.5s: from behind, smaller, he walks on across the veranda past the white pillar and out of sight beyond the right side of the doorway.
+7.5–12.0s: a long, quiet hold: the empty bright doorway, the pillar, the sand and the sea, and Rosamma alone in the left foreground, back to us, still working in the same rhythm. Nothing else happens.
+
+REAL-WORLD PHYSICS
+Antony walks about 3 m to the doorway in 3.5 seconds and about 2 m more across the veranda in 1.5 seconds: a slow relaxed walk, heel to toe, arms swinging a little, a slight head bob, his head always at standing height; one ordinary step over the 5 cm threshold, never a climb. He grows smaller as he goes and stays solid until he passes out of sight. Rosamma's shoulder moves about 5 cm, one stroke per second. The door leaves never move.
+
+PERFORMANCE
+Plain and understated, like a documentary. Antony unhurried and content; Rosamma calm, absorbed in her work. Rosamma's working rhythm never stops. Eyes never on the lens.
+
+LIGHTING
+9:30 a.m. sun exactly as in @1dexitstart, about 5200K; soft daylight inside, a bright sunlit veranda that holds detail, never blown to white; a warm patch of sun on the floor by the threshold. Antony never a silhouette before the door.
+COLOUR exactly as in @1dexitstart: whites white, walls pale powder blue with a deep blue skirting band, soot charcoal, floor red-oxide, skin warm brown; no orange or teal cast.
+
+AUDIO
+Sound effects only — natural on-location sound, the soundtrack carries no music, no speech. Ambient: the soft rhythm of her work, Antony's soft footsteps on the floor from 2.5s, fading as he crosses the veranda, the soft rush of the waves a little louder through the open door.
+
+STYLE
+Photoreal 1998 Kerala period feature film, 24fps, fine 35mm grain, gentle halation, visible skin texture, no smoothing. Shot on a Sony Venice 2 full-frame digital cinema camera: wide dynamic range holding the sunlit veranda and the dark soot in one frame; natural colour, true skin tones; gentle filmic contrast; no glossy or video look. Every frame looks like the film itself, with nothing from the making of it.
+
+CAPTURE IMPERFECTIONS
+Her breathing; a faint exposure shift as he steps into the sun.
+
+CONSTRAINTS
+Nobody stands still, frozen or posed; every person keeps moving naturally the whole shot. Never: Antony walking toward the camera or behind Rosamma, Antony climbing or lifting a leg high, the door leaves moving or closing, the doorway changing shape or size, Rosamma turning round or speaking, a second Antony, a third person, anyone speaking. Nothing fades in or out: Antony stays solid and fully visible until he passes out of sight beside the pillar.
+
+POSITIVE LOCKS
+One locked camera, one unchanging wide view exactly as in @1dexitstart. Exactly two people, exactly one Antony: Antony turns and walks upright through the open side door, over the threshold, across the veranda and away; Rosamma, from behind, silent, works to the last frame. Runs the full 12 seconds, the last 4.5 after he has gone.
+```
