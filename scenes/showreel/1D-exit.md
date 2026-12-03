@@ -524,3 +524,75 @@ Nobody freezes or poses; every person keeps moving naturally. Never: the camera 
 POSITIVE LOCKS
 Exactly two people, exactly one Antony, one line spoken once. Locked camera while he speaks; one follow move, ending still on the door of @1dexitdoor; he leaves through that door; the window stays a window. Every spoken word is Malayalam. Runs the full 15 seconds, the last 4.5 after he steps out of the door.
 ```
+
+### v7.1 — new empty, colourful @1dexitdoor and the kitchen colour palette (Ananthu), 2026-12-03
+
+- @1dexitdoor replaced (empty plate, QA 88): no second-Antony risk. COLOUR PALETTE block added from the kitchen card; text trimmed to about 8k. Action, dialogue, timing and attach list unchanged from v7.
+
+```
+SCENE CONTEXT
+9:30 a.m., 1998, a fisherman's kitchen on the Alappad coast, Kerala, sunny morning. One continuous shot: Antony says one fond line to his mother, then walks out of the kitchen by the side door; the camera follows him to it.
+
+ACTIVE REFERENCES
+@1calast (start image, 0.0s): the first frame and the framing until 5.0s.
+@antonyhome (full, 0.0s–12.0s): Antony, the only speaker: white cotton vest, thin silver chain, messy black hair, light stubble; a grey-green checked cotton mundu wrapped at the waist to the ankles, never trousers.
+@rosamma (from behind only, 0.0s–6.5s): Rosamma, silent, back to us in the left foreground: mid-blue blouse, cream floral saree, thin gold chain, grey-streaked low bun. Her face is never seen.
+@1dexitdoor (background, 7.5s–15.0s): the empty side wall where the camera ends: the barred window at the left, dried fish on the powder-blue wall, the open cobalt-blue-framed doorway onto the veranda, sand, palms and sea.
+
+THE WAY OUT (most important)
+Antony leaves through the open DOOR in the side wall, exactly as in @1dexitdoor: a doorway from the floor to above his head beside the dried fish; the red-oxide floor runs to it and onto the shaded veranda floor under the tiled roof, then sunlit sand, palms and the sea. The barred back window with its white shutters, behind Antony in @1calast, stays a window: bars, sill, shutters folded open, never walked through, never touched; he walks past it to the door.
+
+FORMAT MODE
+One continuous shot, 15 seconds, no cut, real time.
+
+CAMERA AND ACTION
+Camera starts behind Rosamma's right shoulder, at her head height, about 1.8 m from Antony, 35mm, framing of @1calast.
+0.0–1.0s: locked; Antony closes his mouth, a small smile, eyes on her. Rosamma turns her head a little down to the left, back to her work, her right shoulder in a slow working rhythm, hands below the bottom edge.
+1.0–1.5s: locked; Antony breathes in, face about 30 degrees left of the lens, eyes on her, arms at his sides.
+1.5–4.3s: locked; head steady, he says his line to her; his lips and jaw move clearly with every syllable.
+4.3–5.3s: locked; mouth closed, the smile stays; he turns to his left until he faces the right of the frame, in profile, eyes ahead, never toward the lens.
+5.3–7.5s: the camera smoothly turns right and glides after him at shoulder height, about 1.5 m behind him, easing in over the first second; Rosamma passes out of frame at the left. He walks three slow, easy steps across the room, in front of the barred window and past it, the window staying on the wall behind him.
+7.5–9.5s: the camera keeps following him from behind and slightly to his left, at the same easy pace: the pale blue side wall with the string of dried fish comes into view, then the open blue-framed doorway, exactly as in @1dexitdoor. The camera eases to a stop just inside the room, about 2 m from the doorway, the doorway framed in the right half.
+9.5–10.5s: locked; Antony steps through the doorway onto the shaded veranda floor, upright, his feet on the floor.
+10.5–12.0s: locked; from behind, smaller, he walks out into the sun across the sand toward the palms and out of sight past the right side of the doorway.
+12.0–15.0s: locked; a quiet hold on the empty doorway, the veranda, the palms and the sea, the dried fish on the wall. Nothing else happens.
+
+THE LINE
+Fond, a little sheepish, caught out by his mother's tease. A smile you can hear: "ഓ" short with his eyebrows lifting; "ഈ അമ്മ" drawn out and falling, warm; a tiny breath; "ഞാൻ പോയി കുളിച്ചിട്ട് വരാം" light and easy, settling on "വരാം". Clearly audible, never flat or formal, no laugh. Nothing near his face; Rosamma's head never between his face and the lens.
+
+EYELINES
+Antony: 0–4.3s on his mother's face at the left, at her eye height, never into the lens; from 4.3s straight ahead toward the door at standing eye height. Rosamma: down at her work.
+
+DIALOGUE RULES
+Dialogue rules: whenever a character speaks, frame them in a medium close-up with their face filling at least a third of the frame height. The speaking face is turned toward the camera, no more than 30 degrees from the lens, upright and not lying sideways. Only one person speaks in the shot; everyone else keeps their mouth closed. The speaker's head stays steady during the line; head turns, gestures and camera moves happen only in pauses between lines. The mouth is always fully visible, with nothing in front of the face, and the face is lit with soft, even frontal light. Natural, clearly articulated mouth movements matching the dialogue.
+Antony speaks Malayalam only. Rosamma never speaks.
+
+REAL-WORLD PHYSICS
+Antony walks about 4 m to the doorway in 4.2 seconds, a slow relaxed walk, heel to toe, arms swinging a little, a slight head bob, head always at standing height; one ordinary step through the doorway, never a climb. The camera moves like a heavy camera carried smoothly: weighted, no jitter, eases in and out over about a second. Rosamma's shoulder moves about 5 cm, one stroke per second. Nothing moves by itself; every movement has a cause.
+
+PERFORMANCE
+Plain and understated, like a documentary. Antony unhurried and content. Eyes never on the lens. Real skin, five fingers on each hand.
+
+LIGHTING
+9:30 a.m. sun, about 5200K; bright, even daylight inside; sunlit sand holding detail, never blown to white; the veranda in soft shade. His face evenly lit while he speaks.
+COLOUR PALETTE as in @1calast and @1dexitdoor, rich, never grey or washed out: walls clean powder blue (#8FB8D8); skirting band and door frame deep cobalt blue (#1F4E9A); shutters and jambs crisp white; floor warm red-oxide (#A2412C); soot charcoal; dried fish amber-brown; roof tiles terracotta (#C0602F); sand warm golden (#E2C08A); palms fresh green (#3E7D3A); sea turquoise to deep blue (#2E8FB0); skin warm brown; no haze, no orange or teal cast.
+
+AUDIO
+Sound effects only — natural on-location sound, the soundtrack carries no music. Spoken language: Malayalam only. Antony (voice: Mahendran J, a young man's voice) speaks the exact Malayalam words below once, Kollam coastal Malayalam; lip-sync exact. Rosamma says nothing.
+[playful]
+1.5s–4.3s — Antony, to his mother: about 2.8 seconds, a warm, clear, ordinary voice with a smile in it.
+"ഓ, ഈ അമ്മ! ഞാൻ പോയി കുളിച്ചിട്ട് വരാം."
+Ambient: her work, his footsteps from 5.3s, the waves louder near the door.
+
+STYLE
+Photoreal 1998 Kerala period feature film, 24fps, fine 35mm grain, gentle halation, visible skin texture and pores, no smoothing. Shot on a Sony Venice 2 full-frame digital cinema camera: wide dynamic range holding the sunlit sand and the dark soot; clean shadows; soft highlight roll-off; rich, true colour and skin tones; no over-sharpening, no glossy or video look. Every frame looks like the film itself, with nothing from the making of it.
+
+CAPTURE IMPERFECTIONS
+Her breathing; a faint exposure shift as the camera turns toward the bright doorway.
+
+CONSTRAINTS
+Nobody freezes or poses; every person keeps moving naturally. Never: the camera moving while he speaks, Antony looking into the lens, Antony walking toward the camera or behind Rosamma, Antony touching or climbing through the window, the window turning into a door, the doorway changing shape, Rosamma turning round, a second Antony, a third person, English in the audio. Nothing fades in or out: every person and object stays solid and fully visible until it leaves through a frame edge or out of sight past the doorway; haze softens only the background, never Antony.
+
+POSITIVE LOCKS
+Exactly two people, exactly one Antony, one line spoken once. Locked camera while he speaks; one follow move, ending still on the door of @1dexitdoor; he leaves through that door; the window stays a window. Every spoken word is Malayalam. Runs the full 15 seconds, the last 4.5 after he steps out of the door.
+```
