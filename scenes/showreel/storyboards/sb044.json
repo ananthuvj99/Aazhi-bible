@@ -5,7 +5,7 @@
  "panels": [
   {
    "shot": "s35-sh01",
-   "image": "scenes/showreel/approved/sb044-clarahouse/s35-sh01-start2.jpg",
+   "image": "scenes/showreel/approved/sb044-clarahouse/s35-sh01-start3.jpg",
    "title": "The families together (wide, silent)",
    "time": "10 s",
    "beats": [
@@ -14,7 +14,7 @@
     "Clara glances at Antony",
     "7–10 s still"
    ],
-   "refs": "@s35sh01start2 (start) · @rosamma · @antonyveranda · @clarafather · @claramother · @claralavender"
+   "refs": "@s35sh01start3 (start) · @rosammavisit · @antonyveranda · @clarafather · @claramother · @claralavender"
   },
   {
    "shot": "s35-sh02",
@@ -26,7 +26,7 @@
     "3–9 s line, warm and sure",
     "9–12 s nod"
    ],
-   "refs": "@rosamma"
+   "refs": "@rosammavisit"
   },
   {
    "shot": "s35-sh03",
