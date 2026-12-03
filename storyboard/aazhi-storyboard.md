@@ -5,7 +5,7 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 ## Source
 
 - File: `aazhi storyboard.html` on Google Drive, uploaded 2 Nov 2026 (My Drive ID `1iZq5Zh8JZi5Z0hOz6nwnCGLapp--4h1K`; shared-drive copy `1nDeJ6ozD_ETRaRzCbBF1I4K-Pi7YKnx4`)
-- Panels: 126 · frames: 31 existing + 82 generated · pending: 0
+- Panels: 133 · frames: 31 existing + 82 generated · pending: 7 (SB060A–C, SB062A–D, added 2026-12-03, no frames yet)
 - Dialogue status (same on every panel): approved final dialogue, translated from the brother's Manglish manuscript. The Manglish line is the original, authoritative wording (Swathi name correction approved); Malayalam and English are translations.
 - Timing budgets (marked *not measured*): opening 34:00, prison 28:05, continuation 70:55, credits 3:00
 - Per-panel durations exist only from ref 46A onward (63 panels, totalling 99:00)
@@ -15,7 +15,7 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 
 | # | Section | Malayalam | Panels |
 |---|---|---|---|
-| 1 | Coast, love and betrayal | തീരം, പ്രണയം, വഞ്ചന | 63 |
+| 1 | Coast, love and betrayal | തീരം, പ്രണയം, വഞ്ചന | 70 |
 | 2 | Prison | ജയിൽ | 23 |
 | 3 | Homecoming | തിരിച്ചുവരവ് | 5 |
 | 4 | Treasure and rebuilding | നിധിയും പുതിയ ജീവിതവും | 2 |
@@ -90,9 +90,16 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 | SB057 | 44C | Did you read the letter? | Coast, love and betrayal |  | 8 |
 | SB058 | 44D | That is not what I said | Coast, love and betrayal |  | 8 |
 | SB059 | 44E | Clara outside | Coast, love and betrayal |  | 6 |
+| SB060A | 44F-1 | Arrival at court | Coast, love and betrayal |  |  |
+| SB060B | 44F-2 | Waiting for his case | Coast, love and betrayal |  | 1 |
 | SB060 | 44F | Before the magistrate | Coast, love and betrayal |  | 8 |
+| SB060C | 44F-3 | After the remand | Coast, love and betrayal |  |  |
 | SB061 | 44G | Just one minute | Coast, love and betrayal |  | 8 |
 | SB062 | 44H | Taken away | Coast, love and betrayal |  | 2 |
+| SB062A | 44H-1 | The medical examination | Coast, love and betrayal |  |  |
+| SB062B | 44H-2 | The van journey | Coast, love and betrayal |  |  |
+| SB062C | 44H-3 | Admission at the gate | Coast, love and betrayal |  | 2 |
+| SB062D | 44H-4 | Walk to the cell | Coast, love and betrayal |  |  |
 | SB063 | 45 | The same sea | Coast, love and betrayal |  |  |
 | SB064 | 46A | The empty plate | Prison | 1:15 | 9 |
 | SB065 | 46B | Half a meal | Prison | 1:25 | 9 |
@@ -1103,6 +1110,38 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 | CLARA (ക്ലാര) | avande ammayodu enthu parayum devame njane ? | അവന്റെ അമ്മയോട് എന്തുപറയും ദൈവമേ ഞാൻ? | God, what am I going to tell his mother? |
 | JAISON (ജെയ്‌സൺ) | njaan koode varaam. ammayod namukk orimich parayaam. | ഞാൻ കൂടെ വരാം. അമ്മയോട് നമുക്കൊരുമിച്ച് പറയാം. | I'll come with you. We'll tell her together. |
 
+### SB060A · Ref 44F-1 — Arrival at court · കോടതിയിലേക്ക്
+
+- Frame: none yet
+- Manglish title: kodathiyilekk
+- Emotion: Shame and exhaustion · നാണക്കേടും തളർച്ചയും
+
+*Added by Ranjith, 2026-12-03 ("We need more detail in the court scene and the sequence showing Antony going to jail"). New panel; no frame yet.*
+
+**Description (EN):** NEXT MORNING. MAGISTRATE'S COURT, VERANDA. The police jeep stops at the court steps. Antony, handcuffed, is led out between two constables, still in his wedding shirt and gold-bordered mundu from the day before, now creased and dirty, barefoot, the bruise on his left cheek swollen, his father's watch on his left wrist. The veranda is crowded with lawyers in black coats, clerks with files and people waiting for other cases; heads turn. At a pillar Clara stands with Rosamma, Jaison just behind them. Rosamma steps forward; a constable's arm stops her. Antony lowers his eyes and is walked past.
+
+**വിവരണം (ML):** അടുത്ത രാവിലെ. മജിസ്ട്രേറ്റ് കോടതിയുടെ വരാന്ത. പോലീസ് ജീപ്പ് കോടതിപ്പടിക്കൽ നിൽക്കുന്നു. കൈവിലങ്ങിട്ട ആന്റണിയെ രണ്ടു പോലീസുകാർ ഇറക്കിക്കൊണ്ടുവരുന്നു; തലേന്നത്തെ കല്യാണഷർട്ടും കസവുമുണ്ടും തന്നെ, ചുളിഞ്ഞും മുഷിഞ്ഞും. കാലിൽ ചെരിപ്പില്ല. ഇടത് കവിളിലെ നീര്. ഇടത് കൈയിൽ അപ്പന്റെ വാച്ച്. വരാന്ത നിറയെ കറുത്ത കോട്ടിട്ട വക്കീലന്മാരും ഫയലുമായി ഗുമസ്തന്മാരും മറ്റു കേസുകൾക്കു കാത്തുനിൽക്കുന്നവരും; എല്ലാവരും തിരിഞ്ഞുനോക്കുന്നു. ഒരു തൂണിനരികിൽ ക്ലാരയും റോസമ്മയും; പിന്നിൽ ജെയ്‌സൺ. റോസമ്മ മുന്നോട്ടു നീങ്ങുന്നു; ഒരു പോലീസുകാരന്റെ കൈ തടയുന്നു. ആന്റണി കണ്ണുതാഴ്ത്തി കടന്നുപോകുന്നു.
+
+*No dialogue (silent panel).*
+
+### SB060B · Ref 44F-2 — Waiting for his case · കേസ് വിളിക്കുന്നതുവരെ
+
+- Frame: none yet
+- Manglish title: case vilikkunnathuvare
+- Emotion: Dread · ഭയം
+
+*Added by Ranjith, 2026-12-03 ("We need more detail in the court scene and the sequence showing Antony going to jail"). New panel; no frame yet.*
+
+**Description (EN):** COURTROOM. Antony sits on the accused's bench among strangers held for other cases: a drunk still swaying, an old man with a bundle. Ceiling fans turn slowly over stacks of files; the magistrate disposes of other cases in a murmur. Clara, Rosamma and Jaison sit on the public benches behind. Antony watches each name being called. Finally the clerk calls his name; a constable touches his shoulder and he stands and steps into the dock.
+
+**വിവരണം (ML):** കോടതിമുറി. മറ്റു കേസുകളിലെ പ്രതികൾക്കൊപ്പം ആന്റണി പ്രതികളുടെ ബെഞ്ചിൽ: ആടിയിരിക്കുന്ന ഒരു കുടിയൻ, ഒരു ഭാണ്ഡവുമായി ഒരു വൃദ്ധൻ. ഫയൽക്കെട്ടുകൾക്കു മുകളിൽ സീലിംഗ് ഫാനുകൾ പതുക്കെ കറങ്ങുന്നു; മജിസ്ട്രേറ്റ് മറ്റു കേസുകൾ താഴ്ന്ന ശബ്ദത്തിൽ തീർക്കുന്നു. പിന്നിലെ ബെഞ്ചിൽ ക്ലാരയും റോസമ്മയും ജെയ്‌സണും. ഓരോ പേരു വിളിക്കുമ്പോഴും ആന്റണി നോക്കുന്നു. ഒടുവിൽ ഗുമസ്തൻ അവന്റെ പേരു വിളിക്കുന്നു; ഒരു പോലീസുകാരൻ തോളിൽ തൊടുന്നു; അവൻ എഴുന്നേറ്റ് പ്രതിക്കൂട്ടിലേക്കു കയറുന്നു.
+
+| Speaker | Final (Manglish) | Malayalam | English |
+|---|---|---|---|
+| CLERK (ഗുമസ്തൻ) | antony, aalappad! | ആന്റണി, ആലപ്പാട്! | Antony, Alappad! |
+
+*Proposed line (Ranjith to approve; not yet approved dialogue).*
+
 ### SB060 · Ref 44F — Before the magistrate · കോടതിയിൽ
 
 - Frame: `custody-court.jpg` (generated)
@@ -1111,6 +1150,10 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 **Description (EN):** NEXT MORNING. MAGISTRATE’S COURT. Antony has not slept. The police papers describe deliberate assistance rather than a rescue. Ramachandran stands with the police; he does not act as prosecutor. This is an initial remand hearing, not a trial or conviction.
 
 **വിവരണം (ML):** അടുത്ത രാവിലെ. മജിസ്ട്രേറ്റ് കോടതി. ആന്റണി ഉറങ്ങിയിട്ടില്ല. പൊലീസ് നൽകിയ രേഖകളിൽ രക്ഷാപ്രവർത്തനം ബോധപൂർവമായ സഹായമായി മാറിയിരിക്കുന്നു. രാമചന്ദ്രൻ പൊലീസിന്റെ ഭാഗത്ത് നിൽക്കുന്നു; പ്രോസിക്യൂട്ടറായി വാദിക്കുന്നില്ല. ഇത് പ്രാഥമിക റിമാൻഡ് നടപടിയാണ്, വിചാരണയോ ശിക്ഷാവിധിയോ അല്ല.
+
+**Added beat (Ranjith, 2026-12-03): Jaison and the lawyer.** Before the plea, Jaison leans over the rail and whispers to the lawyer, nods, then sits back beside Clara and pats her shoulder: the helpful friend. The lawyer glances at him once. Silent; it sets up Jaison's later betrayal (story gap G5).
+
+**ചേർത്ത ഭാഗം (ML):** വാദത്തിനുമുമ്പ് ജെയ്‌സൺ കൈവരിയിലൂടെ ചാഞ്ഞ് വക്കീലിനോട് എന്തോ മന്ത്രിക്കുന്നു, തലയാട്ടുന്നു, പിന്നെ ക്ലാരയുടെ അരികിൽ ഇരുന്ന് അവളുടെ തോളിൽ തട്ടുന്നു: സഹായിക്കുന്ന സുഹൃത്ത്. വക്കീൽ ഒരിക്കൽ അവനെ നോക്കുന്നു. സംഭാഷണമില്ല.
 
 | Speaker | Final (Manglish) | Malayalam | English |
 |---|---|---|---|
@@ -1122,6 +1165,20 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 | ANTONY (ആന്റണി) | stationil vach adichathanu. njaan parayaathath oppidaan paranjnju nirbhandhipich opidipichathannu sir. | സ്റ്റേഷനിൽവച്ച് അടിച്ചതാണ്. ഞാൻ പറയാത്തത് ഒപ്പിടാൻ പറഞ്ഞു. നിർബന്ധിച്ച് ഒപ്പിടീച്ചതാണ് സാർ. | They hit me at the station. They made me sign things I never said, sir. |
 | MAGISTRATE (മജിസ്ട്രേറ്റ്) | paraathi rekhappeduthuka. vaidhyaparishodhhana nadathi repportt haajaraakkanam. | പരാതി രേഖപ്പെടുത്തുക. വൈദ്യപരിശോധന നടത്തി റിപ്പോർട്ട് ഹാജരാക്കണം. | Record the complaint. Conduct a medical examination and submit the report. |
 | MAGISTRATE (മജിസ്ട്രേറ്റ്) | rajyadhrohakuttam ayathu kondum , ippol jaamyam anuvadhikkunnilla. judeeshyal kasttadiyil rimaand cheyyunnu. | രാജ്യദ്രോഹക്കുറ്റമായതുകൊണ്ട് ഇപ്പോൾ ജാമ്യം അനുവദിക്കുന്നില്ല. ജുഡീഷ്യൽ കസ്റ്റഡിയിൽ റിമാൻഡ് ചെയ്യുന്നു. | Given the charge of an offence against the state, bail is not granted at this stage. The accused is remanded to judicial custody. |
+
+### SB060C · Ref 44F-3 — After the remand · റിമാൻഡിനുശേഷം
+
+- Frame: none yet
+- Manglish title: remandinu shesham
+- Emotion: Grief · ദുഃഖം
+
+*Added by Ranjith, 2026-12-03 ("We need more detail in the court scene and the sequence showing Antony going to jail"). New panel; no frame yet.*
+
+**Description (EN):** COURTROOM, the moment the remand is ordered. The magistrate is already calling the next case. A constable snaps the handcuffs back on Antony's wrists in the dock. On the public bench Rosamma's knees give way; Clara catches her and holds her up, looking past her at Antony. Jaison stands, a hand on Clara's shoulder, his face grave. Antony is led out by the side door toward the corridor (SB061).
+
+**വിവരണം (ML):** കോടതിമുറി; റിമാൻഡ് ഉത്തരവിട്ട നിമിഷം. മജിസ്ട്രേറ്റ് അടുത്ത കേസ് വിളിച്ചുകഴിഞ്ഞു. പ്രതിക്കൂട്ടിൽ ഒരു പോലീസുകാരൻ ആന്റണിയുടെ കൈകളിൽ വീണ്ടും വിലങ്ങിടുന്നു. പിന്നിലെ ബെഞ്ചിൽ റോസമ്മയുടെ കാലുകൾ തളരുന്നു; ക്ലാര അവരെ താങ്ങിപ്പിടിക്കുന്നു, അവരുടെ തോളിനപ്പുറം ആന്റണിയെ നോക്കിക്കൊണ്ട്. ജെയ്‌സൺ എഴുന്നേറ്റ് ക്ലാരയുടെ തോളിൽ കൈവയ്ക്കുന്നു; മുഖം ഗൗരവത്തിൽ. ആന്റണിയെ വശത്തെ വാതിലിലൂടെ വരാന്തയിലേക്കു കൊണ്ടുപോകുന്നു (SB061).
+
+*No dialogue (silent panel).*
 
 ### SB061 · Ref 44G — Just one minute · ഒരു മിനിറ്റ് മാത്രം
 
@@ -1152,10 +1209,73 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 
 **വിവരണം (ML):** കോടതിക്കു പുറത്ത്. ജയിലിലേക്കുള്ള വാഹനത്തിനരികിൽ ആന്റണി തിരിഞ്ഞുനോക്കുന്നു. ക്ലാര പിന്നാലെയുണ്ട്. അവൻ എന്തോ പറയാൻ ശ്രമിക്കുന്നു; ശബ്ദം വരുന്നില്ല. വൈദ്യപരിശോധന കഴിഞ്ഞുള്ള യാത്രയിലേക്ക് കട്ട്. അടയുന്ന വാഹനവാതിലിന്റെ ശബ്ദം അടുത്ത രംഗത്തിലെ ജയിൽവാതിലുമായി ചേരുന്നു.
 
+*Note (Ranjith, 2026-12-03): the journey after the medical examination is now shown in SB062A–SB062D; the van door's sound now carries into the cell door at the end of SB062D.*
+
 | Speaker | Final (Manglish) | Malayalam | English |
 |---|---|---|---|
 | CLARA (ക്ലാര) | antony... povalle | ആന്റണീ... പോവല്ലേ. | Antony... don't go. |
 | ANTONY (ആന്റണി) | ammayeyum nokkane | അമ്മയെയും നോക്കണേ. | Look after Amma too. |
+
+### SB062A · Ref 44H-1 — The medical examination · വൈദ്യപരിശോധന
+
+- Frame: none yet
+- Manglish title: vaidhya parishodhana
+- Emotion: Numbness · മരവിപ്പ്
+
+*Added by Ranjith, 2026-12-03 ("We need more detail in the court scene and the sequence showing Antony going to jail"). New panel; no frame yet.*
+
+**Description (EN):** GOVERNMENT HOSPITAL, CASUALTY ROOM. Antony sits on a steel stool, handcuffed, a constable standing at the door. A tired duty doctor tilts Antony's chin to the light, presses the swelling on his left cheekbone, looks at the cut lip, and writes in a register without looking up. Antony starts to speak; the doctor's pen keeps moving. The doctor signs the page and hands the report to the constable. The magistrate's order is carried out, and nothing changes.
+
+**വിവരണം (ML):** സർക്കാർ ആശുപത്രി, കാഷ്വാലിറ്റി മുറി. കൈവിലങ്ങിട്ട ആന്റണി ഒരു ഇരുമ്പുസ്റ്റൂളിൽ; വാതിൽക്കൽ ഒരു പോലീസുകാരൻ. ക്ഷീണിച്ച ഡ്യൂട്ടി ഡോക്ടർ അവന്റെ താടി വെളിച്ചത്തിലേക്കു തിരിക്കുന്നു, ഇടത് കവിളെല്ലിലെ നീരിൽ അമർത്തുന്നു, മുറിഞ്ഞ ചുണ്ടു നോക്കുന്നു, തലയുയർത്താതെ രജിസ്റ്ററിൽ എഴുതുന്നു. ആന്റണി എന്തോ പറയാൻ തുടങ്ങുന്നു; പേന നിർത്താതെ നീങ്ങുന്നു. ഡോക്ടർ ഒപ്പിട്ട് റിപ്പോർട്ട് പോലീസുകാരനു കൊടുക്കുന്നു. മജിസ്ട്രേറ്റിന്റെ ഉത്തരവ് നടപ്പായി; ഒന്നും മാറുന്നില്ല.
+
+*No dialogue (silent panel).*
+
+### SB062B · Ref 44H-2 — The van journey · ജയിലിലേക്കുള്ള യാത്ര
+
+- Frame: none yet
+- Manglish title: jailileykkulla yaathra
+- Emotion: Isolation · ഒറ്റപ്പെടൽ
+
+*Added by Ranjith, 2026-12-03 ("We need more detail in the court scene and the sequence showing Antony going to jail"). New panel; no frame yet.*
+
+**Description (EN):** INSIDE THE PRISON VAN, AFTERNOON. Antony sits on the side bench, handcuffed, opposite a constable dozing with his cap over his eyes. Through the small barred window the coast road passes: coconut palms, fishing boats drawn up on the sand, and between the trees the sea, flashing past in pieces. Antony turns to keep it in sight until the road bends inland. The van brakes; its rear door is unbolted.
+
+**വിവരണം (ML):** ജയിൽ വാനിനുള്ളിൽ, ഉച്ചതിരിഞ്ഞ്. കൈവിലങ്ങിട്ട ആന്റണി വശത്തെ ബെഞ്ചിൽ; എതിരെ തൊപ്പി കണ്ണിലേക്കിറക്കി ഉറങ്ങുന്ന ഒരു പോലീസുകാരൻ. ചെറിയ കമ്പിജനലിലൂടെ തീരദേശറോഡ് കടന്നുപോകുന്നു: തെങ്ങുകൾ, മണലിൽ കയറ്റിവച്ച വള്ളങ്ങൾ, മരങ്ങൾക്കിടയിലൂടെ കഷണങ്ങളായി മിന്നിമറയുന്ന കടൽ. റോഡ് ഉള്ളിലേക്കു തിരിയുന്നതുവരെ ആന്റണി തിരിഞ്ഞിരുന്ന് കടലിനെ നോക്കുന്നു. വാൻ നിൽക്കുന്നു; പിൻവാതിലിന്റെ കുറ്റി നീക്കുന്നു.
+
+*No dialogue (silent panel).*
+
+### SB062C · Ref 44H-3 — Admission at the gate · ജയിൽ കവാടത്തിൽ
+
+- Frame: none yet
+- Manglish title: jail kavaadaththil
+- Emotion: Loss · നഷ്ടം
+
+*Added by Ranjith, 2026-12-03 ("We need more detail in the court scene and the sequence showing Antony going to jail"). New panel; no frame yet.*
+
+**Description (EN):** PRISON GATE AND ADMISSION ROOM. Antony steps through the small door cut into the huge iron gate; it shuts behind him. At a wooden counter a warder writes his name and remand number in a thick register. Antony is told to empty his hands: he unbuckles his father's watch from his left wrist and lays it on the counter; the warder drops it into a cloth bag with a tag. Behind a screen he takes off the wedding shirt and the gold-bordered mundu; they are folded into the same bag. He is handed a coarse white shirt and white shorts, and puts them on. The bag is tied and thrown onto a shelf of other bags.
+
+**വിവരണം (ML):** ജയിൽ കവാടവും പ്രവേശനമുറിയും. വലിയ ഇരുമ്പുഗേറ്റിലെ ചെറിയ വാതിലിലൂടെ ആന്റണി അകത്തു കടക്കുന്നു; പിന്നിൽ അതടയുന്നു. ഒരു മരക്കൗണ്ടറിൽ വാർഡൻ കട്ടിയുള്ള രജിസ്റ്ററിൽ അവന്റെ പേരും റിമാൻഡ് നമ്പറും എഴുതുന്നു. കൈയിലുള്ളതെല്ലാം വയ്ക്കാൻ പറയുന്നു: ഇടത് കൈയിൽനിന്ന് അപ്പന്റെ വാച്ച് അഴിച്ച് കൗണ്ടറിൽ വയ്ക്കുന്നു; വാർഡൻ അത് ടാഗിട്ട ഒരു തുണിസഞ്ചിയിലിടുന്നു. ഒരു മറയ്ക്കു പിന്നിൽ കല്യാണഷർട്ടും കസവുമുണ്ടും അഴിക്കുന്നു; അവയും ആ സഞ്ചിയിൽ മടക്കിവയ്ക്കുന്നു. പരുക്കൻ വെള്ള ഷർട്ടും വെള്ള നിക്കറും കിട്ടുന്നു; അവൻ അതിടുന്നു. സഞ്ചി കെട്ടി മറ്റു സഞ്ചികളുടെ അലമാരയിലേക്ക് എറിയുന്നു.
+
+| Speaker | Final (Manglish) | Malayalam | English |
+|---|---|---|---|
+| WARDER (വാർഡൻ) | peru? | പേര്? | Name? |
+| ANTONY (ആന്റണി) | antony. | ആന്റണി. | Antony. |
+
+*Proposed line (Ranjith to approve; not yet approved dialogue).*
+
+### SB062D · Ref 44H-4 — Walk to the cell · സെല്ലിലേക്ക്
+
+- Frame: none yet
+- Manglish title: cellilekk
+- Emotion: Isolation and disbelief · ഒറ്റപ്പെടലും അവിശ്വാസവും
+
+*Added by Ranjith, 2026-12-03 ("We need more detail in the court scene and the sequence showing Antony going to jail"). New panel; no frame yet.*
+
+**Description (EN):** PRISON CORRIDOR, EVENING. A warder walks Antony, now in the white shirt and shorts and barefoot, down a long corridor of barred cells. Faces come to the bars: some curious, most indifferent; someone laughs at a joke that is not about him. Keys jangle. The warder stops at a cell, unlocks it and nods him in. The barred door bangs shut and the key turns; the sound carries into the next scene (SB063).
+
+**വിവരണം (ML):** ജയിൽ ഇടനാഴി, സന്ധ്യ. വെള്ള ഷർട്ടും നിക്കറുമിട്ട, ചെരിപ്പില്ലാത്ത ആന്റണിയെ ഒരു വാർഡൻ കമ്പിയഴികളുള്ള സെല്ലുകളുടെ നീണ്ട ഇടനാഴിയിലൂടെ കൊണ്ടുപോകുന്നു. അഴികൾക്കരികിൽ മുഖങ്ങൾ: ചിലത് കൗതുകത്തോടെ, മിക്കതും ഉദാസീനമായി; ആരോ അവനെക്കുറിച്ചല്ലാത്ത ഒരു തമാശയ്ക്ക് ചിരിക്കുന്നു. താക്കോൽക്കൂട്ടം കിലുങ്ങുന്നു. ഒരു സെല്ലിനു മുന്നിൽ നിന്ന് വാർഡൻ പൂട്ടു തുറന്ന് അകത്തേക്കു തലയാട്ടുന്നു. കമ്പിവാതിൽ ശക്തിയായി അടയുന്നു; താക്കോൽ തിരിയുന്നു; ആ ശബ്ദം അടുത്ത രംഗത്തിലേക്കു ചേരുന്നു (SB063).
+
+*No dialogue (silent panel).*
 
 ### SB063 · Ref 45 — The same sea · അതേ കടൽ
 
