@@ -25,3 +25,10 @@ Why: the v2 low reverse "is not coming out"; Ranjith chose "Drone, high behind".
 ✅ exactly five vallams on the right (the side of the reverse, L178), two fishermen each; three motorboats (racing, stuck dark green with outboard up, small far left); no land; only COCHIN as writing
 ✅ real footage look, hazy pink dawn, no VFX look (checklist 195)
 ⚠️ the camera reads about 8–10 m up rather than 12 m; the prompt names it at the frame's own height
+
+## Replaced (v3b, uru past the whole vallam line) · Continuity score 92/100 · Approved (Ranjith 2026-12-03)
+Why: Ranjith on the v3 frame: "start frame the uru should have closed the fifth vallam" (L202). An edit pass moved the line behind the uru but put the float line under the motorboat again; Ranjith chose a fresh frame. Fresh GPT Image 2.6 frame from that edit and @uru.
+✅ the uru from behind, past all five vallams: the farthest vallam sits in the wake behind its stern, open sea beyond
+✅ Raghavan (left) and Babu (right) at the stern rail; COCHIN; carved deckhouse, balustrade, one mast, as @uru
+✅ exactly five vallams, two fishermen each; three motorboats (racing, stuck dark green with outboard up, small far left); no land; only COCHIN as writing; real footage look
+❌→✅ the float line runs under the front third of the racing motorboat (four tries); Ranjith chose to keep the frame and start the snag at 0 s, so the prompt now has the bow already over the floats at the start
