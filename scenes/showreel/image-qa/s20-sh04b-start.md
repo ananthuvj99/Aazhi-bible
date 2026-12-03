@@ -16,3 +16,12 @@ Why: the v1 take showed the uru head-on and close (L200), and Ranjith's s20-sh04
 ✅ exactly five vallams, two fishermen each; three motorboats (racing, stuck, small far left); no land; only COCHIN as writing
 ⚠️ the float line runs on past the motorboat to the left edge (it is a set net; acceptable)
 ⚠️ the lead boat's outboard is only half tilted (prompt locks it up in the net)
+
+## Replaced (v3, high drone behind the chase) · Continuity score 94/100 · Approved (Ranjith 2026-12-03)
+Why: the v2 low reverse "is not coming out"; Ranjith chose "Drone, high behind". A first drone frame was regenerated at Ranjith's call. Made with GPT Image 2.6 from the v2 frame, @uru and the s20-sh04 flip frame, then one edit pass: the float line moved ahead of the motorboat's bow (it ran under the hull) and the stuck lead motorboat repainted dark green (it was brown).
+✅ the uru from behind: tall square stern, COCHIN, carved two-level deckhouse, top-deck balustrade, one mast, as @uru
+✅ Raghavan (left, white vest, red checked towel) and Babu (right, cream shirt, red checked head cloth) at the stern rail
+✅ the motorboat racing up the wake away from the camera; the float line straight across the wake ahead of its bow, in open water
+✅ exactly five vallams on the right (the side of the reverse, L178), two fishermen each; three motorboats (racing, stuck dark green with outboard up, small far left); no land; only COCHIN as writing
+✅ real footage look, hazy pink dawn, no VFX look (checklist 195)
+⚠️ the camera reads about 8–10 m up rather than 12 m; the prompt names it at the frame's own height
