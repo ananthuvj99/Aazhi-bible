@@ -16,3 +16,4 @@ Camera positions belong to this location and never change number; a new spot tak
 |---|---|---|
 | Kitchen, toward the passage doors | passage, front door light at the far end | @kitchenclean (full), @hallclean (background-only) |
 | Close over Rosamma's right shoulder at the stove, toward Antony (`@1calast`) | soot stain in the centre, steel-plate shelf at the far left, Antony at the right; beside him the open white side door (two leaves) with sunlit sand and sea beyond | @1calast (start image only; never with @kitchenclean, L176) |
+| Wide from behind Rosamma's right shoulder at chest height, toward Antony and the side door (`@1dexitstart`) | Rosamma's back at the left, steel-vessel shelf, soot column and mud stove in the middle, Antony head to feet at the centre-right, the side door seen whole at the right onto the sunlit veranda (red-oxide floor, one round white pillar, sand and sea) | @1dexitstart (start image only; never with @kitchenclean or @1calast, L201) |
