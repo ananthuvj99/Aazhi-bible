@@ -7,3 +7,12 @@ Made with GPT Image 2.6 from @s20sh03bstart (same sea, light, boats and directio
 ✅ hazy pink dawn, real water and spray, no land, no other text
 ⚠️ s20-sh03b ends with the lead boat slewed, bow a little toward the camera; here it lies side-on (it has swung on the swell); shown to Ranjith, approved as is
 ⚠️ the second boat's men look like the lead boat's men (same crew type; unnamed extras)
+
+## Replaced (v2, reverse angle) · Continuity score 88/100 · Approved (Ranjith 2026-12-03)
+Why: the v1 take showed the uru head-on and close (L200), and Ranjith's s20-sh04 frame shows the flip right in the uru's wake, about 20–30 m behind its stern rail; Ranjith chose "Reverse from the water". Made with GPT Image 2.6 from the s20-sh04 flip frame, the old @s20sh03bstart, @uru, @raghavan and @babu, then two edit passes (L182 limit): five vallams spread apart and the lead boat moved back with its outboard up; the float line put back across the wake.
+✅ the uru from behind, close: tall square stern, COCHIN, carved two-level deckhouse, top-deck balustrade, one mast, as @uru and s20-sh04
+✅ Raghavan (left, white vest, red checked towel) and Babu (right, cream shirt, red checked head cloth) at the stern rail, as s20-sh04 at the flip
+✅ the motorboat racing away up the wake toward a float line lying across the wake; vallams on the right (the reverse of s20-sh04's left, L178)
+✅ exactly five vallams, two fishermen each; three motorboats (racing, stuck, small far left); no land; only COCHIN as writing
+⚠️ the float line runs on past the motorboat to the left edge (it is a set net; acceptable)
+⚠️ the lead boat's outboard is only half tilted (prompt locks it up in the net)
