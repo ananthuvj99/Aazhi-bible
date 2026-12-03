@@ -9,4 +9,4 @@ Compared with: @rosamma, @s35sh01start2, the other four sheets
 
 Scores 89 · 89
 
-❌→✅ 2026-12-03: the start frame gave Rosamma a red pottu on her forehead (Jeena); one edit removed it, everything else unchanged. Latin Catholic women in AAZHI wear no forehead mark (L194).
+❌→✅ 2026-12-03: the start frame gave Rosamma a red pottu on her forehead (Jeena); one edit removed it, everything else unchanged. Latin Catholic women in AAZHI wear no forehead mark (L196).
