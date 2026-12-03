@@ -7,7 +7,7 @@ To change a voice or add one: edit this table and the character's `card.md` (Voi
 | Character | Look IDs | Platform voice | Voice style (platform label) | Recorded by |
 |---|---|---|---|---|
 | Antony | `@antonyhome` `@antony20` `@antonybath` `@antonywedding` `@antonycustody` `@antonyhill` `@antonyveranda` | **Mahendran J** | News Bulletin Anchor | Ananthu (list, 2026-11-08) |
-| Rosamma | `@rosamma` | **Samitha** | Soft, Clear, Expressive | Ananthu (list, 2026-11-08) |
+| Rosamma | `@rosamma` `@rosammavisit` | **Samitha** | Soft, Clear, Expressive | Ananthu (list, 2026-11-08) |
 | Aashaan | `@aashaan` | **Rinoy** | Professional narrator | Ananthu (list, 2026-11-08) |
 | Selvan | `@selvan` | **Angus** | Calm, measured | Ananthu (list, 2026-11-08) |
 | Clara | `@clara20` `@clarabride` `@claracourt` `@clarahill` `@claralavender` | **Aadhira** | Young Malayalam Companion | Ananthu (list, 2026-11-08) |
