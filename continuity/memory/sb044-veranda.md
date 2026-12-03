@@ -3,7 +3,7 @@
 ```text
 Place: the front sit-out of Clara's family house on the Alappad coast, 1998: lime-washed pale yellow walls, a red clay-tiled roof, a red-oxide floor one step up from the yard, two square cream pillars, a green wooden double door open in the middle with a small Sacred Heart picture above it, green-shuttered windows either side; a long plain wooden bench against the wall right of the door and two plain wooden chairs; beyond the pillars the swept white-sand yard, a red hibiscus bush and palms.
 Light: about 4:30 p.m., the low sun in the west, warm, about 4000K, soft bounce from the white sand.
-Rosamma: early 50s, kind face, grey-streaked hair in a low bun, off-white Kerala set-saree with a gold zari border, off-white blouse, gold cross.
+Rosamma: early 50s, kind face, grey-streaked hair in a low bun, off-white Kerala set-saree with a gold zari border, off-white blouse, a clear natural forehead with no mark, gold cross.
 Antony: 24, small maroon-and-white check half-sleeve shirt, white mundu with a thin gold border, thin silver chain, light stubble.
 Clara: about 20, soft lavender cotton saree with a thin silver zari border, the pallu over her LEFT shoulder, long plait, small gold cross, wooden-bead bangles right wrist, gold bangles left.
 Clara's father: about 52, greying short hair and moustache, weathered skin, white half-sleeve shirt, white mundu, a small dark wooden cross on a black cord, steel watch on his left wrist.
