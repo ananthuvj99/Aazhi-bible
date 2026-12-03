@@ -5,7 +5,7 @@ location: Jail breakfast mess shed, 1998
 created_by: Kumaran
 created: 2026-12-03
 status: approved
-image: clean.png
+image: clean.jpg
 topview: none yet
 used_in: []
 ---
