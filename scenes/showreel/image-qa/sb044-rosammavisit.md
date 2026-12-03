@@ -8,3 +8,5 @@ Compared with: @rosamma, @s35sh01start2, the other four sheets
 ⚠️ Rosamma's off-white and Clara's father's white are close; markers in the prompts name the wide gold border
 
 Scores 89 · 89
+
+❌→✅ 2026-12-03: the start frame gave Rosamma a red pottu on her forehead (Jeena); one edit removed it, everything else unchanged. Latin Catholic women in AAZHI wear no forehead mark (L194).
