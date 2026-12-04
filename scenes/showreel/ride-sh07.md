@@ -56,7 +56,7 @@ LIGHTING
 Night. Warm bare tungsten bulbs from the shops about 2700K, a cool blue moonlit sky about 7000K in the deep background; the faces lit warm from the side as the bulbs pass. Natural exposure, real deep shadows with fine noise.
 
 AUDIO
-Sound effects only — natural on-location sound, the soundtrack carries no music. No music at all: no score, no background music, no song, no humming, and no cinematic sound design: no riser, no whoosh, no swell. Their laughter, with no words; the chain ticking; the tea shop clatter of glasses; a radio far off in a shop, faint; crickets. Nobody speaks; no words are said.
+Sound effects only — natural on-location sound, the soundtrack carries no music. No music at all: no score, no background music, no song, no humming, and no cinematic sound design: no riser, no whoosh, no swell. Their laughter, with no words; the chain ticking; the tea shop clatter of glasses; a dog barking far off; crickets. Nobody speaks; no words are said.
 
 STYLE
 Photoreal 1998 Kerala period feature film, a warm, nostalgic, candid feel. Every frame looks like real footage filmed on the real Kollam coast, never like a painting, VFX or CGI: real skin with pores, natural eyes with clear whites, real cloth weave, soft natural edges; muted natural colour; no glossy, HDR or illustrated look. 24fps, fine 35mm grain, gentle halation, no skin smoothing. Shot on a Sony Venice 2 full-frame digital cinema camera: very wide dynamic range that holds the brightest light and the deepest shade in one frame; clean, low-noise shadows; soft, gradual highlight roll-off; accurate, natural colour with rich, true skin tones; gentle filmic contrast; fine, organic texture; no over-sharpening, no glossy or video look.

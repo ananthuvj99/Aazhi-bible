@@ -24,7 +24,7 @@ ACTIVE REFERENCES
 
 RIDING TOGETHER (most important)
 0.0s to 2.0s: hold the two-shot: Antony pedals steadily, smiling ahead; Clara watches the side of his face.
-2.0s to 4.0s: a warm shop bulb slides past behind them from LEFT to RIGHT and its light sweeps across both faces; Clara leans a little closer and says something unheard into his ear, her lips barely moving; he laughs silently, shoulders shaking once.
+2.0s to 4.0s: a warm shop bulb slides past behind them from LEFT to RIGHT and its light sweeps across both faces; Clara leans a little closer to his shoulder, smiling, her mouth closed; he laughs silently, shoulders shaking once.
 4.0s to 6.0s: hold: both smile; the street lights keep sliding past behind them.
 Sizes: Antony's head and shoulders fill about two thirds of the frame height; Clara's face slightly smaller, just behind him.
 
@@ -56,7 +56,7 @@ LIGHTING
 Night. Warm bare tungsten bulbs from the shops about 2700K, a cool blue moonlit sky about 7000K in the deep background; the faces lit warm from the side as the bulbs pass. Natural exposure, real deep shadows with fine noise. The light keeps passing; the night never changes.
 
 AUDIO
-Sound effects only — natural on-location sound, the soundtrack carries no music. No music at all: no score, no background music, no song, no humming, and no cinematic sound design: no riser, no whoosh, no swell. The bicycle chain ticking; the tyres on the road; the dynamo's soft whirr; crickets; a radio song far off in a shop, faint and indistinct; distant waves. No words heard. Nobody speaks; no words are said.
+Sound effects only — natural on-location sound, the soundtrack carries no music. No music at all: no score, no background music, no song, no humming, and no cinematic sound design: no riser, no whoosh, no swell. The bicycle chain ticking; the tyres on the road; the dynamo's soft whirr; crickets; a dog barking far off; distant waves. No words heard. Nobody speaks; no words are said.
 
 STYLE
 Photoreal 1998 Kerala period feature film, a warm, nostalgic, candid feel. Every frame looks like real footage filmed on the real Kollam coast, never like a painting, VFX or CGI: real skin with pores, natural eyes with clear whites, real cloth weave, soft natural edges; muted natural colour; no glossy, HDR or illustrated look. 24fps, fine 35mm grain, gentle halation, no skin smoothing. Shot on a Sony Venice 2 full-frame digital cinema camera: very wide dynamic range that holds the brightest light and the deepest shade in one frame; clean, low-noise shadows; soft, gradual highlight roll-off; accurate, natural colour with rich, true skin tones; gentle filmic contrast; fine, organic texture; no over-sharpening, no glossy or video look.
