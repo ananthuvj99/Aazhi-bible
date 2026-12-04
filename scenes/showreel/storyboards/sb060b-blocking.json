@@ -1,0 +1,273 @@
+{
+ "title": "SB060B · Waiting for his case · blocking (grey-box)",
+ "subtitle": "court 1998 · the accused's bench in the corner between the dock and the dais (left wall) · metres",
+ "out": "scenes/showreel/storyboards/sb060b-blocking.png",
+ "eye": [
+  5,
+  -5,
+  11
+ ],
+ "target": [
+  -2,
+  3.5,
+  0
+ ],
+ "size": [
+  1600,
+  1000
+ ],
+ "objects": [
+  {
+   "type": "box",
+   "center": [
+    0,
+    1,
+    -0.05
+   ],
+   "size": [
+    10,
+    14,
+    0.1
+   ],
+   "color": "#b9776a",
+   "label": ""
+  },
+  {
+   "type": "box",
+   "center": [
+    0,
+    7.8,
+    1.6
+   ],
+   "size": [
+    10,
+    0.2,
+    3.2
+   ],
+   "color": "#e8e4dc",
+   "label": "back wall"
+  },
+  {
+   "type": "box",
+   "center": [
+    0,
+    6.6,
+    0.55
+   ],
+   "size": [
+    7,
+    1.4,
+    1.1
+   ],
+   "color": "#7a3b2a",
+   "label": "dais"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    0,
+    6.9,
+    1.1
+   ],
+   "color": "#333333",
+   "label": "magistrate"
+  },
+  {
+   "type": "box",
+   "center": [
+    0,
+    4.9,
+    0.4
+   ],
+   "size": [
+    1.6,
+    0.8,
+    0.8
+   ],
+   "color": "#8a5a3a",
+   "label": "typewriter"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    0,
+    5.5,
+    0
+   ],
+   "color": "#e0d6b8",
+   "label": "clerk"
+  },
+  {
+   "type": "box",
+   "center": [
+    -3.6,
+    2.4,
+    0.55
+   ],
+   "size": [
+    1.8,
+    1.8,
+    1.1
+   ],
+   "color": "#6b3524",
+   "label": "dock"
+  },
+  {
+   "type": "box",
+   "center": [
+    -4.5,
+    4.6,
+    0.25
+   ],
+   "size": [
+    0.5,
+    2.6,
+    0.5
+   ],
+   "color": "#8a5a3a",
+   "label": "bench"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -4.5,
+    3.7,
+    0
+   ],
+   "color": "#bdb6a2",
+   "label": "old man"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -4.5,
+    4.5,
+    0
+   ],
+   "color": "#d9534f",
+   "label": "Antony"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -4.5,
+    5.4,
+    0
+   ],
+   "color": "#a08c6a",
+   "label": "drunk"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -3.6,
+    5.6,
+    0
+   ],
+   "color": "#b59a5a",
+   "label": "constable"
+  },
+  {
+   "type": "box",
+   "center": [
+    -2,
+    -4.5,
+    0.25
+   ],
+   "size": [
+    4,
+    0.6,
+    0.5
+   ],
+   "color": "#8a5a3a",
+   "label": ""
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -3,
+    -4.5,
+    0
+   ],
+   "color": "#4a6fa5",
+   "label": "Jaison"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -2,
+    -4.5,
+    0
+   ],
+   "color": "#f0e6c8",
+   "label": "Clara"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -1,
+    -4.5,
+    0
+   ],
+   "color": "#8fa8d0",
+   "label": "Rosamma"
+  },
+  {
+   "type": "box",
+   "center": [
+    4.9,
+    2,
+    1.6
+   ],
+   "size": [
+    0.2,
+    6,
+    2
+   ],
+   "color": "#fff4c8",
+   "label": "windows"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    -2.3,
+    4.0,
+    1.1
+   ],
+   "look": [
+    -4.5,
+    4.5,
+    1.0
+   ],
+   "label": "sh01"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    -0.9,
+    3.2,
+    1.2
+   ],
+   "look": [
+    0,
+    5.5,
+    1.2
+   ],
+   "label": "sh02"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    -2.1,
+    4.6,
+    1.1
+   ],
+   "look": [
+    -4.5,
+    4.5,
+    1.1
+   ],
+   "label": "sh03 ↑"
+  }
+ ]
+}
