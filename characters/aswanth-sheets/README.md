@@ -19,7 +19,7 @@ Character sheets Aswanth uses on his own Plumire account, copied from his local 
 | `clarra.png` | Clara, earlier sheet | not confirmed |
 | `clara-at-class-1-natural-v2.webp` | Clara as a girl (class 1) | not confirmed |
 | `rossama-v2.png` | Rosamma, maroon floral house dress (nightie) | `@rossama-v2` |
-| `rossama-older.png` | Rosamma, older | not confirmed |
+| `rossama-older.png` | Rosamma, older | `@rossama-old` (confirmed 2026-12-04; saree look, used in the corridor scene) |
 | `rosamma-young.webp` | Rosamma, young (flashbacks) | not confirmed |
 | `selven.jpeg` | Selvan, blue tiger-stripe camouflage (the rescue, SB030 to SB033) | `@selven` |
 | `selvan-c2.png` | Selvan, second costume (dry clothes after the rescue, SB034 on) | `@selvan-c2` |
