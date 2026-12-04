@@ -92,3 +92,6 @@ Photoreal 1998 Kerala period feature film, hand-held, the same look and grade as
 POSITIVE LOCKS
 Three hard cuts. The same uru, clothes and night colour as the reference screenshots. The uru at its real large size, propeller and rudder under water, never seen from behind. SHOT 1 shows only feet. No moon. Each man once, as on his sheet. No dialogue, no singing. No readable writing anywhere. Runs the full 14 seconds.
 ```
+
+## Generation notes
+- 2026-12-04: "Didn't finish" in Higgsfield was because the model was set to Kling. Switched back to Seedance and it ran. These prompts (with @ elements and multiple refs) are written for Seedance.
