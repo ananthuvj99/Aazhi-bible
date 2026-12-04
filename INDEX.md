@@ -311,6 +311,7 @@ Status: `approved` · `waiting for approval` · `retired`
 | `@rosammagrave` | Rosamma's grave in `@cemetery` (2005): white arched pedestal with a thick white cross, a sloped white block with an unreadable metal plaque against its front, on a loose sand mound; no candle; palms and white wall behind, backlit sun | SB089: every shot at her grave (Antony kneels directly in front of it) | `props/rosammagrave/prop.png` | Agnes | 2026-12-03 | approved — upload to platform |
 | `@prisonplate` | The prisoners' plate: round shallow aluminium, ~28 cm, dull grey, scratched, two rim dents, water-stain ring, slightly warped | Every shot where a prisoner holds a plate (SB064 on); never `@steelplate` | `props/prisonplate/prop.png` | Kumaran | 2026-12-03 | approved |
 | `@toddypot` | One black clay toddy pot, exactly two clear glasses of milky-white toddy, a small steel plate of fried fish and tapioca, on a rough wooden table | SB045 when the pot and glasses are in frame | `props/toddypot/prop.jpg` | Jeena Johnachan | 2026-12-04 | approved — upload to platform |
+| `@toddycarry` | Grip reference: black clay toddy pot hanging from the RIGHT hand by its rim; two full glasses of milky toddy held together in the LEFT hand at the waist (Jeena's photo; the man's shirt and the wall are not ours) | Grip reference only, with @toddyman, when the toddy man carries the order | `props/toddycarry/prop.jpg` | Jeena Johnachan | 2026-12-04 | approved — upload to platform |
 
 ## Scale sheets
 

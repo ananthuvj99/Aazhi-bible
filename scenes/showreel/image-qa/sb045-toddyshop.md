@@ -21,3 +21,7 @@ IMAGE QA — @toddyshopc1plate updated with the board (2026-12-04) · 89/100 · 
 IMAGE QA — locations/toddy-shop/plates/toddyshop-c5-plate.jpg (@toddyshopc5plate) · 88/100 · Matches
 ✅ Same shed, hut, lamp and board as c1; framed after Jeena's reference long shot; no wires, no motorbike (1998)
 ⚠️ No big tree behind the shop as in the reference photo; palms instead
+
+IMAGE QA — props/toddycarry/prop.jpg (@toddycarry) · 84/100 · Grip reference only
+✅ Pot by the rim in the right hand, two full glasses in the left: the grip Jeena wants
+⚠️ The man wears a beige shirt (ours wears an off-white vest) and walks past a mossy wall: attach as grip reference only, with @toddyman
