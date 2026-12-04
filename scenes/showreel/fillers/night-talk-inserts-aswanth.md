@@ -99,4 +99,47 @@ Three hard cuts. The same uru, clothes and night colour as the reference screens
 ## N0: after supper, into the night talk (8 s) · goes between the supper shot (ref-supper) and the night talk
 Aswanth (2026-12-04): Antony is in the supper shot and then at the mast with Aashaan; a bridge of many quick cuts, 8 s: washing hands, Balan reading.
 Reference images: ref-supper, ref-night-talk, ref-night-colour. Attach: `@uru`, `@urubowplate`, `@antony-at-20s`, `@babu`, `@sasi`, `@raghavan`, `@balan-at-20s`, `@ashaan`.
-(prompt as delivered in chat)
+```
+SCENE CONTEXT
+Night, 1998, on our uru at sea, right after supper. A quick bridge of short cuts from the crew's supper on the deck (ref-supper) to Aashaan and Antony sitting at the mast (ref-night-talk): hands washed over the rail, plates stacked, Balan reading apart, and Antony walking over to sit beside Aashaan. Four very short shots joined by hard cuts. Nobody speaks.
+
+REFERENCE SCREENSHOTS (match these)
+ref-supper: the crew's supper on the deck in front of the deckhouse wall with the plank door and the padlock; copy the people, their clothes, the steel plates and the warm lantern light. ref-night-talk: the mast with its coil of coir rope, the hurricane lantern on the wooden post, Aashaan's and Antony's clothes; the last shot ends in this framing. ref-night-colour: the night colour to copy exactly.
+
+ACTIVE REFERENCES
+@uru: our uru at its real size: a LARGE wooden cargo vessel about 25 m long and 6 m wide; weathered blue-grey hull, one tall mast, the carved wooden deckhouse; sitting low and heavy in the water, its propeller and rudder always under water. 100% matches the reference.
+@urubowplate (background only): the deck, rail and rope coils exactly as on this plate. 100% matches the reference.
+@antony-at-20s: Antony, about 20, grey striped short-sleeve shirt, checked mundu, exactly as in ref-supper and ref-night-talk. 100% matches the reference.
+@babu: heavy-set, round face, red-and-white checked towel tied round his head, cream shirt, exactly as in ref-supper. 100% matches the reference.
+@sasi: long black curly hair, full beard, cream shirt. 100% matches the reference.
+@raghavan: about 60, short grey hair, grey moustache, white vest, red-and-white checked towel round his neck. 100% matches the reference.
+@balan-at-20s: Balan, about 20, light blue shirt, oiled side-parted hair, moustache; natural, matte, unretouched skin with pores and slight unevenness, never glossy, never polished, never beauty-lit. 100% matches the reference.
+@ashaan: Aashaan, cream half-sleeve shirt open over a white vest, spectacles in the vest neckline, white towel on his LEFT shoulder, white mundu, exactly as in ref-night-talk. 100% matches the reference.
+
+FORMAT MODE
+One generation, 8 seconds, real time. SHOT 1: 0-2 s. SHOT 2: 2-4 s. SHOT 3: 4-6 s. SHOT 4: 6-8 s. Exactly three hard cuts, quick and clean. Runs the full 8 seconds.
+
+CAMERA AND ACTION
+SHOT 1 (0-2 s) — Close-up at the rail: Babu tips a steel tumbler and pours water over Antony's right hand held out over the side; Antony rubs his fingers clean, grains of rice washing off and falling into the dark sea below.
+SHOT 2 (2-4 s) — Close-up on the deck planks: Raghavan's hands stack the empty steel plates one on another with a clatter; Sasi's hand gathers the small steel cups beside them.
+SHOT 3 (4-6 s) — Medium close-up: Balan sits apart with his back against the deckhouse wall under a small lantern, a small worn paperback open on his knee; he turns a page, then his eyes lift over the top of the book toward Antony, off to the right of the frame, and drop back to the page.
+SHOT 4 (6-8 s) — Medium, framed like ref-night-talk: Antony, wiping his wet hand on his mundu, comes in from the right and sits down beside Aashaan by the mast under the lantern; Aashaan shifts a little to make room, and both settle facing out to the sea. The last frame matches ref-night-talk.
+
+ACTING & MICRO-EXPRESSION
+Babu: easy, a small grin, eyes on the water he pours. Antony: relaxed shoulders, a slow breath out as he sits. Balan: face still, the eyes moving before the head, one slow blink, the corner of his mouth tightening a fraction; natural, matte skin. Aashaan: a small nod as Antony sits, eyes half-closed. Nobody looks into the lens. Real skin with pores, five fingers.
+
+REAL-WORLD PHYSICS
+The water pours in a thin twisting stream, splashes off the fingers and drips over the side; the steel plates are thin and ring and slide as they stack; the paperback's page bends and falls over; the hull rocks gently on a calm swell and the lanterns sway, their light sliding across the planks and faces. Nothing moves by itself; every movement has a cause.
+
+LIGHTING AND COLOUR
+SHOTS 1-3: the warm amber lantern light of ref-supper on faces, hands and wood, against the deep slate-blue night. SHOT 4: exactly ref-night-colour and ref-night-talk: deep slate-blue night, sky and sea still visible as soft blue, never black; warm creamy-amber lantern light from the side; muted, low-contrast filmic grade, teal shadows, peach highlights. No moon anywhere, no bright spot in the sky, no moon path on the water.
+
+AUDIO
+Natural sound, no music. Water pouring and dripping into the sea, steel plates clattering, a page turning, the deck creaking as Antony sits, the engine's low thrum, the sea along the hull. No sound effect on the cuts.
+
+STYLE
+Photoreal 1998 Kerala period feature film, the same look and grade as the reference screenshots. Sony Venice 2 full-frame: wide dynamic range, clean shadows, soft highlight roll-off, true natural skin tones and texture.
+
+POSITIVE LOCKS
+Three hard cuts. The same people, clothes, deck and light as ref-supper; the last frame matches ref-night-talk. The uru at its real large size, propeller and rudder under water, never seen from behind. Antony appears in SHOTS 1 and 4 only, in the same grey striped shirt. No moon. Each man once, as on his sheet. No dialogue. No readable writing anywhere, nothing readable on the book. Runs the full 8 seconds.
+```
