@@ -23,4 +23,5 @@ Evening just after sunset: orange horizon about 3200K fading to a deep-blue sky 
 
 ## Plates
 - `@toddyshopc1plate` — c1-bund: from the bund about 25 m away, low, the shed centred at the end of the bund.
+- `@toddyshopc5plate` — c5-field-long: from far across the paddy, about 80 m, eye level; the shop small right of centre, the board readable, palms and a low hill behind, grass stalks soft in the foreground (after Jeena's reference photo).
 - `@toddyshopc2plate` — c2-tableend: inside, at the open end of the table, eye level, looking down its length to the lamp post and the tin back wall.
