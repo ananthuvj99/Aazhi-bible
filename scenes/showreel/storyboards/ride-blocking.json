@@ -1,0 +1,155 @@
+{
+ "title": "The ride \u00b7 night street blocking (sh04, sh05, sh06, sh07, sh08)",
+ "subtitle": "x = across the road (+ right looking down the street), y = along the road (+ toward camera C8)",
+ "out": "scenes/showreel/storyboards/ride-blocking.png",
+ "eye": [
+  -12,
+  -9,
+  15
+ ],
+ "target": [
+  0,
+  5,
+  0
+ ],
+ "size": [
+  1600,
+  900
+ ],
+ "objects": [
+  {
+   "type": "box",
+   "center": [
+    0,
+    6,
+    0.02
+   ],
+   "size": [
+    5,
+    30,
+    0.04
+   ],
+   "color": "#6b5a48",
+   "label": "coast road"
+  },
+  {
+   "type": "box",
+   "center": [
+    -3.2,
+    6,
+    0.6
+   ],
+   "size": [
+    0.4,
+    30,
+    1.2
+   ],
+   "color": "#a0523a",
+   "label": "laterite wall (sea beyond)"
+  },
+  {
+   "type": "box",
+   "center": [
+    4.5,
+    2,
+    1.5
+   ],
+   "size": [
+    3,
+    4,
+    3
+   ],
+   "color": "#d9c9a0",
+   "label": "lit shops"
+  },
+  {
+   "type": "box",
+   "center": [
+    4.5,
+    9,
+    1.5
+   ],
+   "size": [
+    3,
+    6,
+    3
+   ],
+   "color": "#d9c9a0",
+   "label": "tea shop"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -1.0,
+    0,
+    0
+   ],
+   "color": "#5b8fd1",
+   "label": "Antony pedalling"
+  },
+  {
+   "type": "figure",
+   "pos": [
+    -1.0,
+    -1.6,
+    0
+   ],
+   "color": "#d9a13b",
+   "label": "Clara (carrier)"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    1.2,
+    -0.2,
+    1.4
+   ],
+   "look": [
+    -1.0,
+    -0.2,
+    1.4
+   ],
+   "label": "C4 alongside"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    -1.0,
+    3.5,
+    1.2
+   ],
+   "look": [
+    -1.0,
+    -2,
+    1.4
+   ],
+   "label": "C7 leading"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    -2.4,
+    18,
+    1.5
+   ],
+   "look": [
+    -1.0,
+    0,
+    1.0
+   ],
+   "label": "C8 locked wide"
+  },
+  {
+   "type": "cylinder",
+   "center": [
+    -1.0,
+    1.6,
+    0.0
+   ],
+   "radius": 0.08,
+   "height": 0.9,
+   "color": "#222222",
+   "label": "C6 lamp"
+  }
+ ]
+}
