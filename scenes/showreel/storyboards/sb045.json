@@ -1,0 +1,81 @@
+{
+ "title": "SB045 · Jealousy finds words (asooyaykk vaakkukal)",
+ "subtitle": "s36 · the toddy shop in the paddy, evening, lamp lit, 1998 · Malayalam · no emotion tag · 21:9 · Jeena Johnachan",
+ "out": "scenes/showreel/storyboards/sb045-storyboard.png",
+ "panels": [
+  {
+   "shot": "s36-sh01",
+   "image": "locations/toddy-shop/plates/toddyshop-c1-plate.jpg",
+   "title": "Along the bund · Balan orders",
+   "time": "12 s",
+   "beats": [
+    "0–1.5 s empty hold",
+    "1.5–7 s walk in, camera follows",
+    "cut: Balan at the door",
+    "8–10 s order line"
+   ],
+   "refs": "@toddyshopc1plate (start) · @balanbrown · @jaison20 · @toddyman"
+  },
+  {
+   "shot": "s36-sh02",
+   "image": "locations/toddy-shop/plates/toddyshop-c2-plate.jpg",
+   "title": "The pot arrives (silent)",
+   "time": "8 s",
+   "beats": [
+    "1–2.5 s pot and glasses down",
+    "2.5–5 s pour",
+    "6–8 s Balan drinks, Jaison stares"
+   ],
+   "refs": "@toddyshopc2plate · @balanbrown · @jaison20 · @toddyman · @toddypot"
+  },
+  {
+   "shot": "s36-sh03",
+   "image": "characters/balanbrown/sheet.png",
+   "title": "Balan: he got the boat",
+   "time": "8 s",
+   "beats": [
+    "0–2.8 s glass down, thumb on moustache",
+    "2.8–5.4 s line, dry",
+    "6.6 s picks up fish"
+   ],
+   "refs": "@balanbrown · @jaison20 · @toddypot"
+  },
+  {
+   "shot": "s36-sh04",
+   "image": "characters/jaison20/sheet.jpg",
+   "title": "Jaison: let them live together",
+   "time": "10 s",
+   "beats": [
+    "0–3.6 s turns his glass, looks up",
+    "3.6–7 s line, quiet",
+    "drinks half the glass"
+   ],
+   "refs": "@jaison20 · @balanbrown · @toddypot"
+  },
+  {
+   "shot": "s36-sh05",
+   "image": "characters/balanbrown/sheet.png",
+   "title": "Balan: something has to be done",
+   "time": "10 s",
+   "beats": [
+    "0–4 s looks out at the paddy, back",
+    "4–6.6 s line, low",
+    "7.4 s refills Jaison's glass"
+   ],
+   "refs": "@balanbrown · @jaison20 · @toddypot"
+  },
+  {
+   "shot": "blocking",
+   "image": "scenes/showreel/storyboards/sb045-blocking.png",
+   "title": "3D blocking (grey-box)",
+   "time": "—",
+   "beats": [
+    "Bund to the shed's open front",
+    "Balan right bench, Jaison left",
+    "Lamp post 1 m beyond them"
+   ],
+   "refs": "planning only"
+  }
+ ],
+ "footer": "Storyboard only. Never attach this sheet to a generation."
+}
