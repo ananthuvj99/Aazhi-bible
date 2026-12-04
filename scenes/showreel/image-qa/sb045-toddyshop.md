@@ -14,3 +14,6 @@ Compared with: Jeena's two reference photos (toddy shed in paddy, toddy glasses 
 ⚠️ Toddy man: thorthu shoulder differs between front and back views; prompts name the LEFT shoulder
 
 Scores 90 · 86 · 88 · 87
+
+IMAGE QA — @toddyshopc1plate updated with the board (2026-12-04) · 89/100 · Matches
+✅ Same shed, bund, light and framing as before; one board added right of the entrance, കള്ള് spelled correctly, no other text
