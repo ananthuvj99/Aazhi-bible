@@ -306,7 +306,7 @@ SHOT 2 (3.5-6.5 s) — Medium from beside the vallam, looking up at the uru's bo
 SHOT 3 (6.5-10 s) — Inside the wheelhouse, framed like ref-wheelhouse-dawn: Antony at the wheel lets out a long breath, his shoulders dropping; a small smile; he eases the wheel back to centre; through the three front windows the vallams fall away to both sides and the open sea opens ahead.
 
 BODY LANGUAGE & MOVEMENT
-Aashaan: standing tall and still, weight even, the raised hand steady, the hand on his chest pressing flat, the nod slow and deep. The old fisherman: feet wide in the rocking boat, the oar lifted from the hip in one strong movement. Antony: his grip on the spokes loosening finger by finger, his back straightening, then settling against nothing, his head tipping back a fraction as he breathes out.
+Aashaan: standing tall and still, weight even, the raised hand steady, the hand on his chest pressing flat, the nod slow and deep. The old fisherman: feet wide in the rocking boat, the oar lifted from the hip in one strong movement. Antony: his grip on the spokes loosening finger by finger, his back straightening, his head tipping back a fraction as he breathes out.
 
 ACTING & MICRO-EXPRESSION
 Aashaan: eyes softening, the deep lines round them easing, the lips pressed together then relaxing. The old fisherman: eyes crinkling almost shut in the grin. Antony: eyes closing for a moment, a long exhale through the mouth, then the corner of his mouth lifting as he opens his eyes on the open sea. Nobody looks into the lens. Real skin with pores, five fingers.
