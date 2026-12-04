@@ -74,3 +74,4 @@ INTENT: A lazy, upside-down moment with @clarahill and @antonyhill on the beach.
 ```
 
 ## Generation results
+- v1 [failed] Clara's right hand twisted: lifting it from her chest to push Antony away, it swung out over his arm and twisted at the wrist in mid-air (2.2–3.8 s); Antony's sand flick never happened. Ranjith: "her hand twists". Lesson L211. Frames: `scenes/showreel/evidence/ride-sh02c-v1-hand.jpg`.
