@@ -21,7 +21,7 @@ They reach the shed. The toddy man stands up from his stool behind the counter. 
 
 **BALAN** (ബാലൻ)
 ചേട്ടാ, ഒരു കുടം കള്ള്.
-*(Chetta, oru kudam kallu. — Brother, a pot of toddy.)* **New line — needs your OK.**
+*(Chetta, oru kudam kallu. — Brother, a pot of toddy.)* **New line — approved by Jeena, 2026-12-04.**
 
 The toddy man nods and turns to the pots. The two men duck under the roof edge and go in.
 
