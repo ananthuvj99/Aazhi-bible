@@ -2,7 +2,7 @@
 
 Cutaways to intercut with the Aashaan–Antony night talk (rough cut ~4:48). Each sub-shot is at least 3 s, so the editor can cut each one out and place it between dialogue lines.
 Order idea: N1-S1 (wide uru) → talk → N1-S2/S3 (wheelhouse, clock 7:00) → talk → N2 (crew going to the front deck, song prep) → song.
-Reference images: ref-night-colour (Aswanth's colour frame), ref-night-talk, ref-night-deck (fillers/journey-refs/), wheelhouse-night-aswanth.png (locations/uru-deck/references/).
+Reference images: ref-night-colour (Aswanth's colour frame), ref-night-talk, ref-night-deck (fillers/journey-refs/), ref-wheelhouse-night (copy of locations/uru-deck/references/wheelhouse-night-aswanth.png).
 
 ## N1: night atmosphere, wheelhouse, clock at 7:00 (14 s)
 Attach: `@uru`, `@urubowplate`, `@wheelhouse`, `@raghavan`, `@ashaan`, `@antony-at-20s`.
@@ -11,7 +11,7 @@ SCENE CONTEXT
 Night, 1998, the open sea, the first night of the voyage, about 7 in the evening. Cutaways during the night talk between Aashaan and Antony at the mast: the uru alone on the slate-blue night sea, Raghavan steering in the wheelhouse, the wheelhouse clock at seven. Four shots joined by hard cuts. Nobody speaks.
 
 REFERENCE SCREENSHOTS (match these)
-ref-night-colour: THE colour and light to copy exactly. ref-night-talk, ref-night-deck: frames from this scene. Copy from them the mast with its coil of coir rope, the hurricane lantern on the wooden post, the rail, Aashaan's and Antony's clothes, and the night colour: deep blue night, warm amber lantern glow. wheelhouse-night-aswanth: the wheelhouse interior exactly.
+ref-night-colour: THE colour and light to copy exactly. ref-night-talk, ref-night-deck: frames from this scene. Copy from them the mast with its coil of coir rope, the hurricane lantern on the wooden post, the rail, Aashaan's and Antony's clothes, and the night colour: deep blue night, warm amber lantern glow. ref-wheelhouse-night: the wheelhouse interior exactly.
 
 ACTIVE REFERENCES
 @uru: our uru exactly as on this sheet, at its real size: a LARGE wooden cargo vessel about 25 m long and 6 m wide, far bigger than any fishing boat: weathered blue-grey hull, red-oxide waterline, one tall mast, the carved wooden deckhouse with the wheelhouse at the back; sitting low and heavy in the water, its propeller and rudder always under water. 100% matches the reference.
