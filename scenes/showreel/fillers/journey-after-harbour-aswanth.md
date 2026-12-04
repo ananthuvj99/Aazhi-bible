@@ -1,5 +1,5 @@
 # Fillers: the journey after the uru leaves the harbour, before the night talk (Aswanth, 2026-12-04)
-Rough cut 02-12-2026: the uru leaves down the backwater (about 4:40, ref-uru-leaving), then the night talk between Aashaan and Antony (about 4:48, ref-night-talk). Fillers in order: J1 day at sea → J3 afternoon on board → J4 dolphins and Balan → J2 dusk into night.
+Rough cut 02-12-2026: the uru leaves down the backwater (about 4:40, ref-uru-leaving), then the night talk between Aashaan and Antony (about 4:48, ref-night-talk). Fillers in order: J1 day at sea → J3 afternoon on board → J4 small fish and Balan → J2 dusk into night.
 Reference stills: `fillers/journey-refs/` (and on Aswanth's PC: `D:\movie aazhi\claude code file\filler-journey\`). Upload as reference images, not start frames. J2 may use ref-night-talk as its END frame for a seamless cut into the talk.
 
 ## J1: out to sea, day at sea (14 s)
@@ -184,11 +184,11 @@ POSITIVE LOCKS
 Three hard cuts. The same uru and colour as the reference screenshots. The uru at its real large size, propeller and rudder under water, never seen from behind. Aashaan faces forward at the wheel; the wheel only inside. Each man once, as on his sheet. No dialogue. No readable writing anywhere. Runs the full 14 seconds.
 ```
 
-## J4: dolphins, and Balan watching (12 s) · goes after J3, before J2
+## J4 v1.1: small fish, and Balan watching (12 s) · goes after J3, before J2
 Reference images: ref-uru-leaving, ref-deck-bitts. Attach: `@uru`, `@urubowplate`, `@antony-at-20s`, `@raghavan`, `@balan-at-20s`.
 ```
 SCENE CONTEXT
-Late afternoon, 1998, the open sea. A school of dolphins comes up beside our uru's bow; Antony leans over the rail delighted, with Raghavan beside him; Balan, sitting apart in the shade, watches Antony instead of the dolphins. A filler between the reference screenshots. Three shots joined by hard cuts. Nobody speaks.
+Late afternoon, 1998, the open sea. A school of small silver fish skims and leaps out of the water beside our uru's bow; Antony leans over the rail delighted, with Raghavan beside him; Balan, sitting apart in the shade, watches Antony instead of the fish. A filler between the reference screenshots. Three shots joined by hard cuts. Nobody speaks.
 
 REFERENCE SCREENSHOTS (match these)
 ref-uru-leaving, ref-deck-bitts: frames from this part of the film. Copy from them the uru's hull, deck, rails and bitts, Antony's clothes, and the colour: soft hazy light, a pale sky, muted, slightly desaturated colours, warm brown wood, gentle low contrast; the light here a little warmer and lower, late afternoon.
@@ -204,27 +204,27 @@ FORMAT MODE
 One generation, 12 seconds, real time. SHOT 1: 0-4.5 s. SHOT 2: 4.5-8.5 s. SHOT 3: 8.5-12 s. Exactly two hard cuts. Runs the full 12 seconds.
 
 CAMERA AND ACTION
-SHOT 1 (0-4.5 s) — Low, close to the water beside the uru's left bow, travelling with the boat: five or six grey dolphins surface and arc through the bow wave alongside the hull, one after another, blowing small puffs of spray, the weathered blue-grey hull sliding past above them. Never seen from behind.
-SHOT 2 (4.5-8.5 s) — Medium, on the deck at the bow rail, the sea behind: Antony leans out over the rail, laughing, pointing down at the dolphins; Raghavan comes up beside him, leans over to look, and nods slowly with a small smile.
-SHOT 3 (8.5-12 s) — Medium close-up, in the shade of the deckhouse: Balan sits alone on a coil of rope, a lit beedi between two fingers; he is not looking at the dolphins: his eyes are on Antony at the rail, off to the right of the frame; he draws on the beedi and lets the smoke out slowly.
+SHOT 1 (0-4.5 s) — Low, close to the water beside the uru's left bow, travelling with the boat: startled by the bow wave, a school of small silver fish, each about the length of a hand, bursts out of the water in a glittering spray, dozens of them leaping and skipping across the surface in short flashing arcs, one wave after another, the weathered blue-grey hull sliding past above them. Never seen from behind.
+SHOT 2 (4.5-8.5 s) — Medium, on the deck at the bow rail, the sea behind: Antony leans out over the rail, laughing, pointing down at the leaping fish; Raghavan comes up beside him, leans over to look, and nods slowly with a small smile.
+SHOT 3 (8.5-12 s) — Medium close-up, in the shade of the deckhouse: Balan sits alone on a coil of rope, a lit beedi between two fingers; he is not looking at the fish: his eyes are on Antony at the rail, off to the right of the frame; he draws on the beedi and lets the smoke out slowly.
 
 ACTING & MICRO-EXPRESSION
-Antony: eyes wide, mouth open in a laugh, head turning to follow each dolphin. Raghavan: eyes crinkling, the slow nod of a man who has seen it a hundred times. Balan: face still, jaw set, eyes narrowing slightly on Antony, one slow blink, the corner of his mouth tightening; natural, matte skin. Nobody looks into the lens. Real skin with pores, five fingers.
+Antony: eyes wide, mouth open in a laugh, head turning to follow the flashes of fish. Raghavan: eyes crinkling, the slow nod of a man who has seen it a hundred times. Balan: face still, jaw set, eyes narrowing slightly on Antony, one slow blink, the corner of his mouth tightening; natural, matte skin. Nobody looks into the lens. Real skin with pores, five fingers.
 
 REAL-WORLD PHYSICS
-The dolphins are real animals at real size, about two metres long: they rise with a smooth arc, their blowholes open and puff spray, their wet backs catch the light, they slip back under with barely a splash and keep pace in the bow wave. The hull rises and settles on the swell; the wind moves hair and shirts; the beedi smoke is torn sideways by the breeze. Nothing moves by itself; every movement has a cause.
+The fish are real, small, about 10-15 cm long, silver and thin: they flick out of the water in tight groups, each leap short and fast, their bodies flashing in the sun, and drop back with tiny splashes that dot the surface; they scatter away from the hull in front of the bow wave. The hull rises and settles on the swell; the wind moves hair and shirts; the beedi smoke is torn sideways by the breeze. Nothing moves by itself; every movement has a cause.
 
 LIGHTING AND COLOUR
 Late afternoon: warm low sun from the side, about 4000K, the sea blue with gold glints, long soft shadows on the deck, Balan's face in cool shade with warm bounce from the deck. The same muted grade as the screenshots.
 
 AUDIO
-Natural sound, no music. The dolphins' sharp puffs as they blow, water rushing along the hull, Antony's short laugh, the engine's thrum, the wind. No sound effect on the cuts.
+Natural sound, no music. A patter of tiny splashes as the fish leap, water rushing along the hull, Antony's short laugh, the engine's thrum, the wind. No sound effect on the cuts.
 
 STYLE
 Photoreal 1998 Kerala period feature film, the same look as the reference screenshots. Sony Venice 2 full-frame: soft highlight roll-off, true natural skin tones and texture.
 
 POSITIVE LOCKS
-Two hard cuts. The same uru, clothes and colour as the reference screenshots. The uru at its real large size, propeller and rudder under water, never seen from behind. Real dolphins at real size. Balan watches Antony, not the dolphins; his face natural and matte. No dialogue. No readable writing anywhere. Runs the full 12 seconds.
+Two hard cuts. The same uru, clothes and colour as the reference screenshots. The uru at its real large size, propeller and rudder under water, never seen from behind. Small real silver fish at real size, no dolphins, no big fish. Balan watches Antony, not the fish; his face natural and matte. No dialogue. No readable writing anywhere. Runs the full 12 seconds.
 ```
 
 ## Generation results
