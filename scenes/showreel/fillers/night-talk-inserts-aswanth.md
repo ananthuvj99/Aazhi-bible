@@ -8,7 +8,7 @@ Reference images: ref-night-colour (Aswanth's colour frame), ref-night-talk, ref
 Attach: `@uru`, `@urubowplate`, `@wheelhouse`, `@raghavan`, `@ashaan`, `@antony-at-20s`.
 ```
 SCENE CONTEXT
-Night, 1998, the open sea, the first night of the voyage, about 7 in the evening. Cutaways during the night talk between Aashaan and Antony at the mast: the uru alone on the dark sea, Raghavan steering in the wheelhouse, the wheelhouse clock at seven. Four shots joined by hard cuts. Nobody speaks.
+Night, 1998, the open sea, the first night of the voyage, about 7 in the evening. Cutaways during the night talk between Aashaan and Antony at the mast: the uru alone on the slate-blue night sea, Raghavan steering in the wheelhouse, the wheelhouse clock at seven. Four shots joined by hard cuts. Nobody speaks.
 
 REFERENCE SCREENSHOTS (match these)
 ref-night-colour: THE colour and light to copy exactly. ref-night-talk, ref-night-deck: frames from this scene. Copy from them the mast with its coil of coir rope, the hurricane lantern on the wooden post, the rail, Aashaan's and Antony's clothes, and the night colour: deep blue night, warm amber lantern glow. wheelhouse-night-aswanth: the wheelhouse interior exactly.
@@ -25,7 +25,7 @@ One generation, 14 seconds, real time. SHOT 1: 0-3.5 s. SHOT 2: 3.5-7 s. SHOT 3:
 
 CAMERA AND ACTION
 SHOT 1 (0-3.5 s) — Wide, low over the water, side-on to the uru from its left: the big uru alone on the deep slate-blue sea, moving slowly to the left, two small warm lantern glows on its deck, one at the mast and one in the wheelhouse windows; the horizon a soft blurred line between the blue sea and the blue sky. Never seen from behind.
-SHOT 2 (3.5-7 s) — Inside the wheelhouse, from behind Raghavan's left shoulder: Raghavan sits on the stool on the RIGHT of the wheel, facing forward, one hand resting on a spoke; through the three front windows, down on the deck ahead, the lantern on the post at the mast and two small figures sitting under it with their backs to us, Aashaan and Antony, the dark sea beyond the bow.
+SHOT 2 (3.5-7 s) — Inside the wheelhouse, from behind Raghavan's left shoulder: Raghavan sits on the stool on the RIGHT of the wheel, facing forward, one hand resting on a spoke; through the three front windows, down on the deck ahead, the lantern on the post at the mast and two small figures sitting under it with their backs to us, Aashaan and Antony, the slate-blue sea beyond the bow.
 SHOT 3 (7-10.5 s) — Close-up: an old round wall clock on the varnished plank wall beside the windows: a cream enamel face, plain black numerals, black hands showing exactly 7:00, the hour hand on 7 and the minute hand on 12; the thin red second hand ticking round; the lantern flame flickering in its glass.
 SHOT 4 (10.5-14 s) — Medium close-up, Raghavan in profile toward the windows: he glances up at the clock, then back out toward the bow and the two figures at the mast; he eases the wheel a single spoke and settles back on the stool.
 
