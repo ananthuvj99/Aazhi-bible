@@ -120,7 +120,7 @@ FORMAT MODE
 One generation, 8 seconds, real time. SHOT 1: 0-2 s. SHOT 2: 2-4 s. SHOT 3: 4-6 s. SHOT 4: 6-8 s. Exactly three hard cuts, quick and clean. Runs the full 8 seconds.
 
 CAMERA AND ACTION
-SHOT 1 (0-2 s) — Close-up at the rail: Babu tips a steel tumbler and pours water over Antony's right hand held out over the side; Antony rubs his fingers clean, grains of rice washing off and falling into the dark sea below.
+SHOT 1 (0-2 s) — Close-up at the side rail, the camera on the deck looking out over the rail to the open sea: Antony leans his right arm out OVER the rail; Babu tips a steel jug and pours water over his hand; Antony rubs his fingers clean, and the water and grains of rice fall over the side, down the hull, into the sea below. Behind them only the open slate-blue sea sliding slowly past as the uru moves forward, small waves passing from left to right, the soft horizon line; no other boat, no other deck, no other uru, nothing behind the rail but open sea.
 SHOT 2 (2-4 s) — Close-up on the deck planks: Raghavan's hands stack the empty steel plates one on another with a clatter; Sasi's hand gathers the small steel cups beside them.
 SHOT 3 (4-6 s) — Medium close-up: Balan sits apart with his back against the deckhouse wall under a small lantern, a small worn paperback open on his knee; he turns a page, then his eyes lift over the top of the book toward Antony, off to the right of the frame, and drop back to the page.
 SHOT 4 (6-8 s) — Medium, framed like ref-night-talk: Antony, wiping his wet hand on his mundu, comes in from the right and sits down beside Aashaan by the mast under the lantern; Aashaan shifts a little to make room, and both settle facing out to the sea. The last frame matches ref-night-talk.
@@ -135,11 +135,13 @@ LIGHTING AND COLOUR
 SHOTS 1-3: the warm amber lantern light of ref-supper on faces, hands and wood, against the deep slate-blue night. SHOT 4: exactly ref-night-colour and ref-night-talk: deep slate-blue night, sky and sea still visible as soft blue, never black; warm creamy-amber lantern light from the side; muted, low-contrast filmic grade, teal shadows, peach highlights. No moon anywhere, no bright spot in the sky, no moon path on the water.
 
 AUDIO
-Natural sound, no music. Water pouring and dripping into the sea, steel plates clattering, a page turning, the deck creaking as Antony sits, the engine's low thrum, the sea along the hull. No sound effect on the cuts.
+Natural sound, no music. Water pouring and splashing down the hull into the sea, steel plates clattering, a page turning, the deck creaking as Antony sits, the engine's low thrum, the sea along the hull. No sound effect on the cuts.
 
 STYLE
 Photoreal 1998 Kerala period feature film, the same look and grade as the reference screenshots. Sony Venice 2 full-frame: wide dynamic range, clean shadows, soft highlight roll-off, true natural skin tones and texture.
 
 POSITIVE LOCKS
-Three hard cuts. The same people, clothes, deck and light as ref-supper; the last frame matches ref-night-talk. The uru at its real large size, propeller and rudder under water, never seen from behind. Antony appears in SHOTS 1 and 4 only, in the same grey striped shirt. No moon. Each man once, as on his sheet. No dialogue. No readable writing anywhere, nothing readable on the book. Runs the full 8 seconds.
+Three hard cuts. The same people, clothes, deck and light as ref-supper; the last frame matches ref-night-talk. The uru at its real large size, propeller and rudder under water, never seen from behind. Antony appears in SHOTS 1 and 4 only, in the same grey striped shirt. In SHOT 1 the hands are washed over the rail, the water falls into the sea, never onto the deck; behind the rail only open sea moving past, never another boat or deck. No moon. Each man once, as on his sheet. No dialogue. No readable writing anywhere, nothing readable on the book. Runs the full 8 seconds.
 ```
+
+- N0 v1 take (2026-12-04): SHOT 1 showed another deck/vessel behind the rail and the water fell on the deck. v1.1: wash over the rail, water into the sea, only open sea sliding past behind.
