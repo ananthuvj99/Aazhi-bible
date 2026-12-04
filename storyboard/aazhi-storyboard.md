@@ -1140,7 +1140,7 @@ Text-only export of the storyboard HTML, made so it can live in the project cont
 |---|---|---|---|
 | CLERK (ഗുമസ്തൻ) | antony, aalappad! | ആന്റണി, ആലപ്പാട്! | Antony, Alappad! |
 
-*Proposed line (Ranjith to approve; not yet approved dialogue).*
+*Approved by Ranjith, 2026-12-04. Scene emotion: [anxious] (Dread is not on the platform list).*
 
 ### SB060 · Ref 44F — Before the magistrate · കോടതിയിൽ
 
