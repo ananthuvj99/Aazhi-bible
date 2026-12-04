@@ -298,6 +298,7 @@ Status: `approved` · `waiting for approval` · `retired`
 | `@palmgreenwind` | Motion reference video (10 s, CG, green screen): one coconut palm swaying in a steady breeze; end card with lettering trimmed off | Any exterior with palms that must move; MOVEMENT ONLY, never the green background, the tree or its look | `references/motion/palmgreenwind/palmgreenwind.mp4` | Ananthu | 2026-11-13 | approved — upload to platform |
 | `@rosammagrave` | Rosamma's grave in `@cemetery` (2005): white arched pedestal with a thick white cross, a sloped white block with an unreadable metal plaque against its front, on a loose sand mound; no candle; palms and white wall behind, backlit sun | SB089: every shot at her grave (Antony kneels directly in front of it) | `props/rosammagrave/prop.png` | Agnes | 2026-12-03 | approved — upload to platform |
 | `@prisonplate` | The prisoners' plate: round shallow aluminium, ~28 cm, dull grey, scratched, two rim dents, water-stain ring, slightly warped | Every shot where a prisoner holds a plate (SB064 on); never `@steelplate` | `props/prisonplate/prop.png` | Kumaran | 2026-12-03 | approved |
+| `@toddypot` | One black clay toddy pot, exactly two clear glasses of milky-white toddy, a small steel plate of fried fish and tapioca, on a rough wooden table | SB045 when the pot and glasses are in frame | `props/toddypot/prop.jpg` | Jeena Johnachan | 2026-12-04 | approved — upload to platform |
 
 ## Scale sheets
 
