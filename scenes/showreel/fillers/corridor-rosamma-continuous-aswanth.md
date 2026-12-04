@@ -14,10 +14,10 @@ Start image: the first frame of this video is exactly this image: the long corri
 End image: the last frame of this video is exactly this image: Rosamma in a medium close-up in the middle of the corridor, the steel plate with two white puttu and fried banana pieces held at her waist, the far blue door and the doorway with the wooden cross behind her. 100% matches the reference.
 @houseofantony: the house exactly as on this reference. 100% matches the reference.
 @antony-at-20s: Antony, about 20, lean, slim face, thick black hair, grey short-sleeve shirt, checked mundu; a big cream-white canvas cloth bag on a long strap over his LEFT shoulder, hanging at his left hip, exactly as in the start image. 100% matches the reference.
+@rossama-old: Rosamma, his mother, grey hair tied back, white saree with a small blue floral print, blue blouse, gold chain with a small cross, exactly as on this sheet and in the end image. 100% matches the reference.
 
 ANTONY'S BAG (continuity)
 The big cream-white canvas cloth bag from the start image stays on Antony's LEFT shoulder and stays clearly visible every moment he is on screen: as he steps out of the room, as he walks down the corridor, and as he passes the camera. It never disappears, never goes behind his back, never changes size or colour, never moves to the other shoulder.
-@rossama-old: Rosamma, his mother, grey hair tied back, white saree with a small blue floral print, blue blouse, gold chain with a small cross, exactly as on this sheet and in the end image. 100% matches the reference.
 
 FORMAT MODE
 One continuous shot, 10 seconds, real time. No cut. The camera stays in the corridor where the start image is framed, and moves only a little: a slow, slight push forward as Rosamma comes toward it, ending on the end image framing. Runs the full 10 seconds.
