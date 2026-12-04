@@ -1,11 +1,11 @@
 {
- "title": "The ride \u00b7 night street blocking (sh04, sh05, sh06, sh07, sh08)",
+ "title": "The ride \u00b7 night coast road blocking (sh04\u2013sh08, sh06b, sh07b)",
  "subtitle": "x = across the road (+ right looking down the street), y = along the road (+ toward camera C8)",
  "out": "scenes/showreel/storyboards/ride-blocking.png",
  "eye": [
-  -12,
-  -9,
-  15
+  -6,
+  -14,
+  24
  ],
  "target": [
   0,
@@ -30,7 +30,7 @@
     0.04
    ],
    "color": "#6b5a48",
-   "label": "coast road"
+   "label": "road"
   },
   {
    "type": "box",
@@ -45,7 +45,7 @@
     1.2
    ],
    "color": "#a0523a",
-   "label": "laterite wall (sea beyond)"
+   "label": "sea wall"
   },
   {
    "type": "box",
@@ -85,7 +85,7 @@
     0
    ],
    "color": "#5b8fd1",
-   "label": "Antony pedalling"
+   "label": "Antony"
   },
   {
    "type": "figure",
@@ -95,7 +95,7 @@
     0
    ],
    "color": "#d9a13b",
-   "label": "Clara (carrier)"
+   "label": "Clara"
   },
   {
    "type": "camera",
@@ -109,13 +109,13 @@
     -0.2,
     1.4
    ],
-   "label": "C4 alongside"
+   "label": "C4"
   },
   {
    "type": "camera",
    "pos": [
-    -1.0,
-    3.5,
+    -0.6,
+    5.0,
     1.2
    ],
    "look": [
@@ -123,7 +123,7 @@
     -2,
     1.4
    ],
-   "label": "C7 leading"
+   "label": "C7 lead"
   },
   {
    "type": "camera",
@@ -138,6 +138,34 @@
     1.0
    ],
    "label": "C8 locked wide"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    -2.7,
+    1.8,
+    0.5
+   ],
+   "look": [
+    -1.0,
+    -1,
+    1.2
+   ],
+   "label": "C6b low"
+  },
+  {
+   "type": "camera",
+   "pos": [
+    2.0,
+    -3.5,
+    1.2
+   ],
+   "look": [
+    -1.0,
+    -1.0,
+    1.2
+   ],
+   "label": "C7b side"
   },
   {
    "type": "cylinder",
