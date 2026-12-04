@@ -19,11 +19,12 @@
    "shot": "s36-sh02",
    "image": "locations/toddy-shop/plates/toddyshop-c2-plate.jpg",
    "title": "The pot arrives (silent)",
-   "time": "8 s",
+   "time": "10 s",
    "beats": [
-    "1–2.5 s pot and glasses down",
-    "2.5–5 s pour",
-    "6–8 s Balan drinks, Jaison stares"
+    "0–3 s walk in, sit",
+    "3–4.5 s pot and glasses down",
+    "4.5–7 s pour",
+    "8.5–10 s Balan drinks, Jaison stares"
    ],
    "refs": "@toddyshopc2plate · @balanbrown · @jaison20 · @toddyman · @toddypot"
   },
