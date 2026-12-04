@@ -4,7 +4,7 @@ Created by: Ranjith
 Ask (Ranjith, 2026-12-04): "can we create a same shots with antony and clara like this video" (a YouTube Short of a night bicycle ride montage) · "i just want the video, no text". Standalone mood piece, hill looks.
 Camera: Handheld, swaying with the bus — used (Ranjith: "Use this camera move").
 Emotion: [happy]. No voices (nobody speaks). The song is laid by the editor; the prompt is natural sound only.
-Lessons applied: L206 (one face sharp, ≤4 references), L207 (natural eyes), checklist 225 (nobody frozen), 201 (nothing fades), L62.
+Lessons applied: L206 (one face sharp, ≤4 references), L207 (natural eyes), checklist 225 (nobody frozen), 233 (body language block), 201 (nothing fades), L62.
 Attach: `@ridesh02start`, `@antonyhill`, `@clarahill`. **6 s.** 21:9, no dialogue (Malayalam setting).
 Attach folder: `scenes/showreel/attach/ride-sh02/`
 
@@ -39,6 +39,9 @@ CAMERA AND ACTION
 
 EYELINES
 Antony: down and to the RIGHT at Clara, never into the lens. Clara: up at Antony, then out of the window to the RIGHT, then back up at him.
+
+BODY LANGUAGE & MOVEMENT
+Antony stands in the aisle with his feet apart for balance, his weight on the back foot, his RIGHT hand on the overhead rail taking his weight as the bus rocks, his LEFT hand loose at his side; his chest turned toward Clara. At 2.0s his head turns along the aisle and back; at 4.0s he drops his chin and looks at his feet, grinning. Clara sits upright in the window seat, both hands in her lap holding the end of her pallu, her body turned toward him; at 2.0s she turns her head to the window, her shoulders lifting with a held-back smile, then turns back up to him. Both sway with the bus.
 
 ACTING & MICRO-EXPRESSION
 A shy, private joy in a public place: two people pretending not to be together.

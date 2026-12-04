@@ -4,7 +4,7 @@ Created by: Ranjith
 Ask (Ranjith, 2026-12-04): "can we create a same shots with antony and clara like this video" (a YouTube Short of a night bicycle ride montage) · "i just want the video, no text". Standalone mood piece, hill looks.
 Camera: Insert travelling with the bicycle — used (Ranjith: "Use this camera move").
 Emotion: [happy]. No voices (nobody speaks). The song is laid by the editor; the prompt is natural sound only.
-Lessons applied: L206 (one face sharp, ≤4 references), L207 (natural eyes), checklist 225 (nobody frozen), 201 (nothing fades), L62.
+Lessons applied: L206 (one face sharp, ≤4 references), L207 (natural eyes), checklist 225 (nobody frozen), 233 (body language block), 201 (nothing fades), L62.
 Attach: `@ridesh05start`, `@clarahill`. **5 s.** 21:9, no dialogue (Malayalam setting).
 Attach folder: `scenes/showreel/attach/ride-sh05/`
 
@@ -38,6 +38,9 @@ CAMERA AND ACTION
 
 EYELINES
 No faces in frame.
+
+BODY LANGUAGE & MOVEMENT
+Only her hand is in frame: it rests on the carrier edge, fingers loose, wrist relaxed, swaying with the bicycle; at the rut the fingers close tight round the bar for a second, the knuckles lifting, then open and relax again. The saree fold beside it moves with her body as she sways.
 
 ACTING & MICRO-EXPRESSION
 Trust in a small gesture.

@@ -4,7 +4,7 @@ Created by: Ranjith
 Ask (Ranjith, 2026-12-04): "can we create a same shots with antony and clara like this video" (a YouTube Short of a night bicycle ride montage) · "i just want the video, no text". Standalone mood piece, hill looks.
 Camera: Travelling alongside at their speed — used (Ranjith: "Use this camera move").
 Emotion: [happy]. No voices (nobody speaks). The song is laid by the editor; the prompt is natural sound only.
-Lessons applied: L206 (one face sharp, ≤4 references), L207 (natural eyes), checklist 225 (nobody frozen), 201 (nothing fades), L62.
+Lessons applied: L206 (one face sharp, ≤4 references), L207 (natural eyes), checklist 225 (nobody frozen), 233 (body language block), 201 (nothing fades), L62.
 Attach: `@ridesh04start`, `@antonyhill`, `@clarahill`. **6 s.** 21:9, no dialogue (Malayalam setting).
 Attach folder: `scenes/showreel/attach/ride-sh04/`
 
@@ -39,6 +39,9 @@ CAMERA AND ACTION
 
 EYELINES
 Antony: ahead past the LEFT edge of the frame, along the road. Clara: at Antony's face, then ahead with him. Never into the lens.
+
+BODY LANGUAGE & MOVEMENT
+Antony sits upright on the saddle, weight forward on the handlebar, shoulders rising and falling with each pedal stroke, his chest facing the way he rides. Clara sits sideways on the carrier, knees together to the side, her LEFT hand on the carrier edge, her body turned toward his back; at 2.0s she leans in from the waist toward his shoulder; when he laughs his shoulders shake once. Both sway with the bicycle; nobody stiff.
 
 ACTING & MICRO-EXPRESSION
 Easy, happy, unguarded: the first ride home together.
