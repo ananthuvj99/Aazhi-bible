@@ -101,3 +101,12 @@ Every prompt also has: a CONSTRAINTS block listing our known failures for that k
 ## Nothing fades (Ranjith, 2026-11-23; all creators)
 Unless the creator asks for it, nothing in any video fades in or out: every boat, person and prop is solid and fully visible from the moment it is in frame until it leaves through a frame edge or behind something solid. Haze, mist, smoke or darkness may soften only the background and things the creator names; it never dissolves the main subject. Every prompt carries this line in CONSTRAINTS: "Nothing fades in or out: every boat, person and object stays solid and fully visible until it leaves through a frame edge; haze softens only the background, never [the main subject]."
 
+
+## Body language & movement block (Aswanth, 2026-12-04, every prompt with people)
+Every prompt with people on screen gets a **BODY LANGUAGE & MOVEMENT** block (after EYELINE / CAMERA AND ACTION, before ACTING & MICRO-EXPRESSION). It writes how each body moves for the situation, beat by beat:
+- Posture and weight: how they sit or stand, where the weight is, how close they are and which way the chest, hips and knees point (toward the person they talk to).
+- Hands and props: what each hand does (a strap, a bangle, a plate, a rail), never idle.
+- Transitions: how they get up, sit down, turn or walk off (which part moves first, a hand on the seat, the clothes settling).
+- The situation sets the body: ease between friends (loose shoulders, leaning in), tension (stiff neck, held breath, hands gripping), grief (dropped shoulders, slow), work (bent knees, effort).
+- Listeners are never frozen: a breath, a blink, a shift of weight, a small hand movement.
+- People in a conversation turn their bodies and eyes to each other, never talk straight ahead (rough-cut note: Clara and Antony under the tree talked looking forward).
