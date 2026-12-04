@@ -95,3 +95,8 @@ Three hard cuts. The same uru, clothes and night colour as the reference screens
 
 ## Generation notes
 - 2026-12-04: "Didn't finish" in Higgsfield was because the model was set to Kling. Switched back to Seedance and it ran. These prompts (with @ elements and multiple refs) are written for Seedance.
+
+## N0: after supper, into the night talk (8 s) · goes between the supper shot (ref-supper) and the night talk
+Aswanth (2026-12-04): Antony is in the supper shot and then at the mast with Aashaan; a bridge of many quick cuts, 8 s: washing hands, Balan reading.
+Reference images: ref-supper, ref-night-talk, ref-night-colour. Attach: `@uru`, `@urubowplate`, `@antony-at-20s`, `@babu`, `@sasi`, `@raghavan`, `@balan-at-20s`, `@ashaan`.
+(prompt as delivered in chat)
