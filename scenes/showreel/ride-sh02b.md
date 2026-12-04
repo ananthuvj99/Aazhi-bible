@@ -74,3 +74,4 @@ INTENT: @clarahill teasing @antonyhill through the drying cloth.
 ```
 
 ## Generation results
+- v1 [failed] Clara's face changed: after hiding fully behind the green sari (1.5–3.5 s) she came back at 3.5–5 s as a different woman (wider face, heavier jaw, smaller eyes, darker skin); the start frame's face was already a little off @clarahill. Ranjith: "clara looks differnt". Lesson L210. Frames: `scenes/showreel/evidence/ride-sh02b-v1-face.jpg`.
