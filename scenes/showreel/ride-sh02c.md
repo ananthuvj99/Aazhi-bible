@@ -1,4 +1,4 @@
-# ride-sh02c · The ride (standalone) — The upturned vallam: Clara upside down, laughing · 5 s · v1
+# ride-sh02c · The ride (standalone) — The upturned vallam: Clara upside down, laughing · 5 s · v2
 Status: **ready (Ranjith, 2026-12-04)** · silent (no dialogue) · start image `@ridesh02cstart`
 Created by: Ranjith
 Ask (Ranjith, 2026-12-04): "can we get some ideas from this" (Pachai Nirame) → "make all 6" · "make sure all frames are natural and realistic". An added shot of the standalone ride, hill looks.
@@ -8,7 +8,8 @@ Lessons applied: L206 (one face sharp, ≤4 references), L207 (natural eyes), ch
 Attach: `@ridesh02cstart`, `@clarahill`, `@antonyhill`. **5 s.** 21:9, no dialogue (Malayalam setting).
 Attach folder: `scenes/showreel/attach/ride-sh02c/`
 
-## Prompt
+## Prompt (v2)
+v2 (2026-12-04, Ranjith: "Use v2"): Clara's hands stay clasped on her chest the whole take, no push (L211); Antony's sand flick removed, he leans in and rests his chin; no twisting wrist, five fingers on each hand. Same start frame and camera. QC 100.
 ```text
 SCENE CONTEXT
 Late afternoon, 1998, the Alappad beach, Kollam. Clara lies on her back on an upturned wooden vallam; Antony leans on the hull beside her. One continuous shot, 5 seconds, starting exactly on the start frame, no cut. Emotion (one, for the whole shot): happy. Nobody speaks.
@@ -24,12 +25,12 @@ ACTIVE REFERENCES
 
 UPSIDE DOWN (most important)
 0.0s to 1.5s: hold: Clara laughs up at him; he smiles down at her.
-1.5s to 3.5s: Antony flicks a little sand at her plait; she shuts her eyes, laughing, and pushes his arm away with one hand.
-3.5s to 5.0s: hold: she opens her eyes and looks up at him again, still smiling; he rests his chin on his arms.
+1.5s to 3.5s: Antony leans in a little closer, grinning at her; Clara shuts her eyes and laughs harder, her shoulders shaking against the planks, her hands staying clasped on her chest.
+3.5s to 5.0s: hold: she opens her eyes and looks up at him again, still smiling; he rests his chin on his folded arms.
 Sizes: Clara's face about one third of the frame height; Antony from the head to the elbows fills about two thirds of the frame height.
 
 EVERYONE MOVES (strict)
-Clara laughs and pushes his arm, her plait slides on the planks; Antony flicks sand and settles his chin; the sea moves behind. Nobody frozen. Real, unposed.
+Clara laughs with her face and shoulders, her plait slides on the planks; Antony leans in and settles his chin; the sea moves behind. Nobody frozen. Real, unposed.
 
 FORMAT MODE
 One continuous shot, 5 seconds, real time, no cut, no slow motion, 21:9 cinematic. Runs the full 5 seconds.
@@ -41,16 +42,16 @@ EYELINES
 Clara: up at Antony. Antony: down at Clara. Never into the lens.
 
 BODY LANGUAGE & MOVEMENT
-Clara lies relaxed on her back along the hull, her shoulders loose on the warm planks, her hands clasped on her chest; at 1.5s she lifts her RIGHT hand to push his forearm away, laughing, then lets it fall back. Antony leans over the side of the hull with his weight on his folded forearms, his body turned toward her; at 1.5s his LEFT hand reaches across the hull and flicks a pinch of sand onto her plait, then he folds his arms again and rests his chin on them.
+Clara lies relaxed on her back along the hull, her shoulders loose on the warm planks; her hands stay clasped together on her chest, fingers interlaced, for the whole shot: both hands and both wrists stay still in that one place, never lifting, never turning. Her laughter shows only in her face, her shoulders and her chest rising and falling, and her plait sliding a little on the planks. Antony leans over the side of the hull with his weight on his folded forearms, his body turned toward her; at 1.5s he leans his head and shoulders a little closer to her, his forearms staying folded on the hull; at 3.5s he lowers his chin onto his folded arms.
 
 ACTING & MICRO-EXPRESSION
 Silly and close: lazy, happy teasing.
 
 CAPTURE IMPERFECTIONS
-Sand grains catching the light; soft background; fine film grain.
+Soft background; slight focus breathing as she laughs; fine film grain.
 
 REAL-WORLD PHYSICS
-The pinch of sand falls in about half a second and scatters on her plait and the planks; the sea breeze lifts loose strands of her hair. Nothing moves by itself; every movement has a cause.
+Her shoulders shake about 2 cm as she laughs; the sea breeze lifts loose strands of her hair; her hands rest still on her chest. Nothing moves by itself; every movement has a cause.
 
 PERFORMANCE
 Real laughter, not posed.
@@ -65,10 +66,10 @@ STYLE
 Photoreal 1998 Kerala period feature film, a warm, nostalgic, candid feel. Every frame looks like real footage filmed on the real Kollam coast, never like a painting, VFX or CGI: real skin with pores, natural eyes with clear whites, real cloth weave, soft natural edges; muted natural colour; no glossy, HDR or illustrated look. 24fps, fine 35mm grain, gentle halation, no skin smoothing. Shot on a Sony Venice 2 full-frame digital cinema camera: very wide dynamic range that holds the brightest light and the deepest shade in one frame; clean, low-noise shadows; soft, gradual highlight roll-off; accurate, natural colour with rich, true skin tones; gentle filmic contrast; fine, organic texture; no over-sharpening, no glossy or video look.
 
 CONSTRAINTS
-One continuous take with no cut for the full 5 seconds; the shot starts exactly on the start frame; the place and the time of day never change. Clara stays lying on the hull, her face upside down in the frame and naturally formed; Antony stays the right way up beside the hull. Only Clara's face is fully sharp. Nobody speaks words; laughter only. Nobody frozen or posed. Nothing fades in or out. No readable words anywhere. No subtitles. No zoom.
+One continuous take with no cut for the full 5 seconds; the shot starts exactly on the start frame; the place and the time of day never change. Clara's hands stay clasped on her chest the whole time: no arm or hand gesture, no twisting wrist, every finger natural, five fingers on each hand. Antony's forearms stay folded on the hull; his hands stay natural and still. Clara stays lying on the hull, her face upside down in the frame and naturally formed; Antony stays the right way up beside the hull. Only Clara's face is fully sharp. Nobody speaks words; laughter only. Nobody frozen or posed. Nothing fades in or out. No readable words anywhere. No subtitles. No zoom.
 
 POSITIVE LOCKS
-Starts on the start frame. Exactly one take, 5 seconds, no cut, no dialogue. Exactly 2 people, 1 upturned boat. Camera almost locked. Runs the full 5 seconds.
+Starts on the start frame. Exactly one take, 5 seconds, no cut, no dialogue. Exactly 2 people, 1 upturned boat. Clara's hands clasped on her chest from the first frame to the last. Camera almost locked. Runs the full 5 seconds.
 
 INTENT: A lazy, upside-down moment with @clarahill and @antonyhill on the beach.
 ```
