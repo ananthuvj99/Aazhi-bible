@@ -21,6 +21,7 @@ To change a voice or add one: edit this table and the character's `card.md` (Voi
 | Ramachandran | `@siramachandran` `@spramachandran2026` | **Rudra** | Deep and Tru… (label cut off in the platform screenshot) | Ranjith (2026-11-24); cards `characters/siramachandran/card.md`, `characters/spramachandran2026/card.md` |
 | Constable (the older one) | `@constables` | **Samar** | Angry and intense character | Ranjith (2026-12-02, SB058; Sasi also uses Samar, they never share a scene) |
 | Magistrate | `@magistrate` | *pending* (Ranjith picks on the platform) | — | Ranjith (2026-11-25) |
+| Court clerk | `@courtclerk` | *pending* (Ranjith picks on the platform) | — | Ranjith (2026-12-04) |
 | Defence lawyer | `@lawyer` | *pending* (Ranjith picks on the platform) | — | Ranjith (2026-11-25) |
 | Crew (background men) | `@crew` | *not assigned* — non-verbal only unless a shot gives one of them a line | — | — |
 
