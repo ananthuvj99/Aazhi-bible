@@ -1,5 +1,5 @@
 # Fillers: the journey after the uru leaves the harbour, before the night talk (Aswanth, 2026-12-04)
-Rough cut 02-12-2026: the uru leaves down the backwater (about 4:40, ref-uru-leaving), then the night talk between Aashaan and Antony (about 4:48, ref-night-talk). These two fillers go in between: J1 day at sea, J2 dusk into night.
+Rough cut 02-12-2026: the uru leaves down the backwater (about 4:40, ref-uru-leaving), then the night talk between Aashaan and Antony (about 4:48, ref-night-talk). Fillers in order: J1 day at sea → J3 afternoon on board → J4 dolphins and Balan → J2 dusk into night.
 Reference stills: `fillers/journey-refs/` (and on Aswanth's PC: `D:\movie aazhi\claude code file\filler-journey\`). Upload as reference images, not start frames. J2 may use ref-night-talk as its END frame for a seamless cut into the talk.
 
 ## J1: out to sea, day at sea (14 s)
@@ -136,6 +136,95 @@ Photoreal 1998 Kerala period feature film, the same look as the reference screen
 
 POSITIVE LOCKS
 Three hard cuts. SHOT 2 is after sunset in dim blue hour; the lantern is lit by lifting its glass globe and lighting the wick inside, never through the glass. The same uru, clothes and night colour as the reference screenshots; the last frame matches ref-night-talk. The uru at its real large size, propeller and rudder under water, never seen from behind. No moon. Each man once, as on his sheet. No dialogue. No readable writing anywhere. Runs the full 14 seconds.
+```
+
+## J3: afternoon on board (14 s) · goes between J1 and J2
+Reference images: ref-uru-leaving, ref-deck-bitts. Attach: `@uru`, `@urubowplate`, `@wheelhouse`, `@ashaan`, `@babu`, `@sasi`, `@suresh`.
+```
+SCENE CONTEXT
+Afternoon, 1998, the open sea, the first day of the voyage, the sun high and hot. Slow life on board our uru while it sails on: Babu cools the hot deck with seawater, Sasi shaves, Suresh sleeps in the shade, Aashaan keeps the course at the wheel. A filler between the reference screenshots. Four shots joined by hard cuts. Nobody speaks.
+
+REFERENCE SCREENSHOTS (match these)
+ref-uru-leaving, ref-deck-bitts: frames from this part of the film. Copy from them the uru's hull, deck, rails, deckhouse and bitts, and the colour: soft hazy light, a pale sky, muted, slightly desaturated colours, warm brown wood, gentle low contrast. Midday at sea is brighter and the water bluer, but the same grade.
+
+ACTIVE REFERENCES
+@uru: our uru exactly as on this sheet and in the screenshots, at its real size: a LARGE wooden cargo vessel about 25 m long and 6 m wide, weathered blue-grey hull with rust streaks, red-oxide waterline, one tall mast, the carved wooden deckhouse; sitting low and heavy in the water, its propeller and rudder always under water. 100% matches the reference.
+@urubowplate: the deck, bitts and coir ropes exactly as on this plate. 100% matches the reference.
+@wheelhouse: the wheelhouse exactly as in this reference: reddish-brown varnished vertical planks, three wood-framed front windows, the brass-hubbed eight-spoke wheel in the centre, a small brass compass in front of the wheel. 100% matches the reference.
+@ashaan: Aashaan, cream half-sleeve shirt open over a white vest, spectacles in the vest neckline, white towel on his LEFT shoulder, white mundu; on his stool at the wheel, facing forward to the windows. 100% matches the reference.
+@babu: heavy-set, round face, red-and-white checked towel tied round his head. 100% matches the reference.
+@sasi: long black curly hair, full beard. 100% matches the reference.
+@suresh: short curly hair, thick moustache, green checked mundu. 100% matches the reference.
+
+FORMAT MODE
+One generation, 14 seconds, real time. SHOT 1: 0-4 s. SHOT 2: 4-7.5 s. SHOT 3: 7.5-10.5 s. SHOT 4: 10.5-14 s. Exactly three hard cuts. Hand-held, a small sway. Runs the full 14 seconds.
+
+CAMERA AND ACTION
+SHOT 1 (0-4 s) — Medium, on the open deck: Babu hauls a dented aluminium bucket of seawater up over the rail on a coir rope, hand over hand, and swings it, throwing the water in a wide sheet across the sun-baked deck planks; the water spreads and darkens the wood.
+SHOT 2 (4-7.5 s) — Close-up: Sasi sits on an upturned wooden crate, a small round mirror hung by a string from a rope of the mast; white lather on his cheeks, he draws a folding razor down his jaw, pausing as the boat rolls, then going on.
+SHOT 3 (7.5-10.5 s) — Medium, low: Suresh lies asleep on a mat in the strip of shade beside the tarpaulin-covered sacks, a thin towel over his face, his chest rising and falling slowly, one bare foot sticking out into the sun.
+SHOT 4 (10.5-14 s) — Inside the wheelhouse, from behind Aashaan's left shoulder: Aashaan, facing forward, taps the glass of the small brass compass with one finger, watches the needle settle, then eases the wheel a few spokes; through the three windows the bright sea and the bow.
+
+ACTING & MICRO-EXPRESSION
+Babu: cheeks puffing with each haul, a grunt as he throws. Sasi: chin lifted, eyes on the mirror, lips pressed tight while the razor moves. Suresh: still, only the slow breath. Aashaan: eyes narrowed against the glare, a small satisfied breath out through the nose. Nobody looks into the lens. Real skin with pores, five fingers.
+
+REAL-WORLD PHYSICS
+The hull rises slowly and settles heavily on the swell; the bucket swings and drips on the rope; the thrown water sheets out, splashes and runs along the planks toward the scuppers, steaming faintly in the heat; the small mirror spins and sways on its string with the roll; the towel on Suresh's face lifts a little with each breath; the compass needle swings and settles. Nothing moves by itself; every movement has a cause.
+
+LIGHTING AND COLOUR
+High afternoon sun, bright but soft through a thin haze, short hard shadows on the deck, the sea a muted blue with silver glare; inside the wheelhouse the planks warm and darker, the windows bright but not blown out. The same muted grade as the screenshots.
+
+AUDIO
+Natural sound, no music. The engine's steady thrum, the bucket hitting the water, the splash on the deck, the scrape of the razor, slow breathing, the creak of the wheel, the wind, the sea along the hull. No sound effect on the cuts.
+
+STYLE
+Photoreal 1998 Kerala period feature film, the same look as the reference screenshots. Sony Venice 2 full-frame: soft highlight roll-off, true natural skin tones and texture.
+
+POSITIVE LOCKS
+Three hard cuts. The same uru and colour as the reference screenshots. The uru at its real large size, propeller and rudder under water, never seen from behind. Aashaan faces forward at the wheel; the wheel only inside. Each man once, as on his sheet. No dialogue. No readable writing anywhere. Runs the full 14 seconds.
+```
+
+## J4: dolphins, and Balan watching (12 s) · goes after J3, before J2
+Reference images: ref-uru-leaving, ref-deck-bitts. Attach: `@uru`, `@urubowplate`, `@antony-at-20s`, `@raghavan`, `@balan-at-20s`.
+```
+SCENE CONTEXT
+Late afternoon, 1998, the open sea. A school of dolphins comes up beside our uru's bow; Antony leans over the rail delighted, with Raghavan beside him; Balan, sitting apart in the shade, watches Antony instead of the dolphins. A filler between the reference screenshots. Three shots joined by hard cuts. Nobody speaks.
+
+REFERENCE SCREENSHOTS (match these)
+ref-uru-leaving, ref-deck-bitts: frames from this part of the film. Copy from them the uru's hull, deck, rails and bitts, Antony's clothes, and the colour: soft hazy light, a pale sky, muted, slightly desaturated colours, warm brown wood, gentle low contrast; the light here a little warmer and lower, late afternoon.
+
+ACTIVE REFERENCES
+@uru: our uru exactly as on this sheet, at its real size: a LARGE wooden cargo vessel about 25 m long and 6 m wide, weathered blue-grey hull with rust streaks, red-oxide waterline, one tall mast, the carved wooden deckhouse; sitting low and heavy in the water, its propeller and rudder always under water. 100% matches the reference.
+@urubowplate: the bow, bitts and coir ropes exactly as on this plate. 100% matches the reference.
+@antony-at-20s: Antony, about 20, grey striped short-sleeve shirt, checked mundu, exactly as in ref-deck-bitts. 100% matches the reference.
+@raghavan: about 60, short grey hair, grey moustache, white vest, red-and-white towel round his neck. 100% matches the reference.
+@balan-at-20s: Balan, about 20, light blue shirt, oiled side-parted hair, moustache; natural, matte, unretouched skin with pores, never glossy, never polished. 100% matches the reference.
+
+FORMAT MODE
+One generation, 12 seconds, real time. SHOT 1: 0-4.5 s. SHOT 2: 4.5-8.5 s. SHOT 3: 8.5-12 s. Exactly two hard cuts. Runs the full 12 seconds.
+
+CAMERA AND ACTION
+SHOT 1 (0-4.5 s) — Low, close to the water beside the uru's left bow, travelling with the boat: five or six grey dolphins surface and arc through the bow wave alongside the hull, one after another, blowing small puffs of spray, the weathered blue-grey hull sliding past above them. Never seen from behind.
+SHOT 2 (4.5-8.5 s) — Medium, on the deck at the bow rail, the sea behind: Antony leans out over the rail, laughing, pointing down at the dolphins; Raghavan comes up beside him, leans over to look, and nods slowly with a small smile.
+SHOT 3 (8.5-12 s) — Medium close-up, in the shade of the deckhouse: Balan sits alone on a coil of rope, a lit beedi between two fingers; he is not looking at the dolphins: his eyes are on Antony at the rail, off to the right of the frame; he draws on the beedi and lets the smoke out slowly.
+
+ACTING & MICRO-EXPRESSION
+Antony: eyes wide, mouth open in a laugh, head turning to follow each dolphin. Raghavan: eyes crinkling, the slow nod of a man who has seen it a hundred times. Balan: face still, jaw set, eyes narrowing slightly on Antony, one slow blink, the corner of his mouth tightening; natural, matte skin. Nobody looks into the lens. Real skin with pores, five fingers.
+
+REAL-WORLD PHYSICS
+The dolphins are real animals at real size, about two metres long: they rise with a smooth arc, their blowholes open and puff spray, their wet backs catch the light, they slip back under with barely a splash and keep pace in the bow wave. The hull rises and settles on the swell; the wind moves hair and shirts; the beedi smoke is torn sideways by the breeze. Nothing moves by itself; every movement has a cause.
+
+LIGHTING AND COLOUR
+Late afternoon: warm low sun from the side, about 4000K, the sea blue with gold glints, long soft shadows on the deck, Balan's face in cool shade with warm bounce from the deck. The same muted grade as the screenshots.
+
+AUDIO
+Natural sound, no music. The dolphins' sharp puffs as they blow, water rushing along the hull, Antony's short laugh, the engine's thrum, the wind. No sound effect on the cuts.
+
+STYLE
+Photoreal 1998 Kerala period feature film, the same look as the reference screenshots. Sony Venice 2 full-frame: soft highlight roll-off, true natural skin tones and texture.
+
+POSITIVE LOCKS
+Two hard cuts. The same uru, clothes and colour as the reference screenshots. The uru at its real large size, propeller and rudder under water, never seen from behind. Real dolphins at real size. Balan watches Antony, not the dolphins; his face natural and matte. No dialogue. No readable writing anywhere. Runs the full 12 seconds.
 ```
 
 ## Generation results
